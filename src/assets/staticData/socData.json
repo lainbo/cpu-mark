@@ -40,6 +40,16 @@
     "gpu": 854785
   },
   {
+    "nameDetail": "iPad Pro 2025 (13-inch) M5 (9-core)",
+    "mark": 968273,
+    "gpu": 1557068
+  },
+  {
+    "nameDetail": "iPad Pro 2025 (11-inch) M5 (9-core)",
+    "mark": 961381,
+    "gpu": 1632414
+  },
+  {
     "nameDetail": "高通 骁龙8 至尊版",
     "mark": 951404,
     "gpu": 1121399
@@ -50,14 +60,19 @@
     "gpu": 965321
   },
   {
-    "nameDetail": "iPad Pro 2025 (13-inch) M5 (9-core)",
-    "mark": 939992,
-    "gpu": 1546173
-  },
-  {
     "nameDetail": "联发科技 天玑9600M",
     "mark": 937273,
     "gpu": 1045448
+  },
+  {
+    "nameDetail": "iPad Air 2026 (11-inch) M4 (8-core)",
+    "mark": 923131,
+    "gpu": 1122593
+  },
+  {
+    "nameDetail": "iPhone 18 Pro Max A20 Pro",
+    "mark": 917358,
+    "gpu": 1372205
   },
   {
     "nameDetail": "联发科技 天玑9500s",
@@ -65,44 +80,29 @@
     "gpu": 933653
   },
   {
-    "nameDetail": "iPad Pro 2025 (11-inch) M5 (9-core)",
-    "mark": 912451,
-    "gpu": 1610775
-  },
-  {
     "nameDetail": "iPad Pro 2024 (11-inch) M4 (9-core)",
-    "mark": 908827,
-    "gpu": 1179771
-  },
-  {
-    "nameDetail": "iPhone 18 Pro Max A20 Pro",
-    "mark": 908818,
-    "gpu": 1383458
-  },
-  {
-    "nameDetail": "iPad Air 2026 (11-inch) M4 (8-core)",
-    "mark": 900152,
-    "gpu": 1117270
+    "mark": 911047,
+    "gpu": 1180431
   },
   {
     "nameDetail": "iPhone 18 Pro A20 Pro",
-    "mark": 897167,
-    "gpu": 1404064
+    "mark": 906876,
+    "gpu": 1395097
   },
   {
     "nameDetail": "iPad Pro 2024 (13-inch) M4 (9-core)",
-    "mark": 894414,
-    "gpu": 1143383
+    "mark": 905718,
+    "gpu": 1145004
+  },
+  {
+    "nameDetail": "iPad Air 2026 (13-inch) M4 (8-core)",
+    "mark": 893655,
+    "gpu": 1090961
   },
   {
     "nameDetail": "联发科技 天玑9400+",
     "mark": 873999,
     "gpu": 933600
-  },
-  {
-    "nameDetail": "iPad Air 2026 (13-inch) M4 (8-core)",
-    "mark": 858378,
-    "gpu": 1068394
   },
   {
     "nameDetail": "联发科技 天玑9400",
@@ -126,18 +126,18 @@
   },
   {
     "nameDetail": "iPad Air 2025 (13-inch) M3",
-    "mark": 750361,
-    "gpu": 965567
+    "mark": 746281,
+    "gpu": 976456
   },
   {
     "nameDetail": "iPad Air 2025 (11-inch) M3",
-    "mark": 741296,
-    "gpu": 953843
+    "mark": 739901,
+    "gpu": 963576
   },
   {
     "nameDetail": "iPhone Duo A20 Pro",
-    "mark": 726890,
-    "gpu": 1294080
+    "mark": 724598,
+    "gpu": 1278788
   },
   {
     "nameDetail": "高通 骁龙8s Gen 4",
@@ -160,6 +160,11 @@
     "gpu": 738789
   },
   {
+    "nameDetail": "iPad Pro 6 (12.9-inch) M2",
+    "mark": 675396,
+    "gpu": 947259
+  },
+  {
     "nameDetail": "联发科技 天玑8400-Max",
     "mark": 669482,
     "gpu": 622024
@@ -180,11 +185,6 @@
     "gpu": 707978
   },
   {
-    "nameDetail": "iPad Pro 6 (12.9-inch) M2",
-    "mark": 658592,
-    "gpu": 946641
-  },
-  {
     "nameDetail": "联发科技 天玑9300",
     "mark": 655471,
     "gpu": 665186
@@ -193,6 +193,11 @@
     "nameDetail": "联发科技 天玑8500-Ultra",
     "mark": 652396,
     "gpu": 623603
+  },
+  {
+    "nameDetail": "iPhone 17 Pro Max A19 Pro",
+    "mark": 647809,
+    "gpu": 888438
   },
   {
     "nameDetail": "联发科技 天玑8400-Ultra",
@@ -205,14 +210,9 @@
     "gpu": 562697
   },
   {
-    "nameDetail": "iPhone 17 Pro Max A19 Pro",
-    "mark": 631616,
-    "gpu": 876743
-  },
-  {
     "nameDetail": "iPad Air 2024 (13-inch) M2",
-    "mark": 628761,
-    "gpu": 920093
+    "mark": 626370,
+    "gpu": 916421
   },
   {
     "nameDetail": "联发科技 天玑8550 Super",
@@ -221,8 +221,13 @@
   },
   {
     "nameDetail": "iPad Air 2024 (11-inch) M2",
-    "mark": 611400,
-    "gpu": 911014
+    "mark": 617652,
+    "gpu": 921807
+  },
+  {
+    "nameDetail": "iPad Pro 4 (11-inch) M2",
+    "mark": 609346,
+    "gpu": 970182
   },
   {
     "nameDetail": "联发科技 天玑9200+",
@@ -240,19 +245,9 @@
     "gpu": 719386
   },
   {
-    "nameDetail": "iPad Pro 4 (11-inch) M2",
-    "mark": 600878,
-    "gpu": 968532
-  },
-  {
     "nameDetail": "联发科技 天玑8500 满血版",
     "mark": 599048,
     "gpu": 606216
-  },
-  {
-    "nameDetail": "iPad Pro 5 (12.9-inch) M1",
-    "mark": 598083,
-    "gpu": 662431
   },
   {
     "nameDetail": "联发科技 天玑9000+",
@@ -265,14 +260,24 @@
     "gpu": 471374
   },
   {
-    "nameDetail": "iPad Air 5 M1",
-    "mark": 583177,
-    "gpu": 659834
+    "nameDetail": "iPhone 17 Pro A19 Pro",
+    "mark": 593268,
+    "gpu": 887291
   },
   {
-    "nameDetail": "iPhone 17 Pro A19 Pro",
-    "mark": 581741,
-    "gpu": 872319
+    "nameDetail": "iPhone 17e A19",
+    "mark": 592553,
+    "gpu": 703197
+  },
+  {
+    "nameDetail": "iPad Air 5 M1",
+    "mark": 589627,
+    "gpu": 667806
+  },
+  {
+    "nameDetail": "iPad Pro 3 (11-inch) M1",
+    "mark": 581237,
+    "gpu": 681742
   },
   {
     "nameDetail": "高通 骁龙7+ Gen 3",
@@ -280,24 +285,19 @@
     "gpu": 421685
   },
   {
-    "nameDetail": "iPhone 16 A18",
-    "mark": 571665,
-    "gpu": 580026
-  },
-  {
     "nameDetail": "iPhone 16 Plus A18",
-    "mark": 571097,
-    "gpu": 578356
+    "mark": 576805,
+    "gpu": 579968
   },
   {
-    "nameDetail": "iPad Pro 3 (11-inch) M1",
-    "mark": 566530,
-    "gpu": 679831
+    "nameDetail": "iPhone 17 A19",
+    "mark": 572816,
+    "gpu": 775580
   },
   {
-    "nameDetail": "iPhone 17e A19",
-    "mark": 566090,
-    "gpu": 679144
+    "nameDetail": "iPhone 16 A18",
+    "mark": 570940,
+    "gpu": 575409
   },
   {
     "nameDetail": "高通 骁龙8s Gen 3",
@@ -310,9 +310,9 @@
     "gpu": 266287
   },
   {
-    "nameDetail": "iPhone 17 A19",
-    "mark": 559372,
-    "gpu": 767105
+    "nameDetail": "iPad Pro 5 (12.9-inch) M1",
+    "mark": 561498,
+    "gpu": 667339
   },
   {
     "nameDetail": "联发科技 天玑9000",
@@ -331,13 +331,18 @@
   },
   {
     "nameDetail": "iPad mini 7 A17 Pro",
-    "mark": 537724,
-    "gpu": 487917
+    "mark": 535970,
+    "gpu": 484766
   },
   {
     "nameDetail": "iPad 11 A16",
-    "mark": 501027,
-    "gpu": 455887
+    "mark": 508214,
+    "gpu": 459138
+  },
+  {
+    "nameDetail": "iPhone 16 Pro A18 Pro",
+    "mark": 492045,
+    "gpu": 544568
   },
   {
     "nameDetail": "联发科技 天玑8200/8200 Ultra",
@@ -375,19 +380,14 @@
     "gpu": 431900
   },
   {
-    "nameDetail": "iPhone 16 Pro A18 Pro",
-    "mark": 474033,
-    "gpu": 537680
-  },
-  {
     "nameDetail": "iPhone 16 Pro Max A18 Pro",
-    "mark": 467338,
-    "gpu": 532753
+    "mark": 472683,
+    "gpu": 534963
   },
   {
     "nameDetail": "iPhone 16e A18",
-    "mark": 465066,
-    "gpu": 459457
+    "mark": 468804,
+    "gpu": 462713
   },
   {
     "nameDetail": "高通 骁龙888",
@@ -425,24 +425,29 @@
     "gpu": 132294
   },
   {
+    "nameDetail": "iPad mini 6 A15",
+    "mark": 445048,
+    "gpu": 377190
+  },
+  {
+    "nameDetail": "iPhone 15 A16",
+    "mark": 441175,
+    "gpu": 442766
+  },
+  {
     "nameDetail": "联发科技 天玑7500 满血版",
     "mark": 439875,
     "gpu": 106210
   },
   {
+    "nameDetail": "iPhone 15 Plus A16",
+    "mark": 438847,
+    "gpu": 435582
+  },
+  {
     "nameDetail": "谷歌 Tensor G3",
     "mark": 437769,
     "gpu": 363949
-  },
-  {
-    "nameDetail": "iPhone 15 A16",
-    "mark": 432342,
-    "gpu": 436531
-  },
-  {
-    "nameDetail": "iPhone 15 Plus A16",
-    "mark": 431731,
-    "gpu": 432964
   },
   {
     "nameDetail": "高通 骁龙7s Gen 3",
@@ -455,9 +460,19 @@
     "gpu": 167800
   },
   {
-    "nameDetail": "iPad mini 6 A15",
-    "mark": 420917,
-    "gpu": 374205
+    "nameDetail": "iPad Air 4 A14",
+    "mark": 424218,
+    "gpu": 333341
+  },
+  {
+    "nameDetail": "iPhone Air A19 Pro",
+    "mark": 423999,
+    "gpu": 643943
+  },
+  {
+    "nameDetail": "iPhone 14 A15",
+    "mark": 421327,
+    "gpu": 390592
   },
   {
     "nameDetail": "三星 Exynos 2200",
@@ -470,19 +485,9 @@
     "gpu": 154292
   },
   {
-    "nameDetail": "iPad Air 4 A14",
-    "mark": 415040,
-    "gpu": 333003
-  },
-  {
-    "nameDetail": "iPhone 14 A15",
-    "mark": 414919,
-    "gpu": 385936
-  },
-  {
-    "nameDetail": "iPhone Air A19 Pro",
-    "mark": 414325,
-    "gpu": 631441
+    "nameDetail": "iPhone 14 Plus A15",
+    "mark": 414568,
+    "gpu": 385273
   },
   {
     "nameDetail": "联发科技 天玑8100",
@@ -500,11 +505,6 @@
     "gpu": 182988
   },
   {
-    "nameDetail": "iPhone 14 Plus A15",
-    "mark": 397457,
-    "gpu": 378413
-  },
-  {
     "nameDetail": "联发科技 天玑1200",
     "mark": 394300,
     "gpu": 134794
@@ -513,6 +513,16 @@
     "nameDetail": "海思 麒麟9010L",
     "mark": 393669,
     "gpu": 121989
+  },
+  {
+    "nameDetail": "iPhone 13 mini A15",
+    "mark": 393538,
+    "gpu": 363862
+  },
+  {
+    "nameDetail": "iPhone 13 A15",
+    "mark": 393314,
+    "gpu": 360596
   },
   {
     "nameDetail": "海思 麒麟9010E",
@@ -535,11 +545,6 @@
     "gpu": 128333
   },
   {
-    "nameDetail": "iPhone 13 A15",
-    "mark": 381408,
-    "gpu": 355737
-  },
-  {
     "nameDetail": "谷歌 Tensor G2",
     "mark": 380887,
     "gpu": 263843
@@ -555,9 +560,19 @@
     "gpu": 99163
   },
   {
+    "nameDetail": "iPhone 15 Pro A17 Pro",
+    "mark": 374958,
+    "gpu": 464171
+  },
+  {
     "nameDetail": "高通 骁龙6 Gen 5",
     "mark": 373770,
     "gpu": 119105
+  },
+  {
+    "nameDetail": "iPhone SE3 A15",
+    "mark": 373478,
+    "gpu": 344119
   },
   {
     "nameDetail": "谷歌 Tensor",
@@ -565,29 +580,14 @@
     "gpu": 140340
   },
   {
-    "nameDetail": "iPhone SE3 A15",
-    "mark": 366669,
-    "gpu": 342535
-  },
-  {
     "nameDetail": "联发科技 天玑1300",
     "mark": 366328,
     "gpu": 139148
   },
   {
-    "nameDetail": "iPhone 13 mini A15",
-    "mark": 363569,
-    "gpu": 354674
-  },
-  {
     "nameDetail": "高通 骁龙855 Plus",
     "mark": 363520,
     "gpu": 127283
-  },
-  {
-    "nameDetail": "iPhone 15 Pro A17 Pro",
-    "mark": 363403,
-    "gpu": 453678
   },
   {
     "nameDetail": "联发科技 天玑7400",
@@ -645,6 +645,11 @@
     "gpu": 79022
   },
   {
+    "nameDetail": "iPad 10 A14",
+    "mark": 347133,
+    "gpu": 314760
+  },
+  {
     "nameDetail": "海思 麒麟9000SL",
     "mark": 346570,
     "gpu": 128673
@@ -670,14 +675,19 @@
     "gpu": 89985
   },
   {
+    "nameDetail": "iPhone 12 mini A14",
+    "mark": 343952,
+    "gpu": 312792
+  },
+  {
     "nameDetail": "高通 骁龙6s Gen 4",
     "mark": 340877,
     "gpu": 82144
   },
   {
-    "nameDetail": "iPad 10 A14",
-    "mark": 340516,
-    "gpu": 312916
+    "nameDetail": "iPhone 12 Pro Max A14",
+    "mark": 339792,
+    "gpu": 319129
   },
   {
     "nameDetail": "海思 麒麟990 5G",
@@ -700,14 +710,19 @@
     "gpu": 97384
   },
   {
+    "nameDetail": "iPhone 15 Pro Max A17 Pro",
+    "mark": 332769,
+    "gpu": 451830
+  },
+  {
+    "nameDetail": "iPhone 12 A14",
+    "mark": 331652,
+    "gpu": 316964
+  },
+  {
     "nameDetail": "联发科技 天玑1000+",
     "mark": 330072,
     "gpu": 127264
-  },
-  {
-    "nameDetail": "iPhone 12 Pro Max A14",
-    "mark": 325630,
-    "gpu": 315417
   },
   {
     "nameDetail": "联发科技 天玑1080",
@@ -715,14 +730,9 @@
     "gpu": 77182
   },
   {
-    "nameDetail": "iPhone 15 Pro Max A17 Pro",
-    "mark": 323656,
-    "gpu": 445482
-  },
-  {
-    "nameDetail": "iPhone 12 mini A14",
-    "mark": 322271,
-    "gpu": 306528
+    "nameDetail": "iPhone 12 Pro A14",
+    "mark": 322098,
+    "gpu": 318926
   },
   {
     "nameDetail": "海思 麒麟990",
@@ -745,9 +755,9 @@
     "gpu": 124738
   },
   {
-    "nameDetail": "iPhone 12 Pro A14",
-    "mark": 313695,
-    "gpu": 314172
+    "nameDetail": "iPhone 14 Pro A16",
+    "mark": 311285,
+    "gpu": 447045
   },
   {
     "nameDetail": "联发科技 天玑7400-Ultimate",
@@ -763,11 +773,6 @@
     "nameDetail": "高通 骁龙6 Gen 1",
     "mark": 303665,
     "gpu": 74011
-  },
-  {
-    "nameDetail": "iPhone 12 A14",
-    "mark": 301107,
-    "gpu": 309062
   },
   {
     "nameDetail": "三星 Exynos 990",
@@ -840,6 +845,16 @@
     "gpu": 56560
   },
   {
+    "nameDetail": "iPhone 14 Pro Max A16",
+    "mark": 287374,
+    "gpu": 433980
+  },
+  {
+    "nameDetail": "iPhone 11 Pro Max A13",
+    "mark": 285611,
+    "gpu": 295900
+  },
+  {
     "nameDetail": "高通 骁龙4 Gen 5",
     "mark": 285143,
     "gpu": 58553
@@ -848,11 +863,6 @@
     "nameDetail": "联发科技 天玑920",
     "mark": 284803,
     "gpu": 72952
-  },
-  {
-    "nameDetail": "iPhone 14 Pro A16",
-    "mark": 284571,
-    "gpu": 434943
   },
   {
     "nameDetail": "联发科技 天玑8020",
@@ -875,19 +885,9 @@
     "gpu": 92198
   },
   {
-    "nameDetail": "iPhone 11 Pro Max A13",
-    "mark": 276879,
-    "gpu": 296076
-  },
-  {
     "nameDetail": "海思 麒麟820E",
     "mark": 273234,
     "gpu": 75956
-  },
-  {
-    "nameDetail": "iPhone 14 Pro Max A16",
-    "mark": 273198,
-    "gpu": 425697
   },
   {
     "nameDetail": "高通 骁龙4 Gen 2",
@@ -913,6 +913,11 @@
     "nameDetail": "海思 麒麟8000",
     "mark": 270123,
     "gpu": 110583
+  },
+  {
+    "nameDetail": "iPhone 13 Pro A15",
+    "mark": 268465,
+    "gpu": 370078
   },
   {
     "nameDetail": "高通 骁龙695",
@@ -945,14 +950,19 @@
     "gpu": 52665
   },
   {
+    "nameDetail": "iPhone 11 Pro A13",
+    "mark": 261690,
+    "gpu": 298599
+  },
+  {
     "nameDetail": "三星 Exynos 9820",
     "mark": 260763,
     "gpu": 129444
   },
   {
-    "nameDetail": "iPhone 11 Pro A13",
-    "mark": 260142,
-    "gpu": 293148
+    "nameDetail": "iPhone 13 Pro Max A15",
+    "mark": 260326,
+    "gpu": 361816
   },
   {
     "nameDetail": "三星 Exynos 880",
@@ -978,16 +988,6 @@
     "nameDetail": "海思 麒麟8000A",
     "mark": 253408,
     "gpu": 102896
-  },
-  {
-    "nameDetail": "iPhone 13 Pro A15",
-    "mark": 250991,
-    "gpu": 361841
-  },
-  {
-    "nameDetail": "iPhone 13 Pro Max A15",
-    "mark": 248668,
-    "gpu": 352460
   },
   {
     "nameDetail": "联发科技 天玑800U",
@@ -1060,6 +1060,11 @@
     "gpu": 42103
   },
   {
+    "nameDetail": "iPhone 11 A13",
+    "mark": 233153,
+    "gpu": 288600
+  },
+  {
     "nameDetail": "联发科技 天玑6080",
     "mark": 232932,
     "gpu": 41983
@@ -1083,11 +1088,6 @@
     "nameDetail": "高通 骁龙4s Gen 2",
     "mark": 225130,
     "gpu": 28135
-  },
-  {
-    "nameDetail": "iPhone 11 A13",
-    "mark": 223734,
-    "gpu": 283954
   },
   {
     "nameDetail": "高通 骁龙845",
@@ -1155,6 +1155,11 @@
     "gpu": 27589
   },
   {
+    "nameDetail": "iPhone SE2 A13",
+    "mark": 203656,
+    "gpu": 244147
+  },
+  {
     "nameDetail": "高通 骁龙675",
     "mark": 203239,
     "gpu": 28874
@@ -1178,11 +1183,6 @@
     "nameDetail": "紫光展锐 T750",
     "mark": 196562,
     "gpu": 37743
-  },
-  {
-    "nameDetail": "iPhone SE2 A13",
-    "mark": 194677,
-    "gpu": 243786
   },
   {
     "nameDetail": "联发科技 Helio G96",

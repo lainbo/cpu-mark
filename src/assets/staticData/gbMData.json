@@ -1,11 +1,11 @@
 [
   {
     "nameDetail": "Mac Studio (2026) Apple M5 Ultra (36 CPU cores, 80 GPU cores)",
-    "mark": 51772
+    "mark": 51773
   },
   {
     "nameDetail": "Mac Studio (2026) Apple M5 Ultra (30 CPU cores, 64 GPU cores)",
-    "mark": 47048
+    "mark": 47045
   },
   {
     "nameDetail": "AMD Ryzen Threadripper PRO 9985WX s",
@@ -32,12 +32,12 @@
     "mark": 37634
   },
   {
-    "nameDetail": "AMD Ryzen Threadripper 9970X",
-    "mark": 36088
+    "nameDetail": "AMD Ryzen Threadripper PRO 9995WX",
+    "mark": 37210
   },
   {
-    "nameDetail": "AMD Ryzen Threadripper PRO 9995WX",
-    "mark": 35496
+    "nameDetail": "AMD Ryzen Threadripper 9970X",
+    "mark": 36088
   },
   {
     "nameDetail": "Mac Studio (2025) Apple M3 Ultra (28 CPU cores, 60 GPU cores)",
@@ -48,28 +48,28 @@
     "mark": 35133
   },
   {
-    "nameDetail": "Mac Studio (2026) Apple M5 Max (18 CPU cores, 32 GPU cores)",
-    "mark": 34975
-  },
-  {
-    "nameDetail": "Mac Studio (2026) Apple M5 Max (18 CPU cores, 40 GPU cores)",
-    "mark": 34975
-  },
-  {
     "nameDetail": "MacBook Pro (16-inch, 2026) Apple M5 Max (18 CPU cores, 40 GPU cores)",
-    "mark": 34965
+    "mark": 34968
   },
   {
     "nameDetail": "MacBook Pro (16-inch, 2026) Apple M5 Max (18 CPU cores, 32 GPU cores)",
+    "mark": 34968
+  },
+  {
+    "nameDetail": "Mac Studio (2026) Apple M5 Max (18 CPU cores, 32 GPU cores)",
+    "mark": 34965
+  },
+  {
+    "nameDetail": "Mac Studio (2026) Apple M5 Max (18 CPU cores, 40 GPU cores)",
     "mark": 34965
   },
   {
     "nameDetail": "MacBook Pro (16-inch PROLED XDR, 2026) Apple M5 Max (18 CPU cores, 32 GPU cores)",
-    "mark": 34870
+    "mark": 34872
   },
   {
     "nameDetail": "MacBook Pro (16-inch PROLED XDR, 2026) Apple M5 Max (18 CPU cores, 40 GPU cores)",
-    "mark": 34870
+    "mark": 34872
   },
   {
     "nameDetail": "MacBook Pro (14-inch, 2026) Apple M5 Max (18 CPU cores, 40 GPU cores)",
@@ -81,31 +81,31 @@
   },
   {
     "nameDetail": "MacBook Pro (14-inch PROLED XDR, 2026) Apple M5 Max (18 CPU cores, 40 GPU cores)",
-    "mark": 34215
+    "mark": 34190
   },
   {
     "nameDetail": "MacBook Pro (14-inch PROLED XDR, 2026) Apple M5 Max (18 CPU cores, 32 GPU cores)",
-    "mark": 34215
+    "mark": 34190
   },
   {
     "nameDetail": "MacBook Pro (16-inch, 2026) Apple M5 Pro (18 CPU cores, 20 GPU cores)",
-    "mark": 33566
+    "mark": 33562
   },
   {
     "nameDetail": "MacBook Pro (14-inch, 2026) Apple M5 Pro (18 CPU cores, 20 GPU cores)",
-    "mark": 33493
-  },
-  {
-    "nameDetail": "MacBook Pro (14-inch PROLED XDR, 2026) Apple M5 Pro (18 CPU cores, 20 GPU cores)",
-    "mark": 33466
+    "mark": 33495
   },
   {
     "nameDetail": "Mac mini (2026) Apple M5 Pro (18 CPU cores, 20 GPU cores)",
-    "mark": 33448
+    "mark": 33456
+  },
+  {
+    "nameDetail": "MacBook Pro (14-inch PROLED XDR, 2026) Apple M5 Pro (18 CPU cores, 20 GPU cores)",
+    "mark": 33455
   },
   {
     "nameDetail": "MacBook Pro (16-inch PROLED XDR, 2026) Apple M5 Pro (18 CPU cores, 20 GPU cores)",
-    "mark": 33205
+    "mark": 33215
   },
   {
     "nameDetail": "AMD Ryzen Threadripper PRO 9965WX",
@@ -121,19 +121,19 @@
   },
   {
     "nameDetail": "Mac mini (2026) Apple M5 Pro (15 CPU cores, 16 GPU cores)",
-    "mark": 29606
+    "mark": 29613
   },
   {
     "nameDetail": "MacBook Pro (14-inch PROLED XDR, 2026) Apple M5 Pro (15 CPU cores, 16 GPU cores)",
-    "mark": 29555
+    "mark": 29566
   },
   {
     "nameDetail": "MacBook Pro (14-inch, 2026) Apple M5 Pro (15 CPU cores, 16 GPU cores)",
-    "mark": 29532
+    "mark": 29531
   },
   {
     "nameDetail": "Mac Studio (2025) Apple M4 Max (16 CPU cores, 40 GPU cores)",
-    "mark": 29101
+    "mark": 29097
   },
   {
     "nameDetail": "Mac Pro (2023) Apple M2 Ultra (24 CPU cores, 60 GPU cores)",
@@ -149,7 +149,7 @@
   },
   {
     "nameDetail": "MacBook Pro (16-inch, 2024) Apple M4 Max (16 CPU cores, 40 GPU cores)",
-    "mark": 28451
+    "mark": 28452
   },
   {
     "nameDetail": "Mac Studio (2023) Apple M2 Ultra (24 CPU cores, 60 GPU cores)",
@@ -161,7 +161,7 @@
   },
   {
     "nameDetail": "AMD Ryzen 9 9950X3D2",
-    "mark": 28142
+    "mark": 28145
   },
   {
     "nameDetail": "AMD Ryzen Threadripper 7960X",
@@ -169,7 +169,7 @@
   },
   {
     "nameDetail": "Intel Core Ultra 7 270K Plus",
-    "mark": 27227
+    "mark": 27208
   },
   {
     "nameDetail": "Snapdragon X2 Elite Extreme X2E-96-100",
@@ -177,59 +177,63 @@
   },
   {
     "nameDetail": "AMD Ryzen 9 9950X3D",
-    "mark": 26401
+    "mark": 26391
   },
   {
     "nameDetail": "Intel Core i9-14900KS",
-    "mark": 26270
+    "mark": 26291
   },
   {
     "nameDetail": "AMD Ryzen 9 9950X",
-    "mark": 26135
+    "mark": 26134
   },
   {
     "nameDetail": "Mac Studio (2025) Apple M4 Max (14 CPU cores, 32 GPU cores)",
-    "mark": 25817
+    "mark": 25818
   },
   {
     "nameDetail": "Intel Core Ultra 9 285K",
-    "mark": 25598
+    "mark": 25606
   },
   {
     "nameDetail": "MacBook Pro (16-inch, 2024) Apple M4 Max (14 CPU cores, 32 GPU cores)",
-    "mark": 25458
+    "mark": 25460
   },
   {
     "nameDetail": "MacBook Pro (14-inch, 2024) Apple M4 Max (14 CPU cores, 32 GPU cores)",
-    "mark": 25343
+    "mark": 25344
   },
   {
     "nameDetail": "Snapdragon X2 Elite Extreme X2E-94-100",
-    "mark": 24998
+    "mark": 24996
   },
   {
     "nameDetail": "Mac mini (2024) Apple M4 Pro (14 CPU cores, 20 GPU cores)",
-    "mark": 24840
+    "mark": 24845
   },
   {
     "nameDetail": "MacBook Pro (16-inch, 2024) Apple M4 Pro (14 CPU cores, 20 GPU cores)",
-    "mark": 24779
+    "mark": 24782
   },
   {
     "nameDetail": "MacBook Pro (14-inch, 2024) Apple M4 Pro (14 CPU cores, 20 GPU cores)",
-    "mark": 24735
+    "mark": 24741
   },
   {
     "nameDetail": "MacBook Pro (16-inch, Nov 2023) Apple M3 Max (16 CPU cores, 40 GPU cores)",
-    "mark": 24724
+    "mark": 24728
   },
   {
     "nameDetail": "MacBook Pro (14-inch, Nov 2023) Apple M3 Max (16 CPU cores, 40 GPU cores)",
-    "mark": 24579
+    "mark": 24589
   },
   {
     "nameDetail": "Intel Core i9-13900KS",
     "mark": 24554
+  },
+  {
+    "nameDetail": "AMD Ryzen Threadripper PRO 3995WX",
+    "mark": 24407
   },
   {
     "nameDetail": "AMD Ryzen Threadripper PRO 5975WX",
@@ -241,35 +245,35 @@
   },
   {
     "nameDetail": "Intel Core Ultra 7 265K",
-    "mark": 23510
+    "mark": 23513
   },
   {
     "nameDetail": "Intel Core Ultra 7 265KF",
-    "mark": 23215
+    "mark": 23231
   },
   {
     "nameDetail": "Intel Core i9-14900KF",
-    "mark": 22875
+    "mark": 22843
   },
   {
     "nameDetail": "AMD Ryzen 9 7950X",
-    "mark": 22612
+    "mark": 22617
   },
   {
     "nameDetail": "Intel Core i9-13900K",
-    "mark": 22548
+    "mark": 22525
   },
   {
     "nameDetail": "AMD Ryzen 9 9900X",
-    "mark": 22281
+    "mark": 22289
   },
   {
     "nameDetail": "MacBook Pro (14-inch, Nov 2023) Apple M3 Max (14 CPU cores, 30 GPU cores)",
-    "mark": 22219
+    "mark": 22220
   },
   {
     "nameDetail": "AMD Ryzen 9 7950X3D",
-    "mark": 22210
+    "mark": 22195
   },
   {
     "nameDetail": "Snapdragon X2 Elite X2E-90-100",
@@ -277,31 +281,31 @@
   },
   {
     "nameDetail": "MacBook Pro (16-inch, Nov 2023) Apple M3 Max (14 CPU cores, 30 GPU cores)",
-    "mark": 22077
+    "mark": 22065
   },
   {
     "nameDetail": "Intel Core i9-14900K",
-    "mark": 21974
+    "mark": 22005
   },
   {
     "nameDetail": "Mac mini (2024) Apple M4 Pro (12 CPU cores, 16 GPU cores)",
-    "mark": 21955
+    "mark": 21958
   },
   {
     "nameDetail": "Mac mini (2026) Apple M6 (12 CPU cores, 12 GPU cores)",
-    "mark": 21855
+    "mark": 21856
   },
   {
     "nameDetail": "MacBook Pro (14-inch, M6) Apple M6 (12 CPU cores, 12 GPU cores)",
-    "mark": 21746
+    "mark": 21755
   },
   {
     "nameDetail": "MacBook Pro (14-inch, 2024) Apple M4 Pro (12 CPU cores, 16 GPU cores)",
-    "mark": 21667
+    "mark": 21665
   },
   {
     "nameDetail": "Intel Core Ultra 5 250K Plus",
-    "mark": 21515
+    "mark": 21477
   },
   {
     "nameDetail": "Intel Core i7-14700KF",
@@ -309,7 +313,7 @@
   },
   {
     "nameDetail": "Intel Core i9-13900KF",
-    "mark": 21359
+    "mark": 21332
   },
   {
     "nameDetail": "AMD Ryzen Threadripper PRO 9955WX",
@@ -317,23 +321,27 @@
   },
   {
     "nameDetail": "AMD Ryzen AI Max+ 395",
-    "mark": 21165
+    "mark": 21141
   },
   {
     "nameDetail": "AMD Ryzen 9 9900X3D",
-    "mark": 20897
-  },
-  {
-    "nameDetail": "Intel Core i7-14700K",
-    "mark": 20836
+    "mark": 20915
   },
   {
     "nameDetail": "Snapdragon X2 Elite X2E-88-100",
-    "mark": 20815
+    "mark": 20839
   },
   {
     "nameDetail": "iMac (24-inch, 2026) Apple M6 (12 CPU cores, 12 GPU cores)",
-    "mark": 20805
+    "mark": 20806
+  },
+  {
+    "nameDetail": "Intel Core i7-14700K",
+    "mark": 20788
+  },
+  {
+    "nameDetail": "Intel Core Ultra 9 275HX",
+    "mark": 20605
   },
   {
     "nameDetail": "AMD Ryzen Threadripper PRO 5995WX",
@@ -342,10 +350,6 @@
   {
     "nameDetail": "AMD Ryzen Threadripper PRO 7945WX",
     "mark": 20594
-  },
-  {
-    "nameDetail": "Intel Core Ultra 9 275HX",
-    "mark": 20571
   },
   {
     "nameDetail": "AMD Ryzen Threadripper 3990X",
@@ -365,15 +369,15 @@
   },
   {
     "nameDetail": "AMD Ryzen AI Max+ 392",
-    "mark": 20033
+    "mark": 20061
   },
   {
     "nameDetail": "AMD Ryzen AI Max+ PRO 395",
-    "mark": 19969
+    "mark": 20023
   },
   {
     "nameDetail": "AMD Ryzen 9 7945HX3D",
-    "mark": 19962
+    "mark": 19906
   },
   {
     "nameDetail": "Intel Xeon w7-2495X",
@@ -385,19 +389,19 @@
   },
   {
     "nameDetail": "AMD Ryzen 7 9850X3D",
-    "mark": 19530
+    "mark": 19524
   },
   {
     "nameDetail": "AMD Ryzen 9 7900X3D",
-    "mark": 19392
+    "mark": 19403
   },
   {
     "nameDetail": "Intel Core i7-13700K",
-    "mark": 19269
+    "mark": 19264
   },
   {
     "nameDetail": "AMD Ryzen 9 7900X",
-    "mark": 19253
+    "mark": 19259
   },
   {
     "nameDetail": "AMD Ryzen Threadripper PRO 5965WX",
@@ -405,31 +409,31 @@
   },
   {
     "nameDetail": "AMD Ryzen Threadripper 3970X",
-    "mark": 18760
+    "mark": 18844
   },
   {
     "nameDetail": "AMD Ryzen 7 9800X3D",
-    "mark": 18720
+    "mark": 18717
   },
   {
     "nameDetail": "AMD Ryzen 9 7945HX",
-    "mark": 18661
+    "mark": 18674
+  },
+  {
+    "nameDetail": "Intel Core i7-13700KF",
+    "mark": 18622
   },
   {
     "nameDetail": "AMD Ryzen AI Max PRO 390",
     "mark": 18541
   },
   {
-    "nameDetail": "Intel Core i7-13700KF",
-    "mark": 18519
+    "nameDetail": "AMD Ryzen 9 7900",
+    "mark": 18536
   },
   {
     "nameDetail": "Intel Core i9-13900",
     "mark": 18514
-  },
-  {
-    "nameDetail": "AMD Ryzen 9 7900",
-    "mark": 18485
   },
   {
     "nameDetail": "iMac (24-inch, 2026) Apple M6 (10 CPU cores, 10 GPU cores)",
@@ -440,16 +444,16 @@
     "mark": 18101
   },
   {
-    "nameDetail": "Intel Core i7-14700F",
-    "mark": 17931
-  },
-  {
     "nameDetail": "MacBook Pro (14-inch, 2025) Apple M5 (10 CPU cores, 10 GPU cores)",
-    "mark": 17925
+    "mark": 17923
   },
   {
     "nameDetail": "Intel Core i9-14900",
-    "mark": 17881
+    "mark": 17917
+  },
+  {
+    "nameDetail": "Intel Core i7-14700F",
+    "mark": 17912
   },
   {
     "nameDetail": "AMD Ryzen 7 9700X",
@@ -461,55 +465,55 @@
   },
   {
     "nameDetail": "Mac Studio (2023) Apple M2 Max (12 CPU cores, 38 GPU cores)",
-    "mark": 17328
+    "mark": 17339
   },
   {
     "nameDetail": "Intel Core i5-14600KF",
-    "mark": 17165
+    "mark": 17150
   },
   {
     "nameDetail": "AMD Ryzen AI Max 390",
-    "mark": 17138
+    "mark": 17142
   },
   {
     "nameDetail": "Intel Core i5-14600K",
-    "mark": 17067
+    "mark": 17068
   },
   {
     "nameDetail": "MacBook Air (15-inch, 2026) Apple M5 (10 CPU cores, 10 GPU cores)",
-    "mark": 17067
+    "mark": 17065
   },
   {
     "nameDetail": "MacBook Air (13-inch, 2026) Apple M5 (10 CPU cores, 10 GPU cores)",
-    "mark": 17062
+    "mark": 17057
   },
   {
     "nameDetail": "MacBook Air (13-inch, 2026) Apple M5 (10 CPU cores, 8 GPU cores)",
-    "mark": 17062
+    "mark": 17057
   },
   {
     "nameDetail": "MacBook Pro (16-inch, 2023) Apple M2 Max (12 CPU cores, 30 GPU cores)",
-    "mark": 17009
+    "mark": 17004
   },
   {
     "nameDetail": "MacBook Pro (16-inch, 2023) Apple M2 Max (12 CPU cores, 38 GPU cores)",
-    "mark": 17009
+    "mark": 17004
   },
   {
     "nameDetail": "Intel Core i9-14900HX",
-    "mark": 16951
-  },
-  {
-    "nameDetail": "MacBook Pro (16-inch, Nov 2023) Apple M3 Pro (12 CPU cores, 18 GPU cores)",
-    "mark": 16948
+    "mark": 16967
   },
   {
     "nameDetail": "Intel Core i7-14700",
-    "mark": 16937
+    "mark": 16955
+  },
+  {
+    "nameDetail": "MacBook Pro (16-inch, Nov 2023) Apple M3 Pro (12 CPU cores, 18 GPU cores)",
+    "mark": 16952
   },
   {
     "nameDetail": "MacBook Pro (14-inch, Nov 2023) Apple M3 Pro (12 CPU cores, 18 GPU cores)",
-    "mark": 16658
+    "mark": 16666
   },
   {
     "nameDetail": "Snapdragon X Elite X1E-84-100",
@@ -520,20 +524,20 @@
     "mark": 16581
   },
   {
-    "nameDetail": "Intel Core i5-13600KF",
-    "mark": 16579
-  },
-  {
     "nameDetail": "MacBook Pro (14-inch, 2023) Apple M2 Pro (12 CPU cores, 19 GPU cores)",
     "mark": 16579
   },
   {
     "nameDetail": "Intel Core i9-12900K",
-    "mark": 16565
+    "mark": 16533
+  },
+  {
+    "nameDetail": "Intel Core i5-13600KF",
+    "mark": 16512
   },
   {
     "nameDetail": "MacBook Pro (16-inch, 2023) Apple M2 Pro (12 CPU cores, 19 GPU cores)",
-    "mark": 16413
+    "mark": 16400
   },
   {
     "nameDetail": "Mac mini (2023) Apple M2 Pro (12 CPU cores, 19 GPU cores)",
@@ -544,12 +548,12 @@
     "mark": 16298
   },
   {
-    "nameDetail": "AMD Ryzen AI 9 HX 375",
-    "mark": 16031
+    "nameDetail": "Intel Core i5-13600K",
+    "mark": 16036
   },
   {
-    "nameDetail": "Intel Core i5-13600K",
-    "mark": 16028
+    "nameDetail": "AMD Ryzen AI 9 HX 375",
+    "mark": 16031
   },
   {
     "nameDetail": "AMD Ryzen Threadripper PRO 5945WX",
@@ -557,23 +561,23 @@
   },
   {
     "nameDetail": "Intel Core i7-13700",
-    "mark": 15831
+    "mark": 15827
   },
   {
     "nameDetail": "AMD Ryzen 7 7800X3D",
-    "mark": 15599
+    "mark": 15596
   },
   {
     "nameDetail": "Intel Core i7-13700F",
-    "mark": 15512
+    "mark": 15515
   },
   {
     "nameDetail": "Intel Core i9-12900KF",
-    "mark": 15483
+    "mark": 15512
   },
   {
     "nameDetail": "AMD Ryzen 9 7845HX",
-    "mark": 15467
+    "mark": 15485
   },
   {
     "nameDetail": "iMac (24-inch, 2024) Apple M4 (10 CPU cores, 10 GPU cores)",
@@ -581,11 +585,11 @@
   },
   {
     "nameDetail": "AMD Ryzen 9 5950X",
-    "mark": 15346
+    "mark": 15363
   },
   {
     "nameDetail": "Mac mini (2024) Apple M4 (10 CPU cores, 10 GPU cores)",
-    "mark": 15285
+    "mark": 15283
   },
   {
     "nameDetail": "MacBook Pro (14-inch, Nov 2023) Apple M3 Pro (11 CPU cores, 14 GPU cores)",
@@ -596,40 +600,40 @@
     "mark": 15253
   },
   {
-    "nameDetail": "Intel Core i7-12700K",
-    "mark": 15225
+    "nameDetail": "AMD Ryzen 7 7700",
+    "mark": 15219
   },
   {
-    "nameDetail": "AMD Ryzen 7 7700",
-    "mark": 15221
+    "nameDetail": "Intel Core i7-12700K",
+    "mark": 15179
   },
   {
     "nameDetail": "MacBook Pro (14-inch, 2024) Apple M4 (10 CPU cores, 10 GPU cores)",
-    "mark": 15169
+    "mark": 15172
   },
   {
     "nameDetail": "AMD Ryzen AI 9 HX 370",
-    "mark": 15097
+    "mark": 15104
   },
   {
     "nameDetail": "MacBook Air (15-inch, 2025) Apple M4 (10 CPU cores, 10 GPU cores)",
-    "mark": 15040
+    "mark": 15046
   },
   {
     "nameDetail": "MacBook Air (13-inch, 2025) Apple M4 (10 CPU cores, 8 GPU cores)",
-    "mark": 15037
+    "mark": 15035
   },
   {
     "nameDetail": "MacBook Air (13-inch, 2025) Apple M4 (10 CPU cores, 10 GPU cores)",
-    "mark": 15037
-  },
-  {
-    "nameDetail": "Intel Core Ultra 9 285H",
-    "mark": 15006
+    "mark": 15035
   },
   {
     "nameDetail": "AMD Ryzen 7 7700X",
-    "mark": 14987
+    "mark": 15012
+  },
+  {
+    "nameDetail": "Intel Core Ultra 9 285H",
+    "mark": 15005
   },
   {
     "nameDetail": "AMD EPYC 7F52",
@@ -645,27 +649,27 @@
   },
   {
     "nameDetail": "Intel Core i7-14700HX",
-    "mark": 14450
+    "mark": 14433
+  },
+  {
+    "nameDetail": "AMD Ryzen AI Max+ 388",
+    "mark": 14400
   },
   {
     "nameDetail": "Intel Xeon w5-2465X",
     "mark": 14359
   },
   {
-    "nameDetail": "AMD Ryzen 5 9600X",
-    "mark": 14344
-  },
-  {
-    "nameDetail": "AMD Ryzen AI Max+ 388",
-    "mark": 14334
-  },
-  {
     "nameDetail": "Mac Studio Apple M1 Max (10 cores)",
-    "mark": 14325
+    "mark": 14327
+  },
+  {
+    "nameDetail": "AMD Ryzen 5 9600X",
+    "mark": 14322
   },
   {
     "nameDetail": "MacBook Pro (16-inch, 2021) Apple M1 Max (10 cores)",
-    "mark": 14152
+    "mark": 14148
   },
   {
     "nameDetail": "Intel Core i9-10920X",
@@ -673,23 +677,19 @@
   },
   {
     "nameDetail": "Intel Core i7-12700KF",
-    "mark": 14108
-  },
-  {
-    "nameDetail": "Snapdragon X Elite X1E-80-100",
-    "mark": 14098
+    "mark": 14120
   },
   {
     "nameDetail": "MacBook Pro (14-inch, 2021) Apple M1 Max (10 cores)",
     "mark": 14095
   },
   {
-    "nameDetail": "Intel Core i9-10980XE",
-    "mark": 14049
+    "nameDetail": "Snapdragon X Elite X1E-80-100",
+    "mark": 14092
   },
   {
     "nameDetail": "Intel Core i9-12900",
-    "mark": 13995
+    "mark": 13967
   },
   {
     "nameDetail": "Intel Core i5-14600",
@@ -697,7 +697,7 @@
   },
   {
     "nameDetail": "MacBook Pro (14-inch, 2021) Apple M1 Pro (10 cores)",
-    "mark": 13937
+    "mark": 13939
   },
   {
     "nameDetail": "Mac mini (2023) Apple M2 Pro (10 CPU cores, 16 GPU cores)",
@@ -712,8 +712,8 @@
     "mark": 13896
   },
   {
-    "nameDetail": "AMD Ryzen 9 5900X",
-    "mark": 13824
+    "nameDetail": "Intel Core i9-10980XE",
+    "mark": 13846
   },
   {
     "nameDetail": "Intel Core i5-13600",
@@ -724,8 +724,12 @@
     "mark": 13820
   },
   {
+    "nameDetail": "AMD Ryzen 9 5900X",
+    "mark": 13819
+  },
+  {
     "nameDetail": "Intel Core i7-14650HX",
-    "mark": 13743
+    "mark": 13730
   },
   {
     "nameDetail": "Mac Pro (Late 2019) Intel Xeon W-3265M (24 cores)",
@@ -737,15 +741,15 @@
   },
   {
     "nameDetail": "MacBook Pro (14-inch, 2023) Apple M2 Pro (10 CPU cores, 16 GPU cores)",
-    "mark": 13679
+    "mark": 13682
+  },
+  {
+    "nameDetail": "Intel Core i5-13500",
+    "mark": 13672
   },
   {
     "nameDetail": "AMD Ryzen 7 7745HX",
     "mark": 13666
-  },
-  {
-    "nameDetail": "Intel Core i5-13500",
-    "mark": 13661
   },
   {
     "nameDetail": "AMD Ryzen 5 9600",
@@ -753,19 +757,19 @@
   },
   {
     "nameDetail": "AMD Ryzen 5 7600X",
-    "mark": 13611
+    "mark": 13598
   },
   {
     "nameDetail": "AMD Ryzen 7 8700F",
-    "mark": 13537
+    "mark": 13555
   },
   {
     "nameDetail": "Snapdragon X Elite X1E-78-100",
-    "mark": 13511
+    "mark": 13544
   },
   {
     "nameDetail": "Intel Core Ultra 7 255H",
-    "mark": 13445
+    "mark": 13442
   },
   {
     "nameDetail": "Snapdragon X Plus X1P-64-100",
@@ -773,7 +777,7 @@
   },
   {
     "nameDetail": "iMac (24-inch, 2024) Apple M4 (8 CPU cores, 8 GPU cores)",
-    "mark": 13356
+    "mark": 13360
   },
   {
     "nameDetail": "AMD Ryzen Threadripper PRO 3955WX",
@@ -781,7 +785,7 @@
   },
   {
     "nameDetail": "AMD Ryzen AI 9 365",
-    "mark": 13304
+    "mark": 13311
   },
   {
     "nameDetail": "Intel Xeon W-2295",
@@ -789,19 +793,15 @@
   },
   {
     "nameDetail": "Intel Core i9-11900K",
-    "mark": 13224
+    "mark": 13190
   },
   {
     "nameDetail": "AMD Ryzen 5 7600",
-    "mark": 12909
+    "mark": 12905
   },
   {
     "nameDetail": "Intel Core i5-12600K",
-    "mark": 12854
-  },
-  {
-    "nameDetail": "Intel Core i7-12700F",
-    "mark": 12714
+    "mark": 12845
   },
   {
     "nameDetail": "Intel Core i7-13700T",
@@ -812,20 +812,24 @@
     "mark": 12659
   },
   {
+    "nameDetail": "Intel Core i7-12700F",
+    "mark": 12646
+  },
+  {
     "nameDetail": "Intel Core i9-10940X",
     "mark": 12589
   },
   {
-    "nameDetail": "AMD Ryzen 5 7500F",
-    "mark": 12483
+    "nameDetail": "AMD Ryzen 9 3950X",
+    "mark": 12485
   },
   {
-    "nameDetail": "AMD Ryzen 9 3950X",
-    "mark": 12483
+    "nameDetail": "AMD Ryzen 5 7500F",
+    "mark": 12473
   },
   {
     "nameDetail": "Intel Core i5-14500",
-    "mark": 12360
+    "mark": 12375
   },
   {
     "nameDetail": "Mac Pro (Late 2019) Intel Xeon W-3245 (16 cores)",
@@ -841,27 +845,27 @@
   },
   {
     "nameDetail": "AMD Ryzen 9 8945HS",
-    "mark": 12169
+    "mark": 12160
   },
   {
     "nameDetail": "Intel Core i5-13500E",
     "mark": 12158
   },
   {
-    "nameDetail": "AMD Ryzen 9 3900",
-    "mark": 12108
-  },
-  {
     "nameDetail": "Intel Core i5-12600KF",
-    "mark": 12098
+    "mark": 12119
   },
   {
     "nameDetail": "AMD Ryzen 9 7940HS",
-    "mark": 12062
+    "mark": 12072
+  },
+  {
+    "nameDetail": "AMD Ryzen 9 3900",
+    "mark": 12069
   },
   {
     "nameDetail": "AMD Ryzen 7 7840HS",
-    "mark": 12026
+    "mark": 12001
   },
   {
     "nameDetail": "AMD Ryzen 9 5900",
@@ -869,7 +873,7 @@
   },
   {
     "nameDetail": "AMD Ryzen 7 5800X3D",
-    "mark": 11747
+    "mark": 11740
   },
   {
     "nameDetail": "Intel Core i9-7940X",
@@ -877,7 +881,7 @@
   },
   {
     "nameDetail": "Intel Core Ultra 9 185H",
-    "mark": 11699
+    "mark": 11696
   },
   {
     "nameDetail": "AMD Ryzen Threadripper 2990WX",
@@ -885,11 +889,11 @@
   },
   {
     "nameDetail": "AMD Ryzen 9 3900X",
-    "mark": 11679
+    "mark": 11675
   },
   {
     "nameDetail": "AMD Ryzen 7 8845HS",
-    "mark": 11676
+    "mark": 11665
   },
   {
     "nameDetail": "iMac (24-inch, 2023) Apple M3 (8 CPU cores, 8 GPU cores)",
@@ -908,20 +912,16 @@
     "mark": 11527
   },
   {
-    "nameDetail": "AMD Ryzen 7 PRO 7840HS",
-    "mark": 11492
-  },
-  {
     "nameDetail": "AMD Ryzen AI Max PRO 380",
     "mark": 11449
   },
   {
     "nameDetail": "Intel Core Ultra 5 225H",
-    "mark": 11443
+    "mark": 11433
   },
   {
     "nameDetail": "Intel Core i5-14400F",
-    "mark": 11422
+    "mark": 11420
   },
   {
     "nameDetail": "Intel Core i5-14500HX",
@@ -929,7 +929,7 @@
   },
   {
     "nameDetail": "AMD Ryzen AI 7 350",
-    "mark": 11325
+    "mark": 11328
   },
   {
     "nameDetail": "AMD Ryzen 7 7840U",
@@ -937,39 +937,43 @@
   },
   {
     "nameDetail": "AMD Ryzen 7 5800X",
-    "mark": 11268
+    "mark": 11265
   },
   {
     "nameDetail": "Intel Core i5-13400",
-    "mark": 11219
+    "mark": 11225
   },
   {
     "nameDetail": "MacBook Pro (14-inch, 2021) Apple M1 Pro (8 cores)",
-    "mark": 11203
+    "mark": 11201
   },
   {
     "nameDetail": "Intel Xeon E5-2696 v4",
-    "mark": 11089
+    "mark": 11098
+  },
+  {
+    "nameDetail": "AMD Ryzen 7 PRO 7840HS",
+    "mark": 11087
   },
   {
     "nameDetail": "Intel Xeon W-3235",
     "mark": 11073
   },
   {
-    "nameDetail": "Intel Core i5-13400F",
-    "mark": 11041
-  },
-  {
     "nameDetail": "Intel Core i7-11700KF",
     "mark": 11035
   },
   {
-    "nameDetail": "Intel Core i9-11900F",
-    "mark": 10981
+    "nameDetail": "Intel Core i5-13400F",
+    "mark": 11027
   },
   {
     "nameDetail": "AMD Ryzen 7 5700X3D",
-    "mark": 10966
+    "mark": 10983
+  },
+  {
+    "nameDetail": "Intel Core i9-11900F",
+    "mark": 10981
   },
   {
     "nameDetail": "Intel Xeon E5-2699 v4",
@@ -977,15 +981,15 @@
   },
   {
     "nameDetail": "AMD Ryzen 7 5700X",
-    "mark": 10858
-  },
-  {
-    "nameDetail": "Intel Core i5-14400",
-    "mark": 10857
+    "mark": 10856
   },
   {
     "nameDetail": "Intel Core i9-11900KF",
     "mark": 10839
+  },
+  {
+    "nameDetail": "Intel Core i5-14400",
+    "mark": 10811
   },
   {
     "nameDetail": "Snapdragon X Plus X1P-42-100",
@@ -993,27 +997,27 @@
   },
   {
     "nameDetail": "AMD Ryzen Z1 Extreme",
-    "mark": 10766
+    "mark": 10775
+  },
+  {
+    "nameDetail": "Intel Core i9-10850K",
+    "mark": 10716
   },
   {
     "nameDetail": "Intel Core i7-6950X",
     "mark": 10708
   },
   {
-    "nameDetail": "Intel Core i9-10850K",
-    "mark": 10704
-  },
-  {
     "nameDetail": "iMac Pro (Late 2017) Intel Xeon W-2191B (18 cores)",
     "mark": 10689
   },
   {
-    "nameDetail": "Intel Core i7-11700K",
-    "mark": 10661
-  },
-  {
     "nameDetail": "Intel Core i5-13500T",
     "mark": 10651
+  },
+  {
+    "nameDetail": "Intel Core i7-11700K",
+    "mark": 10642
   },
   {
     "nameDetail": "Mac Pro (Late 2019) Intel Xeon W-3235 (12 cores)",
@@ -1033,7 +1037,7 @@
   },
   {
     "nameDetail": "Intel Core i9-10900K",
-    "mark": 10466
+    "mark": 10492
   },
   {
     "nameDetail": "Intel Core i9-9900X",
@@ -1045,19 +1049,19 @@
   },
   {
     "nameDetail": "AMD Ryzen 5 7640HS",
-    "mark": 10259
-  },
-  {
-    "nameDetail": "Intel Xeon E5-2697A v4",
-    "mark": 10234
+    "mark": 10257
   },
   {
     "nameDetail": "Intel Core i5-14500T",
-    "mark": 10217
+    "mark": 10235
+  },
+  {
+    "nameDetail": "Intel Xeon E5-2697A v4",
+    "mark": 10223
   },
   {
     "nameDetail": "Snapdragon X X1-26-100",
-    "mark": 10129
+    "mark": 10144
   },
   {
     "nameDetail": "Intel Core i9-10900X",
@@ -1065,15 +1069,11 @@
   },
   {
     "nameDetail": "AMD Ryzen 9 6900HX",
-    "mark": 10010
+    "mark": 10019
   },
   {
     "nameDetail": "AMD Ryzen 5 PRO 7640HS",
     "mark": 9977
-  },
-  {
-    "nameDetail": "Intel Core i9-11900",
-    "mark": 9949
   },
   {
     "nameDetail": "Intel Xeon W-2255",
@@ -1093,7 +1093,7 @@
   },
   {
     "nameDetail": "AMD Ryzen 7 5700G",
-    "mark": 9873
+    "mark": 9875
   },
   {
     "nameDetail": "Intel Core i9-10900F",
@@ -1108,8 +1108,12 @@
     "mark": 9813
   },
   {
+    "nameDetail": "Intel Core i9-11900",
+    "mark": 9760
+  },
+  {
     "nameDetail": "Mac mini (2023) Apple M2 (8 CPU cores, 10 GPU cores)",
-    "mark": 9762
+    "mark": 9760
   },
   {
     "nameDetail": "AMD Ryzen 7 PRO 250",
@@ -1124,28 +1128,28 @@
     "mark": 9711
   },
   {
-    "nameDetail": "AMD Ryzen 5 5600X3D",
-    "mark": 9703
-  },
-  {
     "nameDetail": "Intel Core i9-10910",
     "mark": 9703
   },
   {
+    "nameDetail": "AMD Ryzen 5 5600X3D",
+    "mark": 9697
+  },
+  {
+    "nameDetail": "Intel Core i7-12700T",
+    "mark": 9686
+  },
+  {
     "nameDetail": "AMD Ryzen 7 5700",
-    "mark": 9662
+    "mark": 9677
   },
   {
     "nameDetail": "MacBook Air (2022) Apple M2 (8 cores)",
-    "mark": 9659
+    "mark": 9660
   },
   {
     "nameDetail": "MacBook Pro (13-inch, 2022) Apple M2 (8 cores)",
     "mark": 9644
-  },
-  {
-    "nameDetail": "Intel Core i7-12700T",
-    "mark": 9624
   },
   {
     "nameDetail": "Intel Core i9-7900X",
@@ -1157,31 +1161,31 @@
   },
   {
     "nameDetail": "Intel Core i5-12600",
-    "mark": 9528
+    "mark": 9565
   },
   {
     "nameDetail": "Intel Xeon W-2150B",
     "mark": 9493
   },
   {
-    "nameDetail": "AMD Ryzen 7 8840HS",
-    "mark": 9489
+    "nameDetail": "AMD Ryzen 7 5800",
+    "mark": 9480
+  },
+  {
+    "nameDetail": "Intel Core Ultra 7 268V",
+    "mark": 9455
   },
   {
     "nameDetail": "Intel Core i5-13400T",
     "mark": 9450
   },
   {
-    "nameDetail": "Intel Core Ultra 7 268V",
-    "mark": 9449
-  },
-  {
-    "nameDetail": "AMD Ryzen 7 5800",
-    "mark": 9384
+    "nameDetail": "AMD Ryzen 7 8840HS",
+    "mark": 9441
   },
   {
     "nameDetail": "AMD Ryzen 7 6800HS",
-    "mark": 9376
+    "mark": 9371
   },
   {
     "nameDetail": "Intel Core i7-9800X",
@@ -1189,23 +1193,23 @@
   },
   {
     "nameDetail": "AMD Ryzen 7 6800H",
-    "mark": 9355
-  },
-  {
-    "nameDetail": "Intel Core i5-12400F",
-    "mark": 9352
+    "mark": 9362
   },
   {
     "nameDetail": "Intel Core i9-9900KF",
-    "mark": 9350
+    "mark": 9358
   },
   {
     "nameDetail": "Intel Core i5-11600KF",
-    "mark": 9342
+    "mark": 9358
+  },
+  {
+    "nameDetail": "Intel Core i5-12400F",
+    "mark": 9357
   },
   {
     "nameDetail": "AMD Ryzen 7 PRO 7840U",
-    "mark": 9328
+    "mark": 9326
   },
   {
     "nameDetail": "Intel Core i5-14600T",
@@ -1216,36 +1220,36 @@
     "mark": 9255
   },
   {
+    "nameDetail": "Intel Core Ultra 7 258V",
+    "mark": 9247
+  },
+  {
     "nameDetail": "AMD Ryzen 7 3800X",
     "mark": 9246
-  },
-  {
-    "nameDetail": "Intel Core Ultra 7 258V",
-    "mark": 9244
-  },
-  {
-    "nameDetail": "AMD Ryzen 9 6900HS",
-    "mark": 9199
   },
   {
     "nameDetail": "Intel Core i7-10700K",
     "mark": 9197
   },
   {
-    "nameDetail": "AMD Ryzen 5 5600X",
+    "nameDetail": "AMD Ryzen 9 6900HS",
     "mark": 9194
   },
   {
+    "nameDetail": "AMD Ryzen 5 5600X",
+    "mark": 9189
+  },
+  {
     "nameDetail": "Intel Core i7-11700F",
-    "mark": 9143
+    "mark": 9164
   },
   {
     "nameDetail": "Intel Core i9-9900K",
-    "mark": 9126
+    "mark": 9131
   },
   {
     "nameDetail": "AMD Ryzen 5 5600",
-    "mark": 9110
+    "mark": 9113
   },
   {
     "nameDetail": "AMD Ryzen AI 5 340 w/ Radeon 840M",
@@ -1264,12 +1268,12 @@
     "mark": 9028
   },
   {
-    "nameDetail": "Intel Core i7-11700",
-    "mark": 9025
+    "nameDetail": "Intel Core Ultra 7 256V",
+    "mark": 9019
   },
   {
-    "nameDetail": "Intel Core Ultra 7 256V",
-    "mark": 9009
+    "nameDetail": "Intel Core i7-11700",
+    "mark": 9012
   },
   {
     "nameDetail": "AMD Ryzen 7 PRO 5750G",
@@ -1277,11 +1281,11 @@
   },
   {
     "nameDetail": "AMD Ryzen 7 3700X",
-    "mark": 8861
+    "mark": 8864
   },
   {
-    "nameDetail": "Intel Xeon W-2145",
-    "mark": 8832
+    "nameDetail": "Intel Xeon E5-2673 v4",
+    "mark": 8837
   },
   {
     "nameDetail": "Intel Xeon E5-2683 v4",
@@ -1292,8 +1296,8 @@
     "mark": 8817
   },
   {
-    "nameDetail": "Intel Xeon E5-2673 v4",
-    "mark": 8814
+    "nameDetail": "Intel Xeon W-2145",
+    "mark": 8805
   },
   {
     "nameDetail": "AMD Ryzen 9 5980HX",
@@ -1301,19 +1305,23 @@
   },
   {
     "nameDetail": "AMD Ryzen 9 5900HX",
-    "mark": 8697
-  },
-  {
-    "nameDetail": "Intel Core Ultra 5 226V",
-    "mark": 8695
+    "mark": 8700
   },
   {
     "nameDetail": "iMac (27-inch Retina Mid 2020) Intel Core i9-10910 (10 cores)",
     "mark": 8694
   },
   {
+    "nameDetail": "Intel Core Ultra 5 226V",
+    "mark": 8688
+  },
+  {
     "nameDetail": "Intel Xeon W-2245",
     "mark": 8664
+  },
+  {
+    "nameDetail": "Intel Xeon E5-2680 v4",
+    "mark": 8591
   },
   {
     "nameDetail": "iMac Pro (Late 2017) Intel Xeon W-2150B (10 cores)",
@@ -1324,20 +1332,16 @@
     "mark": 8587
   },
   {
-    "nameDetail": "Intel Xeon E5-2680 v4",
-    "mark": 8568
-  },
-  {
     "nameDetail": "AMD Ryzen 5 8640U",
     "mark": 8567
   },
   {
-    "nameDetail": "Intel Core i7-7820X",
-    "mark": 8547
+    "nameDetail": "Intel Core i5-12400",
+    "mark": 8556
   },
   {
-    "nameDetail": "Intel Core i5-12400",
-    "mark": 8543
+    "nameDetail": "Intel Core i7-7820X",
+    "mark": 8547
   },
   {
     "nameDetail": "Mac mini (Late 2020) Apple M1 (8 cores)",
@@ -1349,11 +1353,11 @@
   },
   {
     "nameDetail": "AMD Ryzen 5 5600G",
-    "mark": 8378
+    "mark": 8381
   },
   {
     "nameDetail": "Intel Core i5-12500",
-    "mark": 8361
+    "mark": 8369
   },
   {
     "nameDetail": "iMac (24-inch Mid 2021) Apple M1 (8 cores)",
@@ -1365,15 +1369,15 @@
   },
   {
     "nameDetail": "MacBook Pro (13-inch Late 2020) Apple M1 (8 cores)",
-    "mark": 8341
+    "mark": 8345
   },
   {
-    "nameDetail": "Intel Core i7-9700KF",
-    "mark": 8331
+    "nameDetail": "Intel Xeon W-11955M",
+    "mark": 8307
   },
   {
     "nameDetail": "AMD Ryzen 7 7735HS",
-    "mark": 8288
+    "mark": 8289
   },
   {
     "nameDetail": "AMD Ryzen 5 PRO 5650G",
@@ -1388,6 +1392,10 @@
     "mark": 8228
   },
   {
+    "nameDetail": "Intel Core i7-9700KF",
+    "mark": 8219
+  },
+  {
     "nameDetail": "MacBook Air (Late 2020) Apple M1 (8 CPU cores, 8 GPU cores)",
     "mark": 8219
   },
@@ -1396,12 +1404,8 @@
     "mark": 8219
   },
   {
-    "nameDetail": "Intel Xeon W-11955M",
-    "mark": 8201
-  },
-  {
     "nameDetail": "AMD Ryzen 5 5500",
-    "mark": 8196
+    "mark": 8197
   },
   {
     "nameDetail": "AMD Ryzen 5 8640HS",
@@ -1412,12 +1416,12 @@
     "mark": 8147
   },
   {
-    "nameDetail": "Intel Core i7-10700F",
-    "mark": 8111
-  },
-  {
     "nameDetail": "Intel Core i9-9900",
     "mark": 8090
+  },
+  {
+    "nameDetail": "Intel Core i7-10700F",
+    "mark": 8089
   },
   {
     "nameDetail": "Intel Xeon E5-2690 v3",
@@ -1432,32 +1436,36 @@
     "mark": 8055
   },
   {
-    "nameDetail": "AMD Ryzen 5 PRO 7540U",
-    "mark": 8048
-  },
-  {
     "nameDetail": "Intel Xeon E5-2698 v3",
     "mark": 8032
   },
   {
     "nameDetail": "Intel Core i7-11800H",
-    "mark": 8012
+    "mark": 8018
   },
   {
     "nameDetail": "Intel Core i7-9700K",
-    "mark": 7986
+    "mark": 7979
   },
   {
     "nameDetail": "AMD Ryzen 5 PRO 6650H",
     "mark": 7978
   },
   {
+    "nameDetail": "AMD Ryzen 5 PRO 7540U",
+    "mark": 7977
+  },
+  {
     "nameDetail": "Intel Core i5-12500T",
     "mark": 7973
   },
   {
+    "nameDetail": "AMD Ryzen Z1",
+    "mark": 7969
+  },
+  {
     "nameDetail": "Intel Core i7-10700KF",
-    "mark": 7965
+    "mark": 7949
   },
   {
     "nameDetail": "Intel Xeon E5-2697 v3",
@@ -1469,11 +1477,11 @@
   },
   {
     "nameDetail": "Intel Core i3-14100F",
-    "mark": 7886
+    "mark": 7860
   },
   {
     "nameDetail": "Intel Core i5-11400F",
-    "mark": 7843
+    "mark": 7844
   },
   {
     "nameDetail": "AMD Ryzen 7 PRO 6850U",
@@ -1481,43 +1489,39 @@
   },
   {
     "nameDetail": "AMD Ryzen 7 5800H",
-    "mark": 7817
-  },
-  {
-    "nameDetail": "AMD Ryzen Z1",
-    "mark": 7776
-  },
-  {
-    "nameDetail": "Intel Core i7-11850H",
-    "mark": 7715
+    "mark": 7808
   },
   {
     "nameDetail": "Intel Core i7-8086K",
     "mark": 7711
   },
   {
+    "nameDetail": "Intel Core i7-11850H",
+    "mark": 7706
+  },
+  {
+    "nameDetail": "Intel Core i7-10700",
+    "mark": 7683
+  },
+  {
     "nameDetail": "AMD Ryzen 7 PRO 4750G",
     "mark": 7674
   },
   {
-    "nameDetail": "Intel Core i7-10700",
-    "mark": 7671
-  },
-  {
-    "nameDetail": "AMD Ryzen 5 6600H",
-    "mark": 7656
-  },
-  {
     "nameDetail": "AMD Ryzen 5 3600X",
-    "mark": 7655
+    "mark": 7646
   },
   {
     "nameDetail": "Intel Core i3-13100F",
-    "mark": 7654
+    "mark": 7646
+  },
+  {
+    "nameDetail": "AMD Ryzen 5 6600H",
+    "mark": 7643
   },
   {
     "nameDetail": "Mac Pro (Late 2019) Intel Xeon W-3223 (8 cores)",
-    "mark": 7632
+    "mark": 7637
   },
   {
     "nameDetail": "Intel Xeon W-2235",
@@ -1529,11 +1533,11 @@
   },
   {
     "nameDetail": "Intel Core i5-12400T",
-    "mark": 7602
+    "mark": 7594
   },
   {
     "nameDetail": "Intel Core i5-11400",
-    "mark": 7567
+    "mark": 7573
   },
   {
     "nameDetail": "Intel Core i5-11500",
@@ -1553,19 +1557,15 @@
   },
   {
     "nameDetail": "AMD Ryzen 5 3600",
-    "mark": 7460
+    "mark": 7473
   },
   {
     "nameDetail": "Intel Xeon E5-2667 v4",
-    "mark": 7388
+    "mark": 7406
   },
   {
     "nameDetail": "AMD Ryzen 7 2700X",
-    "mark": 7385
-  },
-  {
-    "nameDetail": "AMD Ryzen 5 PRO 215",
-    "mark": 7374
+    "mark": 7382
   },
   {
     "nameDetail": "Intel Xeon W-11855M",
@@ -1584,32 +1584,36 @@
     "mark": 7303
   },
   {
-    "nameDetail": "Intel Core i7-8700K",
-    "mark": 7278
+    "nameDetail": "AMD Ryzen 7 5825U",
+    "mark": 7279
   },
   {
     "nameDetail": "iMac Pro (Late 2017) Intel Xeon W-2140B (8 cores)",
     "mark": 7277
   },
   {
-    "nameDetail": "AMD Ryzen 7 5825U",
-    "mark": 7276
-  },
-  {
     "nameDetail": "MacBook Neo Apple A18 Pro (6 CPU cores, 5 GPU cores)",
-    "mark": 7271
-  },
-  {
-    "nameDetail": "AMD Ryzen 5 220",
-    "mark": 7265
+    "mark": 7270
   },
   {
     "nameDetail": "Intel Xeon W-10885M",
     "mark": 7264
   },
   {
+    "nameDetail": "AMD Ryzen 5 220",
+    "mark": 7263
+  },
+  {
     "nameDetail": "Intel Core i3-12100F",
     "mark": 7257
+  },
+  {
+    "nameDetail": "Intel Core i7-8700K",
+    "mark": 7256
+  },
+  {
+    "nameDetail": "Intel Core Ultra 7 165U",
+    "mark": 7235
   },
   {
     "nameDetail": "Intel Core i5-10600K",
@@ -1620,24 +1624,20 @@
     "mark": 7221
   },
   {
+    "nameDetail": "Intel Core i3-14100",
+    "mark": 7217
+  },
+  {
     "nameDetail": "Intel Core i9-9900T",
     "mark": 7216
   },
   {
-    "nameDetail": "Intel Core i3-14100",
-    "mark": 7195
-  },
-  {
-    "nameDetail": "Intel Core Ultra 7 165U",
-    "mark": 7183
+    "nameDetail": "AMD Ryzen 5 PRO 6650U",
+    "mark": 7079
   },
   {
     "nameDetail": "AMD Ryzen 7 4800HS",
-    "mark": 7092
-  },
-  {
-    "nameDetail": "AMD Ryzen 5 PRO 6650U",
-    "mark": 7079
+    "mark": 7065
   },
   {
     "nameDetail": "Intel Core i7-7800X",
@@ -1653,31 +1653,35 @@
   },
   {
     "nameDetail": "Intel Core i7-10870H",
-    "mark": 6997
+    "mark": 6995
   },
   {
     "nameDetail": "Intel Core Ultra 5 125U",
-    "mark": 6992
+    "mark": 6984
   },
   {
     "nameDetail": "Intel Core i7-11600H",
     "mark": 6948
   },
   {
-    "nameDetail": "AMD Ryzen 5 7535HS",
-    "mark": 6943
-  },
-  {
     "nameDetail": "Intel Xeon W-2135",
     "mark": 6939
+  },
+  {
+    "nameDetail": "AMD Ryzen 5 7535HS",
+    "mark": 6938
+  },
+  {
+    "nameDetail": "Intel Xeon E5-2670 v3",
+    "mark": 6919
   },
   {
     "nameDetail": "AMD Ryzen 5 6600U",
     "mark": 6909
   },
   {
-    "nameDetail": "Intel Xeon E5-2670 v3",
-    "mark": 6877
+    "nameDetail": "AMD Ryzen 5 PRO 215",
+    "mark": 6866
   },
   {
     "nameDetail": "Intel Xeon E-2236",
@@ -1685,7 +1689,7 @@
   },
   {
     "nameDetail": "AMD Ryzen 7 7730U",
-    "mark": 6803
+    "mark": 6809
   },
   {
     "nameDetail": "Intel Core i7-6850K",
@@ -1697,43 +1701,39 @@
   },
   {
     "nameDetail": "Intel Core i3-12100",
-    "mark": 6785
+    "mark": 6767
   },
   {
     "nameDetail": "Intel Core i7-9700",
-    "mark": 6758
+    "mark": 6759
   },
   {
     "nameDetail": "MacBook Pro (16-inch Late 2019) Intel Core i9-9980HK (8 cores)",
-    "mark": 6734
+    "mark": 6735
   },
   {
     "nameDetail": "AMD Ryzen 5 7535U",
-    "mark": 6730
+    "mark": 6713
   },
   {
     "nameDetail": "Intel Core i7-9700F",
     "mark": 6654
   },
   {
-    "nameDetail": "Intel Core i9-10885H",
-    "mark": 6644
+    "nameDetail": "Intel Core i5-11400H",
+    "mark": 6640
   },
   {
-    "nameDetail": "Intel Core i5-11400H",
-    "mark": 6641
+    "nameDetail": "Intel Core i9-10885H",
+    "mark": 6634
   },
   {
     "nameDetail": "AMD Ryzen 9 4900H",
-    "mark": 6611
+    "mark": 6621
   },
   {
     "nameDetail": "Intel Xeon E-2286M",
     "mark": 6610
-  },
-  {
-    "nameDetail": "AMD Ryzen 5 4500",
-    "mark": 6604
   },
   {
     "nameDetail": "AMD Ryzen 7 PRO 2700X",
@@ -1744,24 +1744,32 @@
     "mark": 6594
   },
   {
+    "nameDetail": "AMD Ryzen 5 4500",
+    "mark": 6589
+  },
+  {
+    "nameDetail": "AMD Ryzen 7 PRO 5875U",
+    "mark": 6571
+  },
+  {
     "nameDetail": "Intel Xeon W-1350",
     "mark": 6558
   },
   {
-    "nameDetail": "AMD Ryzen 7 PRO 5875U",
-    "mark": 6554
+    "nameDetail": "AMD Ryzen 5 PRO 4650G",
+    "mark": 6532
   },
   {
     "nameDetail": "Intel Core i7-10875H",
     "mark": 6526
   },
   {
-    "nameDetail": "AMD Ryzen 5 PRO 4650G",
-    "mark": 6525
+    "nameDetail": "AMD Ryzen 7 4800H",
+    "mark": 6522
   },
   {
-    "nameDetail": "AMD Ryzen 7 4800H",
-    "mark": 6521
+    "nameDetail": "Intel Core i9-9980HK",
+    "mark": 6500
   },
   {
     "nameDetail": "AMD Ryzen 7 1700X",
@@ -1769,34 +1777,30 @@
   },
   {
     "nameDetail": "AMD Ryzen 7 5800U",
-    "mark": 6486
+    "mark": 6487
   },
   {
     "nameDetail": "AMD Ryzen 5 PRO 3600",
     "mark": 6485
   },
   {
-    "nameDetail": "Intel Core i9-9980HK",
-    "mark": 6484
-  },
-  {
     "nameDetail": "Intel Core i5-10600",
     "mark": 6482
   },
   {
-    "nameDetail": "Intel Core 7 150U",
-    "mark": 6474
-  },
-  {
     "nameDetail": "AMD Ryzen 5 5600H",
-    "mark": 6471
+    "mark": 6481
   },
   {
     "nameDetail": "MacBook Pro (16-inch Late 2019) Intel Core i9-9880H (8 cores)",
-    "mark": 6459
+    "mark": 6461
   },
   {
     "nameDetail": "AMD Ryzen Threadripper 1900X",
+    "mark": 6458
+  },
+  {
+    "nameDetail": "Intel Core 7 150U",
     "mark": 6458
   },
   {
@@ -1813,15 +1817,15 @@
   },
   {
     "nameDetail": "Intel Core i9-9880H",
-    "mark": 6408
+    "mark": 6414
   },
   {
     "nameDetail": "Intel Core i7-8700",
-    "mark": 6391
+    "mark": 6395
   },
   {
     "nameDetail": "Intel Core i5-10400F",
-    "mark": 6374
+    "mark": 6387
   },
   {
     "nameDetail": "Intel Xeon E-2136",
@@ -1841,19 +1845,19 @@
   },
   {
     "nameDetail": "AMD Ryzen 7 2700",
-    "mark": 6307
+    "mark": 6315
+  },
+  {
+    "nameDetail": "Intel Core i5-10400",
+    "mark": 6303
   },
   {
     "nameDetail": "AMD Ryzen 9 4900HS",
     "mark": 6299
   },
   {
-    "nameDetail": "Intel Core i5-10400",
-    "mark": 6298
-  },
-  {
     "nameDetail": "Intel Core 5 120U",
-    "mark": 6283
+    "mark": 6273
   },
   {
     "nameDetail": "Intel Core i7-8700B",
@@ -1861,27 +1865,31 @@
   },
   {
     "nameDetail": "iMac (27-inch Retina Mid 2020) Intel Core i5-10500 (6 cores)",
-    "mark": 6237
+    "mark": 6239
   },
   {
     "nameDetail": "Intel Xeon W-2133",
     "mark": 6215
   },
   {
-    "nameDetail": "AMD Ryzen 5 3500X",
-    "mark": 6168
-  },
-  {
     "nameDetail": "Intel Core i5-11260H",
-    "mark": 6163
+    "mark": 6198
   },
   {
-    "nameDetail": "Intel Core i7-5930K",
-    "mark": 6151
+    "nameDetail": "AMD Ryzen 5 3500X",
+    "mark": 6162
+  },
+  {
+    "nameDetail": "Intel Core i5-10500",
+    "mark": 6150
   },
   {
     "nameDetail": "Intel Xeon E5-2640 v3",
     "mark": 6149
+  },
+  {
+    "nameDetail": "Intel Core i7-5930K",
+    "mark": 6141
   },
   {
     "nameDetail": "Intel Core i7-6800K",
@@ -1896,20 +1904,16 @@
     "mark": 6136
   },
   {
-    "nameDetail": "Intel Core i5-10500",
-    "mark": 6135
-  },
-  {
     "nameDetail": "Intel Core i5-11500T",
     "mark": 6134
   },
   {
     "nameDetail": "AMD Ryzen 7 PRO 5850U",
-    "mark": 6132
+    "mark": 6128
   },
   {
     "nameDetail": "Intel Xeon E5-1650 v4",
-    "mark": 6120
+    "mark": 6119
   },
   {
     "nameDetail": "AMD Ryzen 5 2600X",
@@ -1920,12 +1924,12 @@
     "mark": 6076
   },
   {
-    "nameDetail": "Intel Core i5-9600K",
-    "mark": 6010
+    "nameDetail": "MacBook Pro (15-inch Mid 2019) Intel Core i9-9980HK (8 cores)",
+    "mark": 6015
   },
   {
-    "nameDetail": "MacBook Pro (15-inch Mid 2019) Intel Core i9-9980HK (8 cores)",
-    "mark": 6007
+    "nameDetail": "Intel Core i5-9600K",
+    "mark": 6010
   },
   {
     "nameDetail": "Intel Core i5-9600KF",
@@ -1936,12 +1940,12 @@
     "mark": 5996
   },
   {
-    "nameDetail": "Intel Core i7-11375H",
-    "mark": 5984
+    "nameDetail": "Intel Core i5-8600K",
+    "mark": 5989
   },
   {
-    "nameDetail": "Intel Core i5-8600K",
-    "mark": 5976
+    "nameDetail": "Intel Core i7-11375H",
+    "mark": 5984
   },
   {
     "nameDetail": "Intel Core i7-10700T",
@@ -1953,27 +1957,27 @@
   },
   {
     "nameDetail": "Intel Xeon E5-2630 v4",
-    "mark": 5935
+    "mark": 5946
   },
   {
     "nameDetail": "AMD Ryzen 7 1700",
-    "mark": 5929
+    "mark": 5931
   },
   {
     "nameDetail": "AMD Ryzen 5 5625U",
-    "mark": 5870
-  },
-  {
-    "nameDetail": "AMD Ryzen 5 1600X",
-    "mark": 5856
+    "mark": 5871
   },
   {
     "nameDetail": "Intel Core i5-10505",
     "mark": 5856
   },
   {
+    "nameDetail": "AMD Ryzen 5 1600X",
+    "mark": 5849
+  },
+  {
     "nameDetail": "AMD Ryzen 5 3500",
-    "mark": 5829
+    "mark": 5835
   },
   {
     "nameDetail": "Intel Xeon E5-1650 v3",
@@ -1984,12 +1988,12 @@
     "mark": 5794
   },
   {
-    "nameDetail": "Intel Core i5-8600",
-    "mark": 5790
+    "nameDetail": "AMD Ryzen 5 5600U",
+    "mark": 5791
   },
   {
-    "nameDetail": "AMD Ryzen 5 5600U",
-    "mark": 5786
+    "nameDetail": "Intel Core i5-8600",
+    "mark": 5790
   },
   {
     "nameDetail": "Intel Core i5-10600T",
@@ -2012,8 +2016,12 @@
     "mark": 5723
   },
   {
+    "nameDetail": "AMD Ryzen 5 7530U",
+    "mark": 5720
+  },
+  {
     "nameDetail": "AMD Ryzen 5 4600H",
-    "mark": 5708
+    "mark": 5704
   },
   {
     "nameDetail": "AMD Ryzen 3 5300G",
@@ -2028,20 +2036,16 @@
     "mark": 5695
   },
   {
-    "nameDetail": "AMD Ryzen 5 7530U",
-    "mark": 5694
-  },
-  {
     "nameDetail": "AMD Ryzen 5 2600",
-    "mark": 5615
-  },
-  {
-    "nameDetail": "Intel Core i7-9850H",
-    "mark": 5599
+    "mark": 5620
   },
   {
     "nameDetail": "Intel Core i7-10850H",
-    "mark": 5592
+    "mark": 5603
+  },
+  {
+    "nameDetail": "Intel Core i7-9850H",
+    "mark": 5596
   },
   {
     "nameDetail": "MacBook Pro (15-inch Mid 2019) Intel Core i9-9880H (8 cores)",
@@ -2049,11 +2053,11 @@
   },
   {
     "nameDetail": "Intel Core i7-11370H",
-    "mark": 5557
+    "mark": 5572
   },
   {
     "nameDetail": "Intel Core i7-10750H",
-    "mark": 5555
+    "mark": 5552
   },
   {
     "nameDetail": "Intel Core i7-9700T",
@@ -2061,11 +2065,11 @@
   },
   {
     "nameDetail": "Intel Core i7-7700K",
-    "mark": 5526
+    "mark": 5507
   },
   {
     "nameDetail": "Intel Core i7-1265U",
-    "mark": 5487
+    "mark": 5500
   },
   {
     "nameDetail": "AMD Ryzen 5 PRO 5650U",
@@ -2073,7 +2077,7 @@
   },
   {
     "nameDetail": "AMD Ryzen 7 5700U",
-    "mark": 5440
+    "mark": 5438
   },
   {
     "nameDetail": "AMD Ryzen 5 1600",
@@ -2081,15 +2085,11 @@
   },
   {
     "nameDetail": "Mac mini (Late 2018) Intel Core i7-8700B (6 cores)",
-    "mark": 5405
+    "mark": 5400
   },
   {
     "nameDetail": "Intel Xeon E-2274G",
     "mark": 5385
-  },
-  {
-    "nameDetail": "Intel Core i5-11500H",
-    "mark": 5380
   },
   {
     "nameDetail": "AMD Ryzen 5 PRO 5675U",
@@ -2097,7 +2097,11 @@
   },
   {
     "nameDetail": "MacBook Pro (16-inch Late 2019) Intel Core i7-9750H (6 cores)",
-    "mark": 5355
+    "mark": 5357
+  },
+  {
+    "nameDetail": "Intel Core i5-11500H",
+    "mark": 5322
   },
   {
     "nameDetail": "Intel Xeon E-2276M",
@@ -2124,7 +2128,15 @@
     "mark": 5242
   },
   {
+    "nameDetail": "Intel Core i5-9600",
+    "mark": 5231
+  },
+  {
     "nameDetail": "AMD Ryzen 7 4700U",
+    "mark": 5205
+  },
+  {
+    "nameDetail": "Intel Core i7-9750H",
     "mark": 5196
   },
   {
@@ -2136,60 +2148,48 @@
     "mark": 5194
   },
   {
-    "nameDetail": "Intel Core i7-9750H",
-    "mark": 5191
+    "nameDetail": "AMD Ryzen 7 PRO 4750U",
+    "mark": 5193
   },
   {
     "nameDetail": "Intel Core i5-9400F",
-    "mark": 5173
+    "mark": 5177
   },
   {
     "nameDetail": "Intel Core i5-1235U",
-    "mark": 5170
+    "mark": 5164
   },
   {
     "nameDetail": "Intel Core i5-9500",
-    "mark": 5161
-  },
-  {
-    "nameDetail": "AMD Ryzen 7 PRO 4750U",
-    "mark": 5159
-  },
-  {
-    "nameDetail": "Intel Core i7-8850H",
-    "mark": 5133
+    "mark": 5156
   },
   {
     "nameDetail": "Intel Core i5-8400",
-    "mark": 5126
+    "mark": 5132
+  },
+  {
+    "nameDetail": "Intel Core i7-8850H",
+    "mark": 5128
+  },
+  {
+    "nameDetail": "Intel Core i5-10500H",
+    "mark": 5118
   },
   {
     "nameDetail": "Intel Xeon W-2125",
     "mark": 5108
   },
   {
-    "nameDetail": "Intel Core i5-9600",
-    "mark": 5092
-  },
-  {
     "nameDetail": "AMD Ryzen 3 4100",
     "mark": 5086
   },
   {
-    "nameDetail": "Intel Core i5-10500H",
-    "mark": 5054
-  },
-  {
     "nameDetail": "Intel Core i5-10400T",
-    "mark": 5054
+    "mark": 5075
   },
   {
     "nameDetail": "Intel Core i7-1068NG7",
     "mark": 5052
-  },
-  {
-    "nameDetail": "Intel Core i5-11320H",
-    "mark": 5022
   },
   {
     "nameDetail": "Intel Xeon E5-2670 v2",
@@ -2197,7 +2197,7 @@
   },
   {
     "nameDetail": "Intel Core i7-6700K",
-    "mark": 5015
+    "mark": 5017
   },
   {
     "nameDetail": "Intel Xeon E5-2667 v2",
@@ -2205,19 +2205,23 @@
   },
   {
     "nameDetail": "Intel Core i7-9750HF",
-    "mark": 5005
+    "mark": 5001
+  },
+  {
+    "nameDetail": "Intel Core i5-11320H",
+    "mark": 4998
   },
   {
     "nameDetail": "Intel Core i5-9400",
-    "mark": 4983
+    "mark": 4995
   },
   {
     "nameDetail": "Intel Core i7-8750H",
-    "mark": 4967
+    "mark": 4964
   },
   {
     "nameDetail": "MacBook Pro (15-inch Mid 2019) Intel Core i7-9750H (6 cores)",
-    "mark": 4952
+    "mark": 4953
   },
   {
     "nameDetail": "iMac (27-inch Retina Early 2019) Intel Core i5-8600 (6 cores)",
@@ -2228,16 +2232,16 @@
     "mark": 4946
   },
   {
-    "nameDetail": "Intel Core i5-11300H",
-    "mark": 4939
-  },
-  {
     "nameDetail": "MacBook Pro (15-inch Mid 2018) Intel Core i9-8950HK (6 cores)",
     "mark": 4936
   },
   {
+    "nameDetail": "Intel Core i5-11300H",
+    "mark": 4928
+  },
+  {
     "nameDetail": "iMac (21.5-inch Retina Early 2019) Intel Core i5-8500 (6 cores)",
-    "mark": 4934
+    "mark": 4928
   },
   {
     "nameDetail": "Intel Core i7-8809G",
@@ -2252,7 +2256,7 @@
     "mark": 4924
   },
   {
-    "nameDetail": "Intel Core i7-1250U",
+    "nameDetail": "AMD Ryzen 5 5500U",
     "mark": 4893
   },
   {
@@ -2260,16 +2264,12 @@
     "mark": 4890
   },
   {
-    "nameDetail": "AMD Ryzen 5 5500U",
-    "mark": 4887
-  },
-  {
     "nameDetail": "Intel Core i3-8350K",
     "mark": 4876
   },
   {
-    "nameDetail": "Intel Core i7-8700T",
-    "mark": 4860
+    "nameDetail": "Intel Core i7-1250U",
+    "mark": 4872
   },
   {
     "nameDetail": "MacBook Pro (15-inch Mid 2018) Intel Core i7-8850H (6 cores)",
@@ -2280,16 +2280,16 @@
     "mark": 4827
   },
   {
+    "nameDetail": "Intel Core i7-8700T",
+    "mark": 4826
+  },
+  {
     "nameDetail": "iMac (27-inch Retina Early 2019) Intel Core i5-8500 (6 cores)",
     "mark": 4819
   },
   {
-    "nameDetail": "Intel Core i3-10100F",
-    "mark": 4796
-  },
-  {
     "nameDetail": "MacBook Pro (15-inch Mid 2018) Intel Core i7-8750H (6 cores)",
-    "mark": 4795
+    "mark": 4799
   },
   {
     "nameDetail": "AMD Ryzen 5 4600U",
@@ -2304,12 +2304,16 @@
     "mark": 4771
   },
   {
+    "nameDetail": "Intel Core i3-10100F",
+    "mark": 4766
+  },
+  {
     "nameDetail": "AMD Ryzen 5 PRO 4650U",
     "mark": 4750
   },
   {
     "nameDetail": "Intel Core i3-10105",
-    "mark": 4701
+    "mark": 4715
   },
   {
     "nameDetail": "Intel Xeon E-2176M",
@@ -2324,20 +2328,20 @@
     "mark": 4666
   },
   {
+    "nameDetail": "Intel Xeon W-2123",
+    "mark": 4665
+  },
+  {
     "nameDetail": "Intel Core i7-7700",
-    "mark": 4659
+    "mark": 4663
+  },
+  {
+    "nameDetail": "Intel Core i3-1215U",
+    "mark": 4660
   },
   {
     "nameDetail": "Intel Xeon E5-2470 v2",
     "mark": 4658
-  },
-  {
-    "nameDetail": "Intel Core i3-1215U",
-    "mark": 4655
-  },
-  {
-    "nameDetail": "Intel Xeon W-2123",
-    "mark": 4649
   },
   {
     "nameDetail": "Intel Xeon E3-1270 v5",
@@ -2349,11 +2353,11 @@
   },
   {
     "nameDetail": "Intel Core i7-1185G7",
-    "mark": 4616
+    "mark": 4618
   },
   {
     "nameDetail": "iMac (27-inch Retina Mid 2017) Intel Core i7-7700K (4 cores)",
-    "mark": 4609
+    "mark": 4614
   },
   {
     "nameDetail": "AMD Ryzen 5 5500H",
@@ -2361,27 +2365,27 @@
   },
   {
     "nameDetail": "Mac mini (Late 2018) Intel Core i5-8500B (6 cores)",
-    "mark": 4598
+    "mark": 4597
   },
   {
     "nameDetail": "Intel Core i7-1260U",
     "mark": 4573
   },
   {
-    "nameDetail": "MacBook Pro (13-inch Mid 2020) Intel Core i7-1068NG7 (4 cores)",
-    "mark": 4521
+    "nameDetail": "Intel Xeon E3-1230 v5",
+    "mark": 4550
   },
   {
     "nameDetail": "Intel Core i7-4790K",
-    "mark": 4511
+    "mark": 4519
+  },
+  {
+    "nameDetail": "MacBook Pro (13-inch Mid 2020) Intel Core i7-1068NG7 (4 cores)",
+    "mark": 4514
   },
   {
     "nameDetail": "AMD Ryzen 3 PRO 5450U",
     "mark": 4505
-  },
-  {
-    "nameDetail": "Intel Xeon E3-1230 v5",
-    "mark": 4503
   },
   {
     "nameDetail": "Intel Core i7-7820HK",
@@ -2389,7 +2393,7 @@
   },
   {
     "nameDetail": "Intel Core i3-10100",
-    "mark": 4484
+    "mark": 4476
   },
   {
     "nameDetail": "iMac (27-inch Retina Late 2015) Intel Core i7-6700K (4 cores)",
@@ -2429,7 +2433,7 @@
   },
   {
     "nameDetail": "Intel Core i7-6700",
-    "mark": 4375
+    "mark": 4378
   },
   {
     "nameDetail": "Intel Core i7-4930MX",
@@ -2441,7 +2445,7 @@
   },
   {
     "nameDetail": "Intel Core i7-1165G7",
-    "mark": 4337
+    "mark": 4336
   },
   {
     "nameDetail": "AMD Ryzen 3 5425U",
@@ -2450,6 +2454,10 @@
   {
     "nameDetail": "Intel Core i7-8705G",
     "mark": 4308
+  },
+  {
+    "nameDetail": "Intel Core i7-1195G7",
+    "mark": 4304
   },
   {
     "nameDetail": "Intel Xeon E-2124G",
@@ -2465,11 +2473,11 @@
   },
   {
     "nameDetail": "Intel Core i5-8500T",
-    "mark": 4280
+    "mark": 4281
   },
   {
-    "nameDetail": "Intel Core i7-1195G7",
-    "mark": 4262
+    "nameDetail": "Intel Core i5-9400T",
+    "mark": 4243
   },
   {
     "nameDetail": "AMD Ryzen 5 1500X",
@@ -2477,35 +2485,31 @@
   },
   {
     "nameDetail": "Intel Xeon E3-1246 v3",
-    "mark": 4237
-  },
-  {
-    "nameDetail": "Intel Core i5-10300H",
-    "mark": 4229
+    "mark": 4231
   },
   {
     "nameDetail": "Intel Xeon E3-1271 v3",
     "mark": 4225
   },
   {
-    "nameDetail": "Intel Core i5-9400T",
-    "mark": 4211
+    "nameDetail": "Intel Xeon E3-1245 v5",
+    "mark": 4219
+  },
+  {
+    "nameDetail": "Intel Core i5-10300H",
+    "mark": 4217
   },
   {
     "nameDetail": "Intel Xeon E5-1620 v3",
     "mark": 4192
   },
   {
-    "nameDetail": "Intel Core i7-7700T",
-    "mark": 4191
-  },
-  {
     "nameDetail": "Intel Core i7-4770K",
     "mark": 4177
   },
   {
-    "nameDetail": "Intel Xeon E3-1245 v5",
-    "mark": 4170
+    "nameDetail": "Intel Core i7-7700T",
+    "mark": 4176
   },
   {
     "nameDetail": "Intel Core i3-10100T",
@@ -2528,16 +2532,16 @@
     "mark": 4094
   },
   {
+    "nameDetail": "Intel Xeon E5-1650 v2",
+    "mark": 4091
+  },
+  {
     "nameDetail": "Intel Core i5-1145G7",
-    "mark": 4079
+    "mark": 4081
   },
   {
     "nameDetail": "Intel Xeon E-2224",
     "mark": 4078
-  },
-  {
-    "nameDetail": "Intel Xeon E5-1650 v2",
-    "mark": 4071
   },
   {
     "nameDetail": "Intel Core i5-1345URE",
@@ -2548,20 +2552,16 @@
     "mark": 4065
   },
   {
-    "nameDetail": "Intel Core i5-1135G7",
-    "mark": 4027
-  },
-  {
     "nameDetail": "Intel Xeon E5-2650 v2",
     "mark": 4025
   },
   {
-    "nameDetail": "Intel Core i5-6600K",
-    "mark": 4004
+    "nameDetail": "Intel Core i5-1135G7",
+    "mark": 4022
   },
   {
-    "nameDetail": "Intel Xeon E3-1240 v3",
-    "mark": 3994
+    "nameDetail": "Intel Core i5-6600K",
+    "mark": 4006
   },
   {
     "nameDetail": "AMD Ryzen 3 5300U",
@@ -2577,23 +2577,23 @@
   },
   {
     "nameDetail": "MacBook Pro (13-inch Mid 2018) Intel Core i7-8559U (4 cores)",
-    "mark": 3957
+    "mark": 3962
   },
   {
     "nameDetail": "Intel Core i7-4790",
-    "mark": 3948
+    "mark": 3954
   },
   {
     "nameDetail": "Intel Core i7-6920HQ",
     "mark": 3941
   },
   {
-    "nameDetail": "iMac (27-inch Retina) Intel Core i7-4790K (4 cores)",
-    "mark": 3931
+    "nameDetail": "Intel Core i5-1155G7",
+    "mark": 3938
   },
   {
-    "nameDetail": "Intel Core i5-1155G7",
-    "mark": 3919
+    "nameDetail": "iMac (27-inch Retina) Intel Core i7-4790K (4 cores)",
+    "mark": 3931
   },
   {
     "nameDetail": "Intel Core i5-8400T",
@@ -2605,7 +2605,7 @@
   },
   {
     "nameDetail": "Intel Core i7-4770",
-    "mark": 3911
+    "mark": 3913
   },
   {
     "nameDetail": "Intel Core i7-8559U",
@@ -2616,24 +2616,28 @@
     "mark": 3884
   },
   {
+    "nameDetail": "Intel Xeon E3-1240 v3",
+    "mark": 3883
+  },
+  {
     "nameDetail": "Intel Xeon E5-2620 v3",
     "mark": 3875
   },
   {
     "nameDetail": "AMD Ryzen 5 3400G",
-    "mark": 3869
+    "mark": 3874
   },
   {
     "nameDetail": "Intel Core i7-3930K",
     "mark": 3869
   },
   {
-    "nameDetail": "Intel Core i3-9100F",
-    "mark": 3860
-  },
-  {
     "nameDetail": "Intel Core i5-7600",
     "mark": 3849
+  },
+  {
+    "nameDetail": "Intel Core i3-9100F",
+    "mark": 3847
   },
   {
     "nameDetail": "MacBook Pro (15-inch Mid 2017) Intel Core i7-7920HQ (4 cores)",
@@ -2657,7 +2661,7 @@
   },
   {
     "nameDetail": "Intel Core i7-7700HQ",
-    "mark": 3823
+    "mark": 3824
   },
   {
     "nameDetail": "MacBook Pro (15-inch Late 2016) Intel Core i7-6920HQ (4 cores)",
@@ -2666,6 +2670,10 @@
   {
     "nameDetail": "Intel Core i7-4790S",
     "mark": 3808
+  },
+  {
+    "nameDetail": "Intel Core i5-10200H",
+    "mark": 3805
   },
   {
     "nameDetail": "Intel Xeon E3-1231 v3",
@@ -2684,12 +2692,12 @@
     "mark": 3769
   },
   {
-    "nameDetail": "Intel Core i5-8300H",
-    "mark": 3766
-  },
-  {
     "nameDetail": "Intel Core i7-6700HQ",
     "mark": 3758
+  },
+  {
+    "nameDetail": "Intel Core i5-8300H",
+    "mark": 3754
   },
   {
     "nameDetail": "Intel Xeon E-2224G",
@@ -2708,16 +2716,12 @@
     "mark": 3731
   },
   {
-    "nameDetail": "Intel Core i5-10200H",
-    "mark": 3708
+    "nameDetail": "Intel Core i5-9300H",
+    "mark": 3709
   },
   {
     "nameDetail": "Intel Core i5-8279U",
     "mark": 3701
-  },
-  {
-    "nameDetail": "Intel Core i5-9300H",
-    "mark": 3697
   },
   {
     "nameDetail": "Intel Core i7-7820HQ",
@@ -2732,6 +2736,14 @@
     "mark": 3667
   },
   {
+    "nameDetail": "Intel Core i7-6820HQ",
+    "mark": 3651
+  },
+  {
+    "nameDetail": "iMac (27-inch Late 2013) Intel Core i7-4771 (4 cores)",
+    "mark": 3651
+  },
+  {
     "nameDetail": "AMD Ryzen 3 2300X",
     "mark": 3638
   },
@@ -2740,24 +2752,16 @@
     "mark": 3635
   },
   {
-    "nameDetail": "iMac (27-inch Late 2013) Intel Core i7-4771 (4 cores)",
-    "mark": 3634
-  },
-  {
-    "nameDetail": "Intel Core i3-1125G4",
-    "mark": 3629
-  },
-  {
     "nameDetail": "Intel Core i5-7600T",
     "mark": 3626
   },
   {
-    "nameDetail": "Intel Core i7-6820HQ",
-    "mark": 3622
-  },
-  {
     "nameDetail": "MacBook Pro (15-inch Late 2016) Intel Core i7-6820HQ (4 cores)",
     "mark": 3615
+  },
+  {
+    "nameDetail": "Intel Core i3-1125G4",
+    "mark": 3613
   },
   {
     "nameDetail": "Intel Core i5-4690K",
@@ -2776,16 +2780,16 @@
     "mark": 3595
   },
   {
-    "nameDetail": "AMD Ryzen 5 2400G",
-    "mark": 3589
-  },
-  {
     "nameDetail": "MacBook Pro (13-inch Mid 2020) Intel Core i5-8257U (4 cores)",
-    "mark": 3589
+    "mark": 3592
   },
   {
     "nameDetail": "Intel Core i5-7500",
-    "mark": 3586
+    "mark": 3589
+  },
+  {
+    "nameDetail": "AMD Ryzen 5 2400G",
+    "mark": 3589
   },
   {
     "nameDetail": "Intel Core i7-6700T",
@@ -2804,20 +2808,16 @@
     "mark": 3573
   },
   {
+    "nameDetail": "iMac (27-inch Retina Mid 2017) Intel Core i5-7600K (4 cores)",
+    "mark": 3573
+  },
+  {
     "nameDetail": "Intel Core i5-4670K",
     "mark": 3570
   },
   {
-    "nameDetail": "iMac (27-inch Retina Mid 2017) Intel Core i5-7600K (4 cores)",
-    "mark": 3569
-  },
-  {
     "nameDetail": "Intel Xeon E3-1505M v6",
     "mark": 3568
-  },
-  {
-    "nameDetail": "Intel Core i3-8100",
-    "mark": 3557
   },
   {
     "nameDetail": "MacBook Pro (13-inch Mid 2018) Intel Core i5-8259U (4 cores)",
@@ -2832,16 +2832,16 @@
     "mark": 3553
   },
   {
+    "nameDetail": "Intel Core i3-8100",
+    "mark": 3552
+  },
+  {
     "nameDetail": "MacBook Pro (13-inch Mid 2019) Intel Core i5-8257U (4 cores)",
     "mark": 3548
   },
   {
     "nameDetail": "Intel Core i7-5700HQ",
     "mark": 3541
-  },
-  {
-    "nameDetail": "AMD Ryzen 7 3750H",
-    "mark": 3537
   },
   {
     "nameDetail": "Intel Xeon E3-1505M v5",
@@ -2852,12 +2852,16 @@
     "mark": 3530
   },
   {
-    "nameDetail": "AMD Ryzen 3 4300U",
-    "mark": 3524
+    "nameDetail": "AMD Ryzen 7 3750H",
+    "mark": 3527
   },
   {
     "nameDetail": "Intel Core i5-9300HF",
-    "mark": 3508
+    "mark": 3525
+  },
+  {
+    "nameDetail": "AMD Ryzen 3 4300U",
+    "mark": 3524
   },
   {
     "nameDetail": "MacBook Pro (15-inch Retina Mid 2014) Intel Core i7-4980HQ (4 cores)",
@@ -2949,26 +2953,22 @@
   },
   {
     "nameDetail": "Intel Core i5-6500",
-    "mark": 3228
+    "mark": 3226
   },
   {
     "nameDetail": "iMac (21.5-inch Retina Early 2019) Intel Core i3-8100 (4 cores)",
     "mark": 3220
   },
   {
+    "nameDetail": "Intel Core i5-7400",
+    "mark": 3216
+  },
+  {
     "nameDetail": "Intel Core i7-4700HQ",
     "mark": 3202
   },
   {
-    "nameDetail": "Intel Core i5-7400",
-    "mark": 3201
-  },
-  {
     "nameDetail": "MacBook Pro (15-inch Retina Mid 2015) Intel Core i7-4870HQ (4 cores)",
-    "mark": 3199
-  },
-  {
-    "nameDetail": "Intel Core i5-4590",
     "mark": 3186
   },
   {
@@ -2976,8 +2976,16 @@
     "mark": 3184
   },
   {
+    "nameDetail": "Intel Core i5-4590",
+    "mark": 3182
+  },
+  {
     "nameDetail": "AMD Ryzen 3 1300X",
     "mark": 3161
+  },
+  {
+    "nameDetail": "Intel Core i5-4690",
+    "mark": 3146
   },
   {
     "nameDetail": "Intel Core i7-980X",
@@ -2988,20 +2996,16 @@
     "mark": 3141
   },
   {
-    "nameDetail": "Intel Core i5-4570",
-    "mark": 3138
-  },
-  {
     "nameDetail": "iMac (21.5-inch Retina Late 2015) Intel Core i5-5675R (4 cores)",
     "mark": 3135
   },
   {
-    "nameDetail": "Intel Core i5-4690",
-    "mark": 3133
+    "nameDetail": "Intel Core i5-4570",
+    "mark": 3132
   },
   {
     "nameDetail": "AMD Ryzen 3 2200G",
-    "mark": 3126
+    "mark": 3130
   },
   {
     "nameDetail": "Intel Core i5-4590S",
@@ -3017,31 +3021,31 @@
   },
   {
     "nameDetail": "AMD Ryzen 5 3550H",
-    "mark": 3074
+    "mark": 3075
   },
   {
     "nameDetail": "Intel Xeon X5690",
     "mark": 3071
   },
   {
-    "nameDetail": "Intel Core i7-3770K",
-    "mark": 3052
+    "nameDetail": "Intel Core i7-4800MQ",
+    "mark": 3061
   },
   {
-    "nameDetail": "Intel Core i7-4800MQ",
-    "mark": 3050
+    "nameDetail": "Intel Core i7-3770K",
+    "mark": 3052
   },
   {
     "nameDetail": "Intel Core i7-4720HQ",
     "mark": 3042
   },
   {
-    "nameDetail": "iMac (27-inch Retina Late 2015) Intel Core i5-6600 (4 cores)",
-    "mark": 3036
-  },
-  {
     "nameDetail": "Intel Core i7-4710HQ",
     "mark": 3022
+  },
+  {
+    "nameDetail": "iMac (27-inch Retina Late 2015) Intel Core i5-6600 (4 cores)",
+    "mark": 3019
   },
   {
     "nameDetail": "AMD FX-9590",
@@ -3068,12 +3072,12 @@
     "mark": 2988
   },
   {
-    "nameDetail": "Intel Core i5-7300HQ",
-    "mark": 2973
+    "nameDetail": "AMD Ryzen 3 3200G",
+    "mark": 2974
   },
   {
-    "nameDetail": "AMD Ryzen 3 3200G",
-    "mark": 2969
+    "nameDetail": "Intel Core i5-7300HQ",
+    "mark": 2973
   },
   {
     "nameDetail": "Intel Xeon X5675",
@@ -3136,12 +3140,12 @@
     "mark": 2879
   },
   {
-    "nameDetail": "Intel Core i5-6600T",
-    "mark": 2866
+    "nameDetail": "Intel Core i7-3840QM",
+    "mark": 2878
   },
   {
-    "nameDetail": "Intel Core i7-3840QM",
-    "mark": 2865
+    "nameDetail": "Intel Core i5-6600T",
+    "mark": 2866
   },
   {
     "nameDetail": "Intel Xeon E5-1620 v2",
@@ -3169,7 +3173,7 @@
   },
   {
     "nameDetail": "Intel Core i7-3770",
-    "mark": 2774
+    "mark": 2775
   },
   {
     "nameDetail": "Intel Core i5-6500T",
@@ -3204,16 +3208,16 @@
     "mark": 2674
   },
   {
-    "nameDetail": "iMac (27-inch Late 2013) Intel Core i5-4570 (4 cores)",
-    "mark": 2632
-  },
-  {
     "nameDetail": "iMac (21.5-inch Late 2013) Intel Core i5-4570R (4 cores)",
-    "mark": 2630
+    "mark": 2636
   },
   {
     "nameDetail": "Intel Xeon E5-1620",
-    "mark": 2629
+    "mark": 2634
+  },
+  {
+    "nameDetail": "iMac (27-inch Late 2013) Intel Core i5-4570 (4 cores)",
+    "mark": 2632
   },
   {
     "nameDetail": "Intel Core i5-7400T",
@@ -3229,7 +3233,7 @@
   },
   {
     "nameDetail": "AMD Ryzen 5 3500U",
-    "mark": 2572
+    "mark": 2573
   },
   {
     "nameDetail": "Intel Core i5-6400T",
@@ -3241,7 +3245,7 @@
   },
   {
     "nameDetail": "AMD Ryzen 5 2500U",
-    "mark": 2552
+    "mark": 2541
   },
   {
     "nameDetail": "Intel Core i5-7267U",
@@ -3281,15 +3285,15 @@
   },
   {
     "nameDetail": "AMD Ryzen 5 PRO 3500U",
-    "mark": 2436
+    "mark": 2448
+  },
+  {
+    "nameDetail": "Intel Core i7-2600",
+    "mark": 2432
   },
   {
     "nameDetail": "AMD Ryzen 5 PRO 2500U",
     "mark": 2431
-  },
-  {
-    "nameDetail": "Intel Core i7-2600",
-    "mark": 2426
   },
   {
     "nameDetail": "Intel Core i5-7260U",
@@ -3297,7 +3301,7 @@
   },
   {
     "nameDetail": "Intel Core i5-7360U",
-    "mark": 2380
+    "mark": 2386
   },
   {
     "nameDetail": "Intel Core i5-2500K",
@@ -3317,7 +3321,7 @@
   },
   {
     "nameDetail": "Intel Core i3-7100",
-    "mark": 2347
+    "mark": 2354
   },
   {
     "nameDetail": "MacBook Pro (13-inch Mid 2017) Intel Core i7-7567U (2 cores)",
@@ -3329,7 +3333,7 @@
   },
   {
     "nameDetail": "MacBook Air (Early 2020) Intel Core i5-1030NG7 (4 cores)",
-    "mark": 2309
+    "mark": 2306
   },
   {
     "nameDetail": "Intel Core i5-3550",
@@ -3337,7 +3341,7 @@
   },
   {
     "nameDetail": "Intel Xeon E3-1220 v2",
-    "mark": 2276
+    "mark": 2270
   },
   {
     "nameDetail": "Intel Core i7-3630QM",
@@ -3381,7 +3385,7 @@
   },
   {
     "nameDetail": "Intel Core i3-1005G1",
-    "mark": 2158
+    "mark": 2161
   },
   {
     "nameDetail": "Intel Core i7-3612QM",
@@ -3400,10 +3404,6 @@
     "mark": 2111
   },
   {
-    "nameDetail": "AMD Ryzen 3 2300U",
-    "mark": 2107
-  },
-  {
     "nameDetail": "Intel Core i5-3470",
     "mark": 2097
   },
@@ -3414,6 +3414,10 @@
   {
     "nameDetail": "Intel Core i7-3632QM",
     "mark": 2093
+  },
+  {
+    "nameDetail": "AMD Ryzen 3 2300U",
+    "mark": 2082
   },
   {
     "nameDetail": "Intel Core i5-3570S",
@@ -3429,7 +3433,11 @@
   },
   {
     "nameDetail": "Intel Core i3-4130",
-    "mark": 2019
+    "mark": 2027
+  },
+  {
+    "nameDetail": "Intel Core i5-3470S",
+    "mark": 2013
   },
   {
     "nameDetail": "Intel Core i7-4610M",
@@ -3440,6 +3448,14 @@
     "mark": 2005
   },
   {
+    "nameDetail": "MacBook Pro (13-inch Mid 2017) Intel Core i5-7267U (2 cores)",
+    "mark": 2003
+  },
+  {
+    "nameDetail": "Intel Core i3-4160",
+    "mark": 2001
+  },
+  {
     "nameDetail": "Intel Core i3-6100T",
     "mark": 2001
   },
@@ -3448,23 +3464,11 @@
     "mark": 1999
   },
   {
-    "nameDetail": "Intel Core i5-3470S",
-    "mark": 1997
-  },
-  {
     "nameDetail": "Intel Core i5-3330",
     "mark": 1991
   },
   {
-    "nameDetail": "Intel Core i3-4160",
-    "mark": 1989
-  },
-  {
     "nameDetail": "AMD Athlon 3000G",
-    "mark": 1988
-  },
-  {
-    "nameDetail": "MacBook Pro (13-inch Mid 2017) Intel Core i5-7267U (2 cores)",
     "mark": 1988
   },
   {
@@ -3504,6 +3508,10 @@
     "mark": 1878
   },
   {
+    "nameDetail": "Intel Core i5-4210H",
+    "mark": 1872
+  },
+  {
     "nameDetail": "MacBook Pro (13-inch Late 2016) Intel Core i5-6360U (2 cores)",
     "mark": 1872
   },
@@ -3520,10 +3528,6 @@
     "mark": 1835
   },
   {
-    "nameDetail": "Intel Core i5-4210H",
-    "mark": 1828
-  },
-  {
     "nameDetail": "MacBook Air (13-inch Early 2015) Intel Core i7-5650U (2 cores)",
     "mark": 1827
   },
@@ -3532,12 +3536,8 @@
     "mark": 1818
   },
   {
-    "nameDetail": "AMD FX-6300",
-    "mark": 1816
-  },
-  {
     "nameDetail": "Intel Core i5-4570T",
-    "mark": 1795
+    "mark": 1801
   },
   {
     "nameDetail": "Mac mini (Late 2014) Intel Core i7-4578U (2 cores)",
@@ -3553,15 +3553,19 @@
   },
   {
     "nameDetail": "MacBook Pro (13-inch Retina Early 2015) Intel Core i5-5257U (2 cores)",
-    "mark": 1775
+    "mark": 1777
   },
   {
-    "nameDetail": "Intel Core i3-8130U",
-    "mark": 1765
+    "nameDetail": "AMD FX-6300",
+    "mark": 1768
   },
   {
     "nameDetail": "Intel Core i5-4278U",
     "mark": 1761
+  },
+  {
+    "nameDetail": "Intel Core i3-8130U",
+    "mark": 1760
   },
   {
     "nameDetail": "Intel Core i5-5257U",
@@ -3617,7 +3621,7 @@
   },
   {
     "nameDetail": "MacBook Air (Early 2020) Intel Core i3-1000NG4 (2 cores)",
-    "mark": 1644
+    "mark": 1645
   },
   {
     "nameDetail": "MacBook Pro (13-inch Retina Mid 2014) Intel Core i5-4308U (2 cores)",
@@ -3641,7 +3645,7 @@
   },
   {
     "nameDetail": "Intel Core i7-4600U",
-    "mark": 1561
+    "mark": 1567
   },
   {
     "nameDetail": "Intel Core i7-870",
@@ -3656,12 +3660,16 @@
     "mark": 1548
   },
   {
+    "nameDetail": "Intel Core i7-5500U",
+    "mark": 1547
+  },
+  {
     "nameDetail": "AMD FX-9830P",
     "mark": 1547
   },
   {
-    "nameDetail": "Intel Core i7-5500U",
-    "mark": 1545
+    "nameDetail": "Intel Core i5-5250U",
+    "mark": 1539
   },
   {
     "nameDetail": "Intel Celeron G5925",
@@ -3670,10 +3678,6 @@
   {
     "nameDetail": "Intel Core i7-5600U",
     "mark": 1530
-  },
-  {
-    "nameDetail": "Intel Core i5-5250U",
-    "mark": 1529
   },
   {
     "nameDetail": "MacBook Air (13-inch Mid 2013) Intel Core i7-4650U (2 cores)",
@@ -3708,16 +3712,16 @@
     "mark": 1482
   },
   {
-    "nameDetail": "AMD Ryzen 3 3250U",
-    "mark": 1475
-  },
-  {
     "nameDetail": "MacBook (Mid 2017) Intel Core m3-7Y32 (2 cores)",
     "mark": 1474
   },
   {
     "nameDetail": "MacBook Pro (13-inch Retina Mid 2014) Intel Core i7-4578U (2 cores)",
     "mark": 1473
+  },
+  {
+    "nameDetail": "AMD Ryzen 3 3250U",
+    "mark": 1470
   },
   {
     "nameDetail": "Intel Core 2 Extreme X9650",
@@ -3728,16 +3732,16 @@
     "mark": 1467
   },
   {
+    "nameDetail": "Intel Core i5-5200U",
+    "mark": 1467
+  },
+  {
     "nameDetail": "AMD Ryzen 3 3200U",
     "mark": 1464
   },
   {
-    "nameDetail": "Intel Core i5-5200U",
-    "mark": 1461
-  },
-  {
     "nameDetail": "Intel Core i5-5300U",
-    "mark": 1443
+    "mark": 1447
   },
   {
     "nameDetail": "AMD Athlon Gold 3150U",
@@ -3746,6 +3750,10 @@
   {
     "nameDetail": "MacBook Air (13-inch Early 2015) Intel Core i5-5250U (2 cores)",
     "mark": 1437
+  },
+  {
+    "nameDetail": "Intel Core i5-4210U",
+    "mark": 1434
   },
   {
     "nameDetail": "Intel Core i7-4500U",
@@ -3758,10 +3766,6 @@
   {
     "nameDetail": "Intel Core i7-3540M",
     "mark": 1429
-  },
-  {
-    "nameDetail": "Intel Core i5-4210U",
-    "mark": 1425
   },
   {
     "nameDetail": "MacBook Pro (13-inch Retina Late 2013) Intel Core i5-4258U (2 cores)",
@@ -3820,16 +3824,16 @@
     "mark": 1346
   },
   {
+    "nameDetail": "Intel Core i3-7020U",
+    "mark": 1316
+  },
+  {
     "nameDetail": "Intel Core 2 Quad Q9650",
     "mark": 1306
   },
   {
     "nameDetail": "Intel Core i5-4300U",
     "mark": 1300
-  },
-  {
-    "nameDetail": "Intel Core i3-7020U",
-    "mark": 1298
   },
   {
     "nameDetail": "AMD Athlon Silver 7120U",
@@ -3856,8 +3860,12 @@
     "mark": 1247
   },
   {
+    "nameDetail": "Intel Core i3-5005U",
+    "mark": 1246
+  },
+  {
     "nameDetail": "Intel Core i3-6006U",
-    "mark": 1239
+    "mark": 1243
   },
   {
     "nameDetail": "Intel Core i5-3340M",
@@ -3870,10 +3878,6 @@
   {
     "nameDetail": "Intel Pentium G4400",
     "mark": 1236
-  },
-  {
-    "nameDetail": "Intel Core i3-5005U",
-    "mark": 1235
   },
   {
     "nameDetail": "Intel Core i5-760",
@@ -3892,6 +3896,10 @@
     "mark": 1216
   },
   {
+    "nameDetail": "Intel Core i7-2620M",
+    "mark": 1215
+  },
+  {
     "nameDetail": "MacBook Air (13-inch Early 2014) Intel Core i5-4260U (2 cores)",
     "mark": 1204
   },
@@ -3906,10 +3914,6 @@
   {
     "nameDetail": "AMD Phenom II X4 955 Black Edition",
     "mark": 1176
-  },
-  {
-    "nameDetail": "Intel Core i7-2620M",
-    "mark": 1171
   },
   {
     "nameDetail": "Intel Celeron G3900",
@@ -3945,7 +3949,7 @@
   },
   {
     "nameDetail": "Intel Core i5-3210M",
-    "mark": 1098
+    "mark": 1099
   },
   {
     "nameDetail": "Intel Pentium G3250",
@@ -4004,12 +4008,12 @@
     "mark": 1007
   },
   {
-    "nameDetail": "Intel Pentium Silver N6000",
-    "mark": 1007
-  },
-  {
     "nameDetail": "Intel Core i5-650",
     "mark": 998
+  },
+  {
+    "nameDetail": "Intel Pentium Silver N6000",
+    "mark": 997
   },
   {
     "nameDetail": "Intel Core i5-3427U",
@@ -4017,23 +4021,27 @@
   },
   {
     "nameDetail": "Intel Core i3-4005U",
-    "mark": 960
+    "mark": 964
   },
   {
     "nameDetail": "Intel Core i7-720QM",
     "mark": 942
   },
   {
+    "nameDetail": "Intel Core i5-2410M",
+    "mark": 915
+  },
+  {
+    "nameDetail": "AMD 3015e",
+    "mark": 907
+  },
+  {
     "nameDetail": "AMD 3020e",
-    "mark": 909
+    "mark": 907
   },
   {
     "nameDetail": "Intel Core i3-3120M",
     "mark": 906
-  },
-  {
-    "nameDetail": "Intel Core i5-2410M",
-    "mark": 904
   },
   {
     "nameDetail": "Intel Core i5-2430M",
@@ -4044,12 +4052,12 @@
     "mark": 887
   },
   {
-    "nameDetail": "AMD 3015e",
-    "mark": 880
-  },
-  {
     "nameDetail": "Intel Celeron N5100",
     "mark": 865
+  },
+  {
+    "nameDetail": "Intel Core i5-3317U",
+    "mark": 847
   },
   {
     "nameDetail": "Intel Core i3-3110M",
@@ -4058,10 +4066,6 @@
   {
     "nameDetail": "Intel Celeron N4100",
     "mark": 843
-  },
-  {
-    "nameDetail": "Intel Core i5-3317U",
-    "mark": 836
   },
   {
     "nameDetail": "Intel Core i5-520M",
@@ -4100,16 +4104,16 @@
     "mark": 762
   },
   {
+    "nameDetail": "Intel Core i3-2330M",
+    "mark": 760
+  },
+  {
     "nameDetail": "Intel Core i3-2370M",
     "mark": 755
   },
   {
     "nameDetail": "Intel Core i5-460M",
     "mark": 750
-  },
-  {
-    "nameDetail": "Intel Core i3-2330M",
-    "mark": 748
   },
   {
     "nameDetail": "Intel Core i5-480M",
@@ -4124,12 +4128,12 @@
     "mark": 721
   },
   {
-    "nameDetail": "Intel Celeron N4120",
-    "mark": 718
-  },
-  {
     "nameDetail": "Intel Pentium 4415Y",
     "mark": 713
+  },
+  {
+    "nameDetail": "Intel Celeron N4120",
+    "mark": 712
   },
   {
     "nameDetail": "AMD A8-7410",
@@ -4156,12 +4160,12 @@
     "mark": 639
   },
   {
-    "nameDetail": "Intel Celeron N3450",
-    "mark": 620
+    "nameDetail": "Intel Core i3-2310M",
+    "mark": 631
   },
   {
-    "nameDetail": "Intel Core i3-2310M",
-    "mark": 619
+    "nameDetail": "Intel Celeron N3450",
+    "mark": 620
   },
   {
     "nameDetail": "Intel Core i3-370M",
@@ -4188,11 +4192,11 @@
     "mark": 554
   },
   {
-    "nameDetail": "Intel Celeron N4020",
-    "mark": 534
+    "nameDetail": "Intel Pentium B970",
+    "mark": 546
   },
   {
-    "nameDetail": "Intel Pentium B970",
+    "nameDetail": "Intel Celeron N4020",
     "mark": 534
   },
   {
