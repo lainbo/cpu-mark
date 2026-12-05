@@ -224,7 +224,12 @@ fs.mkdirSync(OUTPUT_PATH, { recursive: true })
 
 const browser = await puppeteer.launch({
   headless: true,
-  args: ['--no-sandbox', '--disable-setuid-sandbox'],
+  args: [
+    '--no-sandbox',
+    '--disable-setuid-sandbox',
+    // topcpu 给北美访问者解析的服务器连不上，GitHub Actions 在美国，固定解析到它的欧洲服务器
+    '--host-resolver-rules=MAP www.topcpu.net 95.217.101.162',
+  ],
 })
 
 async function update(browser, site) {
