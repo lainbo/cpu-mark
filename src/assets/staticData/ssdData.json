@@ -36,34 +36,10 @@
     "writeSpeed": 9646
   },
   {
-    "nameDetail": "Seagate FireCuda 540 2TB",
-    "mark": 21032,
-    "readSpeed": 10093,
-    "writeSpeed": 10202
-  },
-  {
     "nameDetail": "Kingston FURY Renegade G5 2TB",
     "mark": 21005,
     "readSpeed": 14721,
     "writeSpeed": 14133
-  },
-  {
-    "nameDetail": "Seagate FireCuda 540 1TB",
-    "mark": 20961,
-    "readSpeed": 9621,
-    "writeSpeed": 8818
-  },
-  {
-    "nameDetail": "fanxiang S900 2TB",
-    "mark": 20920,
-    "readSpeed": 10094,
-    "writeSpeed": 10203
-  },
-  {
-    "nameDetail": "Corsair MP700 1TB",
-    "mark": 20822,
-    "readSpeed": 9619,
-    "writeSpeed": 8796
   },
   {
     "nameDetail": "fanxiang S900 1TB",
@@ -90,12 +66,6 @@
     "writeSpeed": 10226
   },
   {
-    "nameDetail": "PNY CS3250 1TB",
-    "mark": 19969,
-    "readSpeed": 14916,
-    "writeSpeed": 14042
-  },
-  {
     "nameDetail": "Lexar Professional NM1090 Pro 2TB",
     "mark": 19950,
     "readSpeed": 14194,
@@ -106,6 +76,12 @@
     "mark": 19946,
     "readSpeed": 14389,
     "writeSpeed": 13442
+  },
+  {
+    "nameDetail": "MSI SPATIUM M570 Pro FROZR 2TB",
+    "mark": 19748,
+    "readSpeed": 12375,
+    "writeSpeed": 12065
   },
   {
     "nameDetail": "Crucial T705 2TB",
@@ -126,12 +102,6 @@
     "writeSpeed": 13500
   },
   {
-    "nameDetail": "Gigabyte AORUS Gen5 14000 1TB",
-    "mark": 19305,
-    "readSpeed": 13626,
-    "writeSpeed": 10637
-  },
-  {
     "nameDetail": "KIOXIA EXCERIA PRO G2 2TB",
     "mark": 18965,
     "readSpeed": 14899,
@@ -148,12 +118,6 @@
     "mark": 18786,
     "readSpeed": 10974,
     "writeSpeed": 9573
-  },
-  {
-    "nameDetail": "TeamGroup T-Force GE PRO 2TB",
-    "mark": 18495,
-    "readSpeed": 13977,
-    "writeSpeed": 11792
   },
   {
     "nameDetail": "PNY CS2150 2TB",
@@ -174,22 +138,28 @@
     "writeSpeed": 8516
   },
   {
-    "nameDetail": "Western Digital WD_BLACK SN850P 2TB",
-    "mark": 16272,
-    "readSpeed": 7362,
-    "writeSpeed": 6668
-  },
-  {
     "nameDetail": "SanDisk Optimus GX PRO 850P 2TB",
     "mark": 16242,
     "readSpeed": 7363,
     "writeSpeed": 6671
   },
   {
+    "nameDetail": "SanDisk Optimus GX PRO 850X 2TB",
+    "mark": 16231,
+    "readSpeed": 7360,
+    "writeSpeed": 6683
+  },
+  {
     "nameDetail": "SanDisk Optimus GX 7100X 2TB",
     "mark": 16095,
     "readSpeed": 7368,
     "writeSpeed": 6971
+  },
+  {
+    "nameDetail": "SanDisk Optimus GX 7100M 2TB",
+    "mark": 15794,
+    "readSpeed": 7230,
+    "writeSpeed": 6967
   },
   {
     "nameDetail": "PNY CS2341 1TB",
@@ -228,12 +198,6 @@
     "writeSpeed": 6761
   },
   {
-    "nameDetail": "Western Digital WD_BLACK SN850P 1TB",
-    "mark": 15035,
-    "readSpeed": 7299,
-    "writeSpeed": 6364
-  },
-  {
     "nameDetail": "Western Digital WD_BLACK SN7100 1TB",
     "mark": 15033,
     "readSpeed": 7305,
@@ -250,12 +214,6 @@
     "mark": 14930,
     "readSpeed": 7369,
     "writeSpeed": 7070
-  },
-  {
-    "nameDetail": "Seagate FireCuda 530R 2TB",
-    "mark": 14759,
-    "readSpeed": 7442,
-    "writeSpeed": 6991
   },
   {
     "nameDetail": "MSI SPATIUM M480 PRO 2TB",
@@ -276,12 +234,6 @@
     "writeSpeed": 6821
   },
   {
-    "nameDetail": "Gigabyte AORUS Gen4 7300 2TB",
-    "mark": 14681,
-    "readSpeed": 7363,
-    "writeSpeed": 7035
-  },
-  {
     "nameDetail": "KIOXIA EXCERIA PRO 1TB",
     "mark": 14671,
     "readSpeed": 7369,
@@ -294,10 +246,10 @@
     "writeSpeed": 6143
   },
   {
-    "nameDetail": "Crucial P310 2TB",
-    "mark": 14613,
-    "readSpeed": 7230,
-    "writeSpeed": 6358
+    "nameDetail": "MSI SPATIUM M482 2TB",
+    "mark": 14639,
+    "readSpeed": 7377,
+    "writeSpeed": 6620
   },
   {
     "nameDetail": "Samsung 980 PRO 1TB",
@@ -316,6 +268,12 @@
     "mark": 14585,
     "readSpeed": 7364,
     "writeSpeed": 6872
+  },
+  {
+    "nameDetail": "Corsair MP600 ELITE 1TB",
+    "mark": 14549,
+    "readSpeed": 7383,
+    "writeSpeed": 6229
   },
   {
     "nameDetail": "Western Digital WD_BLACK SN7100 2TB",
@@ -372,12 +330,6 @@
     "writeSpeed": 6705
   },
   {
-    "nameDetail": "SK hynix Platinum P41 1TB",
-    "mark": 14167,
-    "readSpeed": 7396,
-    "writeSpeed": 6667
-  },
-  {
     "nameDetail": "Crucial P310 1TB",
     "mark": 14156,
     "readSpeed": 7280,
@@ -400,12 +352,6 @@
     "mark": 14138,
     "readSpeed": 7459,
     "writeSpeed": 6967
-  },
-  {
-    "nameDetail": "fanxiang S770 2TB",
-    "mark": 14104,
-    "readSpeed": 7465,
-    "writeSpeed": 6836
   },
   {
     "nameDetail": "MSI SPATIUM M480 1TB",
@@ -504,34 +450,10 @@
     "writeSpeed": 5238
   },
   {
-    "nameDetail": "KingBank KP260 Plus 1TB",
-    "mark": 13510,
-    "readSpeed": 7423,
-    "writeSpeed": 6715
-  },
-  {
-    "nameDetail": "Netac NV7000 2TB",
-    "mark": 13474,
-    "readSpeed": 7464,
-    "writeSpeed": 6689
-  },
-  {
     "nameDetail": "Samsung 990 PRO 1TB",
     "mark": 13278,
     "readSpeed": 7457,
     "writeSpeed": 6856
-  },
-  {
-    "nameDetail": "fanxiang S770 1TB",
-    "mark": 13272,
-    "readSpeed": 7230,
-    "writeSpeed": 5458
-  },
-  {
-    "nameDetail": "Apacer AS2280Q4X 1TB",
-    "mark": 13262,
-    "readSpeed": 5061,
-    "writeSpeed": 4504
   },
   {
     "nameDetail": "ADATA XPG Gammix S70 Blade 2TB",
@@ -630,22 +552,10 @@
     "writeSpeed": 6620
   },
   {
-    "nameDetail": "Apacer AS2280Q4U 1TB",
-    "mark": 12487,
-    "readSpeed": 7243,
-    "writeSpeed": 6072
-  },
-  {
     "nameDetail": "ADATA LEGEND 900 2TB",
     "mark": 12462,
     "readSpeed": 7416,
     "writeSpeed": 6579
-  },
-  {
-    "nameDetail": "Lexar NM790 2TB",
-    "mark": 12418,
-    "readSpeed": 7436,
-    "writeSpeed": 6695
   },
   {
     "nameDetail": "Seagate FireCuda 520 1TB",
@@ -666,12 +576,6 @@
     "writeSpeed": 6634
   },
   {
-    "nameDetail": "Patriot Viper VP4300 Lite 2TB",
-    "mark": 12304,
-    "readSpeed": 7438,
-    "writeSpeed": 6667
-  },
-  {
     "nameDetail": "Sabrent Rocket 4 Plus 2TB",
     "mark": 12256,
     "readSpeed": 7078,
@@ -682,18 +586,6 @@
     "mark": 12228,
     "readSpeed": 5290,
     "writeSpeed": 4877
-  },
-  {
-    "nameDetail": "Goodram PX600 2TB",
-    "mark": 12172,
-    "readSpeed": 4996,
-    "writeSpeed": 4307
-  },
-  {
-    "nameDetail": "Lexar NM790 1TB",
-    "mark": 12163,
-    "readSpeed": 7453,
-    "writeSpeed": 6613
   },
   {
     "nameDetail": "Seagate FireCuda 520 2TB",
@@ -736,12 +628,6 @@
     "mark": 11979,
     "readSpeed": 7434,
     "writeSpeed": 6668
-  },
-  {
-    "nameDetail": "TeamGroup T-Force Cardea Zero Z440 1TB",
-    "mark": 11936,
-    "readSpeed": 5008,
-    "writeSpeed": 4262
   },
   {
     "nameDetail": "Silicon Power UD90 2TB",
@@ -858,12 +744,6 @@
     "writeSpeed": 6125
   },
   {
-    "nameDetail": "Acer FA200 2TB",
-    "mark": 11179,
-    "readSpeed": 7322,
-    "writeSpeed": 6412
-  },
-  {
     "nameDetail": "Crucial P5 Plus 2TB",
     "mark": 11142,
     "readSpeed": 6848,
@@ -874,12 +754,6 @@
     "mark": 11071,
     "readSpeed": 5409,
     "writeSpeed": 4994
-  },
-  {
-    "nameDetail": "Netac NV5000-t 2TB",
-    "mark": 11068,
-    "readSpeed": 4918,
-    "writeSpeed": 4603
   },
   {
     "nameDetail": "TeamGroup MP44L 2TB",
@@ -936,12 +810,6 @@
     "writeSpeed": 6443
   },
   {
-    "nameDetail": "TeamGroup T-Force Cardea A440 Pro 1TB",
-    "mark": 10566,
-    "readSpeed": 7368,
-    "writeSpeed": 5776
-  },
-  {
     "nameDetail": "Western Digital WD_BLACK SN770 1TB",
     "mark": 10531,
     "readSpeed": 5221,
@@ -954,12 +822,6 @@
     "writeSpeed": 3238
   },
   {
-    "nameDetail": "Sabrent Rocket 4 Plus 500GB",
-    "mark": 10511,
-    "readSpeed": 7140,
-    "writeSpeed": 3932
-  },
-  {
     "nameDetail": "KingSpec XG7000 1TB",
     "mark": 10503,
     "readSpeed": 7465,
@@ -970,12 +832,6 @@
     "mark": 10430,
     "readSpeed": 5125,
     "writeSpeed": 4415
-  },
-  {
-    "nameDetail": "Lexar NM710 2TB",
-    "mark": 10402,
-    "readSpeed": 4859,
-    "writeSpeed": 4467
   },
   {
     "nameDetail": "Western Digital WD Blue SN5000 1TB",
@@ -1074,12 +930,6 @@
     "writeSpeed": 5570
   },
   {
-    "nameDetail": "Hikvision G4000 1TB",
-    "mark": 9680,
-    "readSpeed": 7455,
-    "writeSpeed": 6615
-  },
-  {
     "nameDetail": "Western Digital WD Blue SN580 1TB",
     "mark": 9679,
     "readSpeed": 4181,
@@ -1114,12 +964,6 @@
     "mark": 9537,
     "readSpeed": 7434,
     "writeSpeed": 6672
-  },
-  {
-    "nameDetail": "PNY CS2241 1TB",
-    "mark": 9420,
-    "readSpeed": 4949,
-    "writeSpeed": 4551
   },
   {
     "nameDetail": "Fikwot FX991 1TB",
@@ -1168,12 +1012,6 @@
     "mark": 9062,
     "readSpeed": 5004,
     "writeSpeed": 2670
-  },
-  {
-    "nameDetail": "ORICO O7000 1TB",
-    "mark": 8952,
-    "readSpeed": 7163,
-    "writeSpeed": 6280
   },
   {
     "nameDetail": "Western Digital WD_BLACK SN770 2TB",
@@ -1326,6 +1164,12 @@
     "writeSpeed": 3132
   },
   {
+    "nameDetail": "ADATA XPG Gammix S50 Core 500GB",
+    "mark": 8285,
+    "readSpeed": 4276,
+    "writeSpeed": 4188
+  },
+  {
     "nameDetail": "ADATA XPG Gammix S50 Lite 1TB",
     "mark": 8228,
     "readSpeed": 3909,
@@ -1458,6 +1302,12 @@
     "writeSpeed": 3053
   },
   {
+    "nameDetail": "Goodram PX600 500GB",
+    "mark": 7463,
+    "readSpeed": 4855,
+    "writeSpeed": 1988
+  },
+  {
     "nameDetail": "Verbatim Vi3000 2TB",
     "mark": 7420,
     "readSpeed": 3651,
@@ -1486,18 +1336,6 @@
     "mark": 7364,
     "readSpeed": 3642,
     "writeSpeed": 2967
-  },
-  {
-    "nameDetail": "Fikwot FN501 Pro 1TB",
-    "mark": 7278,
-    "readSpeed": 3655,
-    "writeSpeed": 3202
-  },
-  {
-    "nameDetail": "Verbatim Vi3000 1TB",
-    "mark": 7265,
-    "readSpeed": 3654,
-    "writeSpeed": 3206
   },
   {
     "nameDetail": "Samsung 980 500GB",
@@ -1558,12 +1396,6 @@
     "mark": 6822,
     "readSpeed": 3831,
     "writeSpeed": 2364
-  },
-  {
-    "nameDetail": "Patriot P400 Lite 2TB",
-    "mark": 6798,
-    "readSpeed": 3673,
-    "writeSpeed": 3567
   },
   {
     "nameDetail": "fanxiang S690Q 1TB",
@@ -1686,12 +1518,6 @@
     "writeSpeed": 2205
   },
   {
-    "nameDetail": "ADATA LEGEND 800 2TB",
-    "mark": 6298,
-    "readSpeed": 3615,
-    "writeSpeed": 2915
-  },
-  {
     "nameDetail": "Samsung 970 EVO Plus 250GB",
     "mark": 6233,
     "readSpeed": 3577,
@@ -1716,12 +1542,6 @@
     "writeSpeed": 2100
   },
   {
-    "nameDetail": "Emtec X400 Power Pro 1TB",
-    "mark": 6078,
-    "readSpeed": 4727,
-    "writeSpeed": 2053
-  },
-  {
     "nameDetail": "Patriot P320 2TB",
     "mark": 6051,
     "readSpeed": 3553,
@@ -1732,12 +1552,6 @@
     "mark": 5989,
     "readSpeed": 2326,
     "writeSpeed": 1848
-  },
-  {
-    "nameDetail": "Emtec X300 Power Pro 1TB",
-    "mark": 5988,
-    "readSpeed": 3454,
-    "writeSpeed": 2064
   },
   {
     "nameDetail": "Mushkin Tempest 512GB",
@@ -1878,12 +1692,6 @@
     "writeSpeed": 2440
   },
   {
-    "nameDetail": "ADATA LEGEND 800 1TB",
-    "mark": 5393,
-    "readSpeed": 3747,
-    "writeSpeed": 2618
-  },
-  {
     "nameDetail": "Western Digital WD Blue SN550 2TB",
     "mark": 5393,
     "readSpeed": 2598,
@@ -2022,12 +1830,6 @@
     "writeSpeed": 2097
   },
   {
-    "nameDetail": "Intel Solidigm P41 Plus 512GB",
-    "mark": 4788,
-    "readSpeed": 3530,
-    "writeSpeed": 1683
-  },
-  {
     "nameDetail": "ADATA XPG SX6000 Lite 512GB",
     "mark": 4786,
     "readSpeed": 2081,
@@ -2062,12 +1864,6 @@
     "mark": 4566,
     "readSpeed": 1763,
     "writeSpeed": 1283
-  },
-  {
-    "nameDetail": "ADATA XPG SX6000 Lite 1TB",
-    "mark": 4523,
-    "readSpeed": 2079,
-    "writeSpeed": 1474
   },
   {
     "nameDetail": "Transcend MTE110S 512GB",
@@ -2128,12 +1924,6 @@
     "mark": 4382,
     "readSpeed": 3597,
     "writeSpeed": 2522
-  },
-  {
-    "nameDetail": "Fikwot FX550 MARS 2TB",
-    "mark": 4265,
-    "readSpeed": 3120,
-    "writeSpeed": 1778
   },
   {
     "nameDetail": "Crucial P1 500GB",
@@ -2220,12 +2010,6 @@
     "writeSpeed": 1364
   },
   {
-    "nameDetail": "Verbatim Vi3000 256GB",
-    "mark": 3654,
-    "readSpeed": 3624,
-    "writeSpeed": 1357
-  },
-  {
     "nameDetail": "fanxiang S500 Pro 256GB",
     "mark": 3638,
     "readSpeed": 3635,
@@ -2236,6 +2020,12 @@
     "mark": 3638,
     "readSpeed": 3636,
     "writeSpeed": 1362
+  },
+  {
+    "nameDetail": "Patriot P310 480GB",
+    "mark": 3596,
+    "readSpeed": 2571,
+    "writeSpeed": 1868
   },
   {
     "nameDetail": "TeamGroup MP33 512GB",
@@ -2260,12 +2050,6 @@
     "mark": 3379,
     "readSpeed": 2286,
     "writeSpeed": 1793
-  },
-  {
-    "nameDetail": "ADATA XPG SX6000 Lite 256GB",
-    "mark": 3331,
-    "readSpeed": 2072,
-    "writeSpeed": 1152
   },
   {
     "nameDetail": "TeamGroup MP33 256GB",
@@ -2478,12 +2262,6 @@
     "writeSpeed": 471
   },
   {
-    "nameDetail": "Western Digital WD Red SA500 1TB",
-    "mark": 1314,
-    "readSpeed": 455,
-    "writeSpeed": 484
-  },
-  {
     "nameDetail": "KingSpec P3 1TB",
     "mark": 1312,
     "readSpeed": 548,
@@ -2530,12 +2308,6 @@
     "mark": 1305,
     "readSpeed": 550,
     "writeSpeed": 460
-  },
-  {
-    "nameDetail": "Verbatim Vi550 S3 2TB",
-    "mark": 1304,
-    "readSpeed": 550,
-    "writeSpeed": 462
   },
   {
     "nameDetail": "Patriot P220 512GB",
@@ -2610,6 +2382,18 @@
     "writeSpeed": 449
   },
   {
+    "nameDetail": "Western Digital WD Blue SA510 500GB",
+    "mark": 1282,
+    "readSpeed": 551,
+    "writeSpeed": 478
+  },
+  {
+    "nameDetail": "KingSpec P3 2TB",
+    "mark": 1281,
+    "readSpeed": 549,
+    "writeSpeed": 464
+  },
+  {
     "nameDetail": "Intenso Top Performance 1TB",
     "mark": 1280,
     "readSpeed": 548,
@@ -2682,6 +2466,12 @@
     "writeSpeed": 465
   },
   {
+    "nameDetail": "Gigabyte SSD 480GB",
+    "mark": 1256,
+    "readSpeed": 475,
+    "writeSpeed": 474
+  },
+  {
     "nameDetail": "Emtec X150 Power Plus 960GB",
     "mark": 1253,
     "readSpeed": 540,
@@ -2692,6 +2482,12 @@
     "mark": 1252,
     "readSpeed": 503,
     "writeSpeed": 453
+  },
+  {
+    "nameDetail": "PHIXERO P500 1TB",
+    "mark": 1248,
+    "readSpeed": 509,
+    "writeSpeed": 465
   },
   {
     "nameDetail": "Verbatim Vi550 S3 512GB",
@@ -2886,12 +2682,6 @@
     "writeSpeed": 443
   },
   {
-    "nameDetail": "Emtec X150 Power Plus 480GB",
-    "mark": 1112,
-    "readSpeed": 530,
-    "writeSpeed": 440
-  },
-  {
     "nameDetail": "Silicon Power Ace A55 256GB",
     "mark": 1112,
     "readSpeed": 551,
@@ -2970,6 +2760,12 @@
     "writeSpeed": 454
   },
   {
+    "nameDetail": "PHIXERO P500 2TB",
+    "mark": 970,
+    "readSpeed": 521,
+    "writeSpeed": 463
+  },
+  {
     "nameDetail": "SanDisk SSD Plus 240GB",
     "mark": 745,
     "readSpeed": 530,
@@ -2980,6 +2776,12 @@
     "mark": 738,
     "readSpeed": 542,
     "writeSpeed": 451
+  },
+  {
+    "nameDetail": "SanDisk SSD Plus 2TB",
+    "mark": 737,
+    "readSpeed": 506,
+    "writeSpeed": 446
   },
   {
     "nameDetail": "Western Digital WD Green 120GB",
