@@ -9,7 +9,7 @@
   },
   {
     "nameDetail": "NVIDIA GeForce RTX 5090",
-    "mark": 375218
+    "mark": 375112
   },
   {
     "nameDetail": "NVIDIA B200",
@@ -49,7 +49,7 @@
   },
   {
     "nameDetail": "NVIDIA GeForce RTX 4090",
-    "mark": 299856
+    "mark": 300162
   },
   {
     "nameDetail": "NVIDIA L40S-48Q",
@@ -73,7 +73,7 @@
   },
   {
     "nameDetail": "NVIDIA GeForce RTX 5080",
-    "mark": 267982
+    "mark": 268216
   },
   {
     "nameDetail": "NVIDIA L40S-24Q",
@@ -93,7 +93,7 @@
   },
   {
     "nameDetail": "NVIDIA GeForce RTX 5070 Ti",
-    "mark": 240784
+    "mark": 240804
   },
   {
     "nameDetail": "NVIDIA RTX PRO 4500 Blackwell",
@@ -101,7 +101,7 @@
   },
   {
     "nameDetail": "NVIDIA GeForce RTX 4080",
-    "mark": 234840
+    "mark": 234914
   },
   {
     "nameDetail": "NVIDIA GeForce RTX 4080 SUPER",
@@ -137,11 +137,11 @@
   },
   {
     "nameDetail": "AMD Radeon RX 7900 XTX",
-    "mark": 214882
+    "mark": 214838
   },
   {
     "nameDetail": "NVIDIA GeForce RTX 4070 Ti SUPER",
-    "mark": 211976
+    "mark": 212045
   },
   {
     "nameDetail": "NVIDIA A100-SXM4-80GB MIG 7g.80gb",
@@ -153,7 +153,7 @@
   },
   {
     "nameDetail": "Apple M5 Ultra",
-    "mark": 206347
+    "mark": 206463
   },
   {
     "nameDetail": "NVIDIA L40-1Q",
@@ -161,7 +161,7 @@
   },
   {
     "nameDetail": "NVIDIA GeForce RTX 5090 Laptop GPU",
-    "mark": 200349
+    "mark": 200140
   },
   {
     "nameDetail": "NVIDIA L40-12Q",
@@ -173,7 +173,7 @@
   },
   {
     "nameDetail": "AMD Radeon RX 6950 XT",
-    "mark": 196764
+    "mark": 196806
   },
   {
     "nameDetail": "RTX A6000",
@@ -184,12 +184,12 @@
     "mark": 191142
   },
   {
-    "nameDetail": "NVIDIA RTX PRO 4000 Blackwell",
-    "mark": 190154
-  },
-  {
     "nameDetail": "NVIDIA RTX 5000 Ada Generation",
     "mark": 189931
+  },
+  {
+    "nameDetail": "NVIDIA RTX PRO 4000 Blackwell",
+    "mark": 189385
   },
   {
     "nameDetail": "NVIDIA GeForce RTX 4070 Ti",
@@ -205,7 +205,7 @@
   },
   {
     "nameDetail": "NVIDIA GeForce RTX 5070",
-    "mark": 187657
+    "mark": 187739
   },
   {
     "nameDetail": "NVIDIA RTX 6000D",
@@ -217,7 +217,7 @@
   },
   {
     "nameDetail": "NVIDIA GeForce RTX 4070 SUPER",
-    "mark": 185271
+    "mark": 185445
   },
   {
     "nameDetail": "Radeon AI PRO R9700",
@@ -229,7 +229,7 @@
   },
   {
     "nameDetail": "NVIDIA GeForce RTX 3080 Ti",
-    "mark": 183862
+    "mark": 183979
   },
   {
     "nameDetail": "AMD Radeon RX 7900 GRE",
@@ -237,23 +237,23 @@
   },
   {
     "nameDetail": "NVIDIA GeForce RTX 4090 Laptop GPU",
-    "mark": 181242
+    "mark": 181403
   },
   {
     "nameDetail": "NVIDIA GeForce RTX 5080 Laptop GPU",
-    "mark": 180881
+    "mark": 180969
+  },
+  {
+    "nameDetail": "AMD Radeon RX 6900 XT",
+    "mark": 179477
   },
   {
     "nameDetail": "NVIDIA RTX PRO 5000 Blackwell Generation Laptop GPU",
     "mark": 179357
   },
   {
-    "nameDetail": "AMD Radeon RX 6900 XT",
-    "mark": 179344
-  },
-  {
     "nameDetail": "NVIDIA GeForce RTX 3090",
-    "mark": 178433
+    "mark": 178425
   },
   {
     "nameDetail": "NVIDIA A40-16Q",
@@ -261,11 +261,7 @@
   },
   {
     "nameDetail": "AMD Radeon RX 6800 XT",
-    "mark": 168889
-  },
-  {
-    "nameDetail": "NVIDIA RTX PRO 4000 Blackwell Generation Laptop GPU",
-    "mark": 168609
+    "mark": 168921
   },
   {
     "nameDetail": "GeForce RTX 3080",
@@ -277,7 +273,7 @@
   },
   {
     "nameDetail": "AMD Radeon RX 9070 XT",
-    "mark": 165696
+    "mark": 165594
   },
   {
     "nameDetail": "Tesla V100-PCIE-12GB",
@@ -289,15 +285,19 @@
   },
   {
     "nameDetail": "NVIDIA GeForce RTX 4070",
-    "mark": 161591
+    "mark": 161509
   },
   {
     "nameDetail": "NVIDIA GeForce RTX 4080 Laptop GPU",
-    "mark": 161550
+    "mark": 161276
   },
   {
     "nameDetail": "NVIDIA GeForce RTX 3080",
-    "mark": 160476
+    "mark": 160499
+  },
+  {
+    "nameDetail": "NVIDIA RTX PRO 4000 Blackwell Generation Laptop GPU",
+    "mark": 159960
   },
   {
     "nameDetail": "AMD Radeon RX 7800 XT",
@@ -369,7 +369,7 @@
   },
   {
     "nameDetail": "Apple M5 Max",
-    "mark": 145023
+    "mark": 145044
   },
   {
     "nameDetail": "AMD Radeon RX 6800",
@@ -405,7 +405,7 @@
   },
   {
     "nameDetail": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
-    "mark": 139139
+    "mark": 139132
   },
   {
     "nameDetail": "AMD Instinct MI100",
@@ -413,7 +413,7 @@
   },
   {
     "nameDetail": "NVIDIA GeForce RTX 5060 Ti",
-    "mark": 136663
+    "mark": 136716
   },
   {
     "nameDetail": "GRID V100D-4Q",
@@ -421,7 +421,7 @@
   },
   {
     "nameDetail": "AMD Radeon RX 9070",
-    "mark": 135930
+    "mark": 135894
   },
   {
     "nameDetail": "NVIDIA A10M",
@@ -452,16 +452,16 @@
     "mark": 131952
   },
   {
+    "nameDetail": "Apple M3 Ultra",
+    "mark": 131775
+  },
+  {
     "nameDetail": "NVIDIA H100 NVL",
     "mark": 131716
   },
   {
     "nameDetail": "Tesla V100-SXM2-32GB-LS",
     "mark": 131696
-  },
-  {
-    "nameDetail": "Apple M3 Ultra",
-    "mark": 131670
   },
   {
     "nameDetail": "NVIDIA TITAN V",
@@ -473,11 +473,11 @@
   },
   {
     "nameDetail": "NVIDIA RTX A4500",
-    "mark": 129113
+    "mark": 129250
   },
   {
     "nameDetail": "NVIDIA GeForce RTX 3070 Ti",
-    "mark": 128610
+    "mark": 128620
   },
   {
     "nameDetail": "AMD Radeon PRO V620",
@@ -489,7 +489,7 @@
   },
   {
     "nameDetail": "NVIDIA GeForce RTX 2080 Ti",
-    "mark": 126781
+    "mark": 126840
   },
   {
     "nameDetail": "NVIDIA Quadro RTX 8000",
@@ -509,11 +509,11 @@
   },
   {
     "nameDetail": "NVIDIA GeForce RTX 5060",
-    "mark": 121815
+    "mark": 121844
   },
   {
     "nameDetail": "NVIDIA RTX PRO 3000 Blackwell Generation Laptop GPU",
-    "mark": 120824
+    "mark": 121167
   },
   {
     "nameDetail": "AMD Radeon RX 7800M",
@@ -525,7 +525,7 @@
   },
   {
     "nameDetail": "AMD Radeon RX 6750 XT",
-    "mark": 118587
+    "mark": 118606
   },
   {
     "nameDetail": "Apple M2 Ultra",
@@ -541,11 +541,11 @@
   },
   {
     "nameDetail": "NVIDIA GeForce RTX 3070",
-    "mark": 116695
+    "mark": 116696
   },
   {
     "nameDetail": "NVIDIA GeForce RTX 5070 Laptop GPU",
-    "mark": 116561
+    "mark": 116651
   },
   {
     "nameDetail": "AMD Radeon PRO V710",
@@ -553,7 +553,11 @@
   },
   {
     "nameDetail": "NVIDIA GeForce RTX 4060 Ti",
-    "mark": 116309
+    "mark": 116335
+  },
+  {
+    "nameDetail": "AMD - GeForce RTX 5080",
+    "mark": 115675
   },
   {
     "nameDetail": "NVIDIA GB10",
@@ -568,16 +572,16 @@
     "mark": 113519
   },
   {
-    "nameDetail": "AMD Radeon RX 9070 GRE",
-    "mark": 112546
-  },
-  {
     "nameDetail": "AMD Radeon RX 7700",
     "mark": 112098
   },
   {
+    "nameDetail": "AMD Radeon RX 9070 GRE",
+    "mark": 111978
+  },
+  {
     "nameDetail": "Apple M4 Max",
-    "mark": 111807
+    "mark": 111799
   },
   {
     "nameDetail": "AMD Radeon Navi21 Compute Engine",
@@ -600,16 +604,16 @@
     "mark": 110718
   },
   {
-    "nameDetail": "NVIDIA RTX Spark N1X (6144-core Blackwell RTX GPU)",
-    "mark": 110621
-  },
-  {
     "nameDetail": "NVIDIA RTX 4000 SFF Ada Generation",
     "mark": 110540
   },
   {
+    "nameDetail": "NVIDIA RTX Spark N1X (6144-core Blackwell RTX GPU)",
+    "mark": 110347
+  },
+  {
     "nameDetail": "AMD Radeon RX 6700 XT",
-    "mark": 110188
+    "mark": 110170
   },
   {
     "nameDetail": "Quadro RTX 8000",
@@ -621,7 +625,7 @@
   },
   {
     "nameDetail": "AMD Radeon RX 6900 XT Compute Engine",
-    "mark": 109464
+    "mark": 109580
   },
   {
     "nameDetail": "NVIDIA RTX A4500 Embedded GPU",
@@ -649,7 +653,7 @@
   },
   {
     "nameDetail": "NVIDIA GeForce RTX 3060 Ti",
-    "mark": 104782
+    "mark": 104756
   },
   {
     "nameDetail": "AMD Compute Engine",
@@ -661,7 +665,7 @@
   },
   {
     "nameDetail": "Intel(R) Arc(TM) B580 Graphics",
-    "mark": 104237
+    "mark": 104265
   },
   {
     "nameDetail": "NVIDIA RTX PRO 2000 Blackwell",
@@ -677,11 +681,11 @@
   },
   {
     "nameDetail": "NVIDIA GeForce RTX 4070 Laptop GPU",
-    "mark": 102679
+    "mark": 102682
   },
   {
     "nameDetail": "NVIDIA GeForce RTX 3080 Laptop GPU",
-    "mark": 102551
+    "mark": 102553
   },
   {
     "nameDetail": "AMD Radeon RX 6750 GRE 10GB",
@@ -697,11 +701,11 @@
   },
   {
     "nameDetail": "NVIDIA GeForce RTX 2080 SUPER",
-    "mark": 101313
+    "mark": 101198
   },
   {
     "nameDetail": "NVIDIA GeForce RTX 5060 Laptop GPU",
-    "mark": 99885
+    "mark": 99856
   },
   {
     "nameDetail": "AMD Radeon PRO W6800X Compute Engine",
@@ -709,7 +713,7 @@
   },
   {
     "nameDetail": "NVIDIA GeForce RTX 3070 Ti Laptop GPU",
-    "mark": 99405
+    "mark": 99550
   },
   {
     "nameDetail": "Intel(R) Arc(TM) A750 Graphics",
@@ -721,15 +725,11 @@
   },
   {
     "nameDetail": "NVIDIA GeForce RTX 4060",
-    "mark": 97429
-  },
-  {
-    "nameDetail": "AMD Radeon(TM) 8065S Graphics",
-    "mark": 97390
+    "mark": 97457
   },
   {
     "nameDetail": "AMD Radeon RX 6800 XT Compute Engine",
-    "mark": 96883
+    "mark": 96870
   },
   {
     "nameDetail": "Intel(R) Arc(TM) A770M Graphics",
@@ -752,6 +752,10 @@
     "mark": 95922
   },
   {
+    "nameDetail": "AMD Radeon(TM) 8065S Graphics",
+    "mark": 95830
+  },
+  {
     "nameDetail": "Inspiration CG620 MxGPU",
     "mark": 95695
   },
@@ -765,7 +769,7 @@
   },
   {
     "nameDetail": "NVIDIA GeForce RTX 5050",
-    "mark": 93751
+    "mark": 93735
   },
   {
     "nameDetail": "Intel(R) Arc(TM) B570 Graphics",
@@ -805,23 +809,23 @@
   },
   {
     "nameDetail": "Apple M3 Max",
-    "mark": 90111
+    "mark": 90103
   },
   {
     "nameDetail": "AMD Radeon RX 6800M",
     "mark": 89993
   },
   {
-    "nameDetail": "NVIDIA RTX A4000 Laptop GPU",
-    "mark": 89068
-  },
-  {
     "nameDetail": "AMD Instinct MI60 / MI50",
     "mark": 88934
   },
   {
+    "nameDetail": "NVIDIA RTX A4000 Laptop GPU",
+    "mark": 88903
+  },
+  {
     "nameDetail": "AMD Radeon RX 6650 XT",
-    "mark": 88611
+    "mark": 88580
   },
   {
     "nameDetail": "GeForce RTX 3060",
@@ -849,7 +853,7 @@
   },
   {
     "nameDetail": "AMD Radeon RX 9060 XT",
-    "mark": 87425
+    "mark": 87435
   },
   {
     "nameDetail": "NVIDIA RTX 3000 Ada Generation Laptop GPU",
@@ -861,7 +865,7 @@
   },
   {
     "nameDetail": "AMD Radeon(TM) 8060S Graphics",
-    "mark": 86513
+    "mark": 86531
   },
   {
     "nameDetail": "AMD Radeon RX 7650 GRE",
@@ -889,7 +893,7 @@
   },
   {
     "nameDetail": "NVIDIA GeForce RTX 4060 Laptop GPU",
-    "mark": 84940
+    "mark": 84950
   },
   {
     "nameDetail": "AMD Radeon RX 6800 Compute Engine",
@@ -905,7 +909,7 @@
   },
   {
     "nameDetail": "AMD Radeon RX 5700 XT",
-    "mark": 84280
+    "mark": 84302
   },
   {
     "nameDetail": "NVIDIA RTX A4500 Laptop GPU",
@@ -913,7 +917,7 @@
   },
   {
     "nameDetail": "Quadro RTX 5000",
-    "mark": 84037
+    "mark": 84067
   },
   {
     "nameDetail": "Radeon 8060S Graphics",
@@ -929,11 +933,11 @@
   },
   {
     "nameDetail": "Apple M5 Pro",
-    "mark": 83422
+    "mark": 83412
   },
   {
     "nameDetail": "AMD Radeon 8060S Graphics",
-    "mark": 82783
+    "mark": 82816
   },
   {
     "nameDetail": "GeForce RTX 2070 SUPER",
@@ -941,7 +945,7 @@
   },
   {
     "nameDetail": "NVIDIA GeForce RTX 5050 Laptop GPU",
-    "mark": 82228
+    "mark": 82153
   },
   {
     "nameDetail": "ATI Radeon Pro Vega II Compute Engine",
@@ -961,7 +965,7 @@
   },
   {
     "nameDetail": "NVIDIA GeForce RTX 2070",
-    "mark": 80666
+    "mark": 80690
   },
   {
     "nameDetail": "AMD Radeon Pro VII Compute Engine",
@@ -973,11 +977,11 @@
   },
   {
     "nameDetail": "Apple M2 Max",
-    "mark": 80535
+    "mark": 80550
   },
   {
     "nameDetail": "NVIDIA GeForce RTX 3060",
-    "mark": 80315
+    "mark": 80353
   },
   {
     "nameDetail": "AMD Radeon RX 6600 XT",
@@ -1021,11 +1025,11 @@
   },
   {
     "nameDetail": "NVIDIA GeForce RTX 3060 Laptop GPU",
-    "mark": 76618
+    "mark": 76590
   },
   {
     "nameDetail": "NVIDIA GeForce RTX 2060 SUPER",
-    "mark": 76237
+    "mark": 76312
   },
   {
     "nameDetail": "Intel(R) Arc(TM) Pro B60 Graphics",
@@ -1048,12 +1052,12 @@
     "mark": 74179
   },
   {
-    "nameDetail": "NVIDIA RTX 2000 Ada Generation Laptop GPU",
-    "mark": 74135
-  },
-  {
     "nameDetail": "NVIDIA RTX PRO 1000 Blackwell Generation Laptop GPU",
     "mark": 74058
+  },
+  {
+    "nameDetail": "NVIDIA RTX 2000 Ada Generation Laptop GPU",
+    "mark": 74057
   },
   {
     "nameDetail": "AMD Radeon Pro Vega II Compute Engine",
@@ -1088,6 +1092,10 @@
     "mark": 72478
   },
   {
+    "nameDetail": "AMD Radeon(TM) 8050S Graphics",
+    "mark": 72310
+  },
+  {
     "nameDetail": "AMD Radeon RX Vega",
     "mark": 72232
   },
@@ -1100,12 +1108,8 @@
     "mark": 71786
   },
   {
-    "nameDetail": "AMD Radeon(TM) 8050S Graphics",
-    "mark": 71772
-  },
-  {
     "nameDetail": "NVIDIA GeForce RTX 4050 Laptop GPU",
-    "mark": 71394
+    "mark": 71422
   },
   {
     "nameDetail": "Quadro RTX 4000",
@@ -1156,10 +1160,6 @@
     "mark": 69223
   },
   {
-    "nameDetail": "NVIDIA RTX A3000 12GB Laptop GPU",
-    "mark": 69177
-  },
-  {
     "nameDetail": "Radeon (TM) PRO WX 8200",
     "mark": 68868
   },
@@ -1184,8 +1184,12 @@
     "mark": 68305
   },
   {
+    "nameDetail": "AMD - GeForce RTX 5060",
+    "mark": 68044
+  },
+  {
     "nameDetail": "AMD Radeon RX 5600 XT",
-    "mark": 67864
+    "mark": 67891
   },
   {
     "nameDetail": "GRID T4-16C",
@@ -1214,6 +1218,10 @@
   {
     "nameDetail": "Radeon Pro WX 9100",
     "mark": 66605
+  },
+  {
+    "nameDetail": "NVIDIA RTX A3000 12GB Laptop GPU",
+    "mark": 66592
   },
   {
     "nameDetail": "NVIDIA GeForce RTX 5070 Ti (NVMTL over NVIDIA GeForce RTX 5070 Ti (NVK GB203-A))",
@@ -1248,8 +1256,12 @@
     "mark": 65366
   },
   {
+    "nameDetail": "NVIDIA RTX PRO 2000 Blackwell (NVMTL over NVIDIA RTX PRO 2000 Blackwell (NVK GB206GL-A))",
+    "mark": 65199
+  },
+  {
     "nameDetail": "NVIDIA GeForce RTX 2060",
-    "mark": 65001
+    "mark": 64987
   },
   {
     "nameDetail": "AMD Radeon 5700XT Compute Engine",
@@ -1264,6 +1276,10 @@
     "mark": 64436
   },
   {
+    "nameDetail": "Tesla P40",
+    "mark": 64103
+  },
+  {
     "nameDetail": "NVIDIA RTX PRO 500 Blackwell Embedded GPU",
     "mark": 64101
   },
@@ -1273,23 +1289,19 @@
   },
   {
     "nameDetail": "Apple M1 Max",
-    "mark": 63801
+    "mark": 63804
   },
   {
     "nameDetail": "AMD Radeon RX 7600M",
     "mark": 63775
   },
   {
+    "nameDetail": "Apple M4 Pro",
+    "mark": 63767
+  },
+  {
     "nameDetail": "Intel(R) Arc(TM) Pro A60 Graphics",
     "mark": 63762
-  },
-  {
-    "nameDetail": "Apple M4 Pro",
-    "mark": 63762
-  },
-  {
-    "nameDetail": "Tesla P40",
-    "mark": 63721
   },
   {
     "nameDetail": "AMD Radeon RX5700xt Compute Engine",
@@ -1324,6 +1336,10 @@
     "mark": 61276
   },
   {
+    "nameDetail": "AMD - GeForce RTX 5070 Ti Laptop GPU",
+    "mark": 61037
+  },
+  {
     "nameDetail": "AMD Radeon RX 6600 XT Compute Engine",
     "mark": 60822
   },
@@ -1342,10 +1358,6 @@
   {
     "nameDetail": "ATI Radeon HD Vega10 XT Prototype Compute Engine",
     "mark": 58926
-  },
-  {
-    "nameDetail": "AMD - GeForce RTX 5070 Ti Laptop GPU",
-    "mark": 58594
   },
   {
     "nameDetail": "ATI Radeon Pro W5700X Compute Engine",
@@ -1373,7 +1385,7 @@
   },
   {
     "nameDetail": "Apple M6",
-    "mark": 57501
+    "mark": 57495
   },
   {
     "nameDetail": "Radeon Pro Vega 56",
@@ -1409,7 +1421,7 @@
   },
   {
     "nameDetail": "NVIDIA GeForce GTX 1660 SUPER",
-    "mark": 54782
+    "mark": 54767
   },
   {
     "nameDetail": "NVIDIA GeForce RTX 3050 OEM",
@@ -1441,7 +1453,7 @@
   },
   {
     "nameDetail": "NVIDIA GeForce RTX 3050",
-    "mark": 53684
+    "mark": 53688
   },
   {
     "nameDetail": "AMD Radeon VII Compute Engine",
@@ -1469,7 +1481,7 @@
   },
   {
     "nameDetail": "NVIDIA GeForce GTX 1080",
-    "mark": 52825
+    "mark": 52827
   },
   {
     "nameDetail": "P104-100",
@@ -1477,11 +1489,11 @@
   },
   {
     "nameDetail": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
-    "mark": 52359
+    "mark": 52353
   },
   {
     "nameDetail": "Intel(R) Arc(TM) B390 GPU",
-    "mark": 52135
+    "mark": 52166
   },
   {
     "nameDetail": "ATI Radeon Vega Frontier Edition Compute Engine",
@@ -1517,7 +1529,7 @@
   },
   {
     "nameDetail": "AMD Radeon RX 6600 Compute Engine",
-    "mark": 50895
+    "mark": 51105
   },
   {
     "nameDetail": "AMD Radeon(TM) RX 5600M Series",
@@ -1545,7 +1557,7 @@
   },
   {
     "nameDetail": "GeForce GTX 1660 Ti",
-    "mark": 49798
+    "mark": 50029
   },
   {
     "nameDetail": "P102-100",
@@ -1593,7 +1605,7 @@
   },
   {
     "nameDetail": "NVIDIA RTX 500 Ada Generation Laptop GPU",
-    "mark": 48383
+    "mark": 48521
   },
   {
     "nameDetail": "NVIDIA GeForce RTX 4080 (NVMTL over NVIDIA GeForce RTX 4080 (NVK AD103-A))",
@@ -1605,7 +1617,7 @@
   },
   {
     "nameDetail": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
-    "mark": 48144
+    "mark": 48153
   },
   {
     "nameDetail": "ATI Radeon RX 5700 XT 50th Anniversary Compute Engine",
@@ -1621,7 +1633,7 @@
   },
   {
     "nameDetail": "NVIDIA RTX A2000 8GB Laptop GPU",
-    "mark": 47443
+    "mark": 47489
   },
   {
     "nameDetail": "ATI Radeon Pro Vega 48 Compute Engine",
@@ -1629,19 +1641,19 @@
   },
   {
     "nameDetail": "NVIDIA RTX A1000",
-    "mark": 47344
-  },
-  {
-    "nameDetail": "AMD Radeon RX 6750 GRE Compute Engine",
-    "mark": 47317
+    "mark": 47378
   },
   {
     "nameDetail": "NVIDIA GeForce GTX 1070 Ti",
-    "mark": 47294
+    "mark": 47324
   },
   {
     "nameDetail": "ATI Radeon Unknown Prototype Compute Engine",
     "mark": 47143
+  },
+  {
+    "nameDetail": "NVIDIA GeForce RTX 5080 (NVMTL over NVIDIA GeForce RTX 5080 (NVK GB203-A))",
+    "mark": 47059
   },
   {
     "nameDetail": "AMD Radeon Vega Compute Engine",
@@ -1649,7 +1661,7 @@
   },
   {
     "nameDetail": "NVIDIA RTX A1000 6GB Laptop GPU",
-    "mark": 46601
+    "mark": 46742
   },
   {
     "nameDetail": "GRID P40-4Q",
@@ -1658,6 +1670,10 @@
   {
     "nameDetail": "AMD Radeon Pro Vega 64X Compute Engine",
     "mark": 46405
+  },
+  {
+    "nameDetail": "AMD Radeon RX 6750 GRE Compute Engine",
+    "mark": 46144
   },
   {
     "nameDetail": "ATI Radeon RX 5700 XT Compute Engine",
@@ -1670,6 +1686,10 @@
   {
     "nameDetail": "AMD Radeon RX 580 Series",
     "mark": 45835
+  },
+  {
+    "nameDetail": "NVIDIA GeForce GTX TITAN X",
+    "mark": 45798
   },
   {
     "nameDetail": "AMD Radeon RX 590 Series",
@@ -1685,11 +1705,11 @@
   },
   {
     "nameDetail": "Apple M2 Pro",
-    "mark": 45615
+    "mark": 45627
   },
   {
     "nameDetail": "Apple M3 Pro",
-    "mark": 45580
+    "mark": 45590
   },
   {
     "nameDetail": "Radeon RX 5500 XT",
@@ -1700,16 +1720,16 @@
     "mark": 45551
   },
   {
-    "nameDetail": "NVIDIA GeForce GTX 980 Ti",
-    "mark": 45544
-  },
-  {
     "nameDetail": "Intel(R) Arc(TM) B370 GPU",
     "mark": 45513
   },
   {
+    "nameDetail": "NVIDIA GeForce GTX 980 Ti",
+    "mark": 45469
+  },
+  {
     "nameDetail": "NVIDIA GeForce RTX 3050 Laptop GPU",
-    "mark": 45412
+    "mark": 45434
   },
   {
     "nameDetail": "NVIDIA GeForce RTX 5080 Laptop GPU (NVMTL over NVIDIA GeForce RTX 5080 Laptop GPU (NVK GB203-A))",
@@ -1721,7 +1741,7 @@
   },
   {
     "nameDetail": "NVIDIA GeForce GTX 1660",
-    "mark": 45162
+    "mark": 45200
   },
   {
     "nameDetail": "AMD Radeon RX 5700 Compute Engine",
@@ -1737,7 +1757,7 @@
   },
   {
     "nameDetail": "NVIDIA GeForce GTX 1650 SUPER",
-    "mark": 44782
+    "mark": 44813
   },
   {
     "nameDetail": "NVIDIA GeForce GTX 1660 Ti with Max-Q Design",
@@ -1749,7 +1769,7 @@
   },
   {
     "nameDetail": "NVIDIA GeForce GTX 1070",
-    "mark": 44326
+    "mark": 44339
   },
   {
     "nameDetail": "ATI Radeon RX 590 Compute Engine",
@@ -1785,15 +1805,11 @@
   },
   {
     "nameDetail": "Apple M5",
-    "mark": 43176
+    "mark": 43171
   },
   {
     "nameDetail": "AMD Radeon RX 590 Compute Engine",
     "mark": 43079
-  },
-  {
-    "nameDetail": "NVIDIA GeForce RTX 5080 (NVMTL over NVIDIA GeForce RTX 5080 (NVK GB203-A))",
-    "mark": 42948
   },
   {
     "nameDetail": "Intel(R) Arc(TM) 140T GPU (13GB)",
@@ -1865,7 +1881,7 @@
   },
   {
     "nameDetail": "AMD Radeon Pro Vega 56 Compute Engine",
-    "mark": 40812
+    "mark": 40806
   },
   {
     "nameDetail": "ATI Radeon RX 5600 XT Compute Engine",
@@ -1912,16 +1928,16 @@
     "mark": 39363
   },
   {
+    "nameDetail": "AMD Radeon(TM) RX 6550M",
+    "mark": 39337
+  },
+  {
     "nameDetail": "AMD Radeon HD Hawaii XT Prototype Compute Engine",
     "mark": 39215
   },
   {
     "nameDetail": "ATI Radeon HD Hawaii PRO Prototype Compute Engine",
     "mark": 39145
-  },
-  {
-    "nameDetail": "AMD Radeon(TM) RX 6550M",
-    "mark": 39021
   },
   {
     "nameDetail": "Radeon RX 5300",
@@ -1960,6 +1976,10 @@
     "mark": 38227
   },
   {
+    "nameDetail": "NVIDIA GeForce RTX 5060 Ti (NVMTL over NVIDIA GeForce RTX 5060 Ti (NVK GB206-A))",
+    "mark": 38122
+  },
+  {
     "nameDetail": "ATI Radeon HD Hawaii Unknown Prototype Compute Engine",
     "mark": 38084
   },
@@ -1970,10 +1990,6 @@
   {
     "nameDetail": "T1000",
     "mark": 37704
-  },
-  {
-    "nameDetail": "NVIDIA GeForce RTX 5060 Ti (NVMTL over NVIDIA GeForce RTX 5060 Ti (NVK GB206-A))",
-    "mark": 37661
   },
   {
     "nameDetail": "Radeon (TM) RX 580 Graphics",
@@ -1993,7 +2009,7 @@
   },
   {
     "nameDetail": "Apple M1 Pro",
-    "mark": 37365
+    "mark": 37366
   },
   {
     "nameDetail": "AMD RadeonPro 580X Compute Engine",
@@ -2024,12 +2040,12 @@
     "mark": 36789
   },
   {
-    "nameDetail": "AMD Radeon Pro 5600M Compute Engine",
+    "nameDetail": "NVIDIA CMP 30HX",
     "mark": 36785
   },
   {
-    "nameDetail": "NVIDIA CMP 30HX",
-    "mark": 36785
+    "nameDetail": "AMD Radeon Pro 5600M Compute Engine",
+    "mark": 36775
   },
   {
     "nameDetail": "NVIDIA GeForce RTX 3050 4GB Laptop GPU",
@@ -2045,7 +2061,7 @@
   },
   {
     "nameDetail": "AMD Radeon Pro 580X Compute Engine",
-    "mark": 36508
+    "mark": 36518
   },
   {
     "nameDetail": "Radeon (TM) Pro WX 7100 Graphics",
@@ -2061,7 +2077,7 @@
   },
   {
     "nameDetail": "NVIDIA GeForce RTX 2050",
-    "mark": 36022
+    "mark": 36010
   },
   {
     "nameDetail": "AMD Radeon Pro 575 Compute Engine",
@@ -2088,12 +2104,12 @@
     "mark": 35767
   },
   {
-    "nameDetail": "NVIDIA GeForce GTX 980",
-    "mark": 35680
+    "nameDetail": "NVIDIA GeForce GTX 1650 Ti",
+    "mark": 35686
   },
   {
-    "nameDetail": "NVIDIA GeForce GTX 1650 Ti",
-    "mark": 35670
+    "nameDetail": "NVIDIA GeForce GTX 980",
+    "mark": 35680
   },
   {
     "nameDetail": "AMD Radeon RX 580 Compute Engine",
@@ -2121,7 +2137,7 @@
   },
   {
     "nameDetail": "AMD Radeon Pro 5500 XT Compute Engine",
-    "mark": 35354
+    "mark": 35360
   },
   {
     "nameDetail": "Intel(R) Arc(TM) Pro 140T GPU (8GB)",
@@ -2137,7 +2153,7 @@
   },
   {
     "nameDetail": "Radeon RX 580 Series",
-    "mark": 35056
+    "mark": 34998
   },
   {
     "nameDetail": "ATI Radeon HD Fiji XT Prototype Compute Engine",
@@ -2193,7 +2209,7 @@
   },
   {
     "nameDetail": "Intel(R) Arc(TM) A380 Graphics",
-    "mark": 33892
+    "mark": 33865
   },
   {
     "nameDetail": "ATI Radeon HD Tahiti XT Prototype Compute Engine",
@@ -2309,11 +2325,11 @@
   },
   {
     "nameDetail": "Apple M4",
-    "mark": 32096
+    "mark": 32093
   },
   {
     "nameDetail": "Qualcomm(R) Adreno(TM) X2-90 GPU",
-    "mark": 32074
+    "mark": 32058
   },
   {
     "nameDetail": "AMD Radeon (TM) RX 480",
@@ -2337,7 +2353,7 @@
   },
   {
     "nameDetail": "Intel(R) Arc(TM) 140T GPU (16GB)",
-    "mark": 31722
+    "mark": 31725
   },
   {
     "nameDetail": "AMD Radeon Pro 575X Compute Engine",
@@ -2353,7 +2369,7 @@
   },
   {
     "nameDetail": "NVIDIA GeForce GTX 1060 6GB",
-    "mark": 31611
+    "mark": 31615
   },
   {
     "nameDetail": "NVIDIA A16-1Q",
@@ -2380,20 +2396,16 @@
     "mark": 31291
   },
   {
-    "nameDetail": "AMD Radeon(TM) 890M Graphics",
-    "mark": 31095
+    "nameDetail": "NVIDIA GeForce GTX 1650",
+    "mark": 31042
   },
   {
-    "nameDetail": "NVIDIA GeForce GTX 1650",
-    "mark": 31032
+    "nameDetail": "AMD Radeon(TM) 890M Graphics",
+    "mark": 31028
   },
   {
     "nameDetail": "AMD Radeon Pro 5300 Compute Engine",
     "mark": 30918
-  },
-  {
-    "nameDetail": "Intel(R) Arc(TM) 140T GPU (32GB)",
-    "mark": 30894
   },
   {
     "nameDetail": "AMD Radeon R9 200 Series",
@@ -2404,12 +2416,16 @@
     "mark": 30844
   },
   {
+    "nameDetail": "Quadro RTX 5000 (NVMTL over Quadro RTX 5000 (NVK TU104GL-A))",
+    "mark": 30685
+  },
+  {
     "nameDetail": "AMD FirePro S10000",
     "mark": 30631
   },
   {
     "nameDetail": "Radeon RX 570 Series",
-    "mark": 30548
+    "mark": 30555
   },
   {
     "nameDetail": "NVIDIA A16-4Q",
@@ -2440,8 +2456,12 @@
     "mark": 30117
   },
   {
+    "nameDetail": "NVIDIA GeForce RTX 3070 (NVMTL over NVIDIA GeForce RTX 3070 (NVK GA104-A))",
+    "mark": 29909
+  },
+  {
     "nameDetail": "NVIDIA GeForce GTX 1060 3GB",
-    "mark": 29905
+    "mark": 29908
   },
   {
     "nameDetail": "Quadro P3200",
@@ -2456,12 +2476,20 @@
     "mark": 29666
   },
   {
-    "nameDetail": "Radeon (TM) RX 470 Graphics",
-    "mark": 29536
+    "nameDetail": "NVIDIA GeForce RTX 5070 Laptop GPU (NVMTL over NVIDIA GeForce RTX 5070 Laptop GPU (NVK GB206-B))",
+    "mark": 29639
   },
   {
     "nameDetail": "NVIDIA GeForce GTX 1650 with Max-Q Design",
-    "mark": 29489
+    "mark": 29532
+  },
+  {
+    "nameDetail": "Radeon (TM) RX 470 Graphics",
+    "mark": 29508
+  },
+  {
+    "nameDetail": "Intel(R) Arc(TM) 140T GPU (32GB)",
+    "mark": 29458
   },
   {
     "nameDetail": "Intel(R) Arc(TM) 140T GPU (48GB)",
@@ -2484,12 +2512,12 @@
     "mark": 28886
   },
   {
-    "nameDetail": "GeForce GTX TITAN Black",
-    "mark": 28850
+    "nameDetail": "NVIDIA GeForce GTX 1060",
+    "mark": 28861
   },
   {
-    "nameDetail": "NVIDIA GeForce GTX 1060",
-    "mark": 28827
+    "nameDetail": "GeForce GTX TITAN Black",
+    "mark": 28850
   },
   {
     "nameDetail": "GeForce GTX 1650 with Max-Q Design",
@@ -2504,10 +2532,6 @@
     "mark": 28629
   },
   {
-    "nameDetail": "Quadro RTX 5000 (NVMTL over Quadro RTX 5000 (NVK TU104GL-A))",
-    "mark": 28532
-  },
-  {
     "nameDetail": "Radeon (TM) RX 570 Graphics",
     "mark": 28528
   },
@@ -2520,16 +2544,12 @@
     "mark": 28504
   },
   {
-    "nameDetail": "NVIDIA GeForce RTX 3070 (NVMTL over NVIDIA GeForce RTX 3070 (NVK GA104-A))",
-    "mark": 28500
-  },
-  {
     "nameDetail": "NVIDIA GeForce RTX 3080 Ti (NVMTL over NVIDIA GeForce RTX 3080 Ti (NVK GA102-A))",
     "mark": 28499
   },
   {
     "nameDetail": "AMD Radeon RX 580 2048SP",
-    "mark": 28485
+    "mark": 28479
   },
   {
     "nameDetail": "Quadro T1000 with Max-Q Design",
@@ -2537,15 +2557,23 @@
   },
   {
     "nameDetail": "AMD Radeon Graphics",
-    "mark": 28194
+    "mark": 28188
   },
   {
     "nameDetail": "NVIDIA GeForce GTX 970",
     "mark": 28155
   },
   {
+    "nameDetail": "NVIDIA GeForce GTX 1060 with Max-Q Design",
+    "mark": 28080
+  },
+  {
     "nameDetail": "ATI Radeon Pro WX 5100 Compute Engine",
     "mark": 28072
+  },
+  {
+    "nameDetail": "NVIDIA GeForce RTX 5060 Laptop GPU (NVMTL over NVIDIA GeForce RTX 5060 Laptop GPU (NVK GB206-B))",
+    "mark": 28065
   },
   {
     "nameDetail": "ATI Radeon Pro 5500M Compute Engine",
@@ -2560,12 +2588,8 @@
     "mark": 27991
   },
   {
-    "nameDetail": "NVIDIA GeForce GTX 1060 with Max-Q Design",
-    "mark": 27867
-  },
-  {
     "nameDetail": "AMD Radeon RX 470 Compute Engine",
-    "mark": 27822
+    "mark": 27980
   },
   {
     "nameDetail": "NVIDIA GeForce RTX 4060 Laptop GPU (NVMTL over NVIDIA GeForce RTX 4060 Laptop GPU (NVK AD107-B))",
@@ -2585,7 +2609,7 @@
   },
   {
     "nameDetail": "Apple M3",
-    "mark": 27506
+    "mark": 27509
   },
   {
     "nameDetail": "AMD Radeon HD Tahiti LE Prototype Compute Engine",
@@ -2613,7 +2637,7 @@
   },
   {
     "nameDetail": "AMD Radeon Pro 570X Compute Engine",
-    "mark": 27155
+    "mark": 27164
   },
   {
     "nameDetail": "ATI Radeon HD Tonga XT Prototype Compute Engine",
@@ -2645,11 +2669,11 @@
   },
   {
     "nameDetail": "Intel(R) Arc(TM) 140V GPU (16GB)",
-    "mark": 26735
+    "mark": 26738
   },
   {
     "nameDetail": "AMD Radeon(TM) 880M Graphics",
-    "mark": 26721
+    "mark": 26735
   },
   {
     "nameDetail": "T500",
@@ -2665,11 +2689,7 @@
   },
   {
     "nameDetail": "NVIDIA T550 Laptop GPU",
-    "mark": 26599
-  },
-  {
-    "nameDetail": "NVIDIA GeForce RTX 5060 Laptop GPU (NVMTL over NVIDIA GeForce RTX 5060 Laptop GPU (NVK GB206-B))",
-    "mark": 26599
+    "mark": 26539
   },
   {
     "nameDetail": "ATI Radeon Pro W5500X Compute Engine",
@@ -2737,19 +2757,19 @@
   },
   {
     "nameDetail": "Intel(R) Arc(TM) Graphics",
-    "mark": 25401
+    "mark": 25425
   },
   {
     "nameDetail": "Intel(R) Arc(TM) 130T GPU (8GB)",
-    "mark": 25367
+    "mark": 25377
+  },
+  {
+    "nameDetail": "Intel(R) Arc(TM) 140V GPU (8GB)",
+    "mark": 25316
   },
   {
     "nameDetail": "AMD Radeon HD 7900 Series",
     "mark": 25303
-  },
-  {
-    "nameDetail": "Intel(R) Arc(TM) 140V GPU (8GB)",
-    "mark": 25283
   },
   {
     "nameDetail": "AMD Radeon (TM) R9 370 Series",
@@ -2797,11 +2817,19 @@
   },
   {
     "nameDetail": "AMD Radeon 780M Graphics",
-    "mark": 24312
+    "mark": 24342
   },
   {
     "nameDetail": "AMD Radeon Pro W5700 Compute Engine",
     "mark": 24130
+  },
+  {
+    "nameDetail": "NVIDIA GeForce RTX 5060 (NVMTL over NVIDIA GeForce RTX 5060 (NVK GB206-A))",
+    "mark": 24100
+  },
+  {
+    "nameDetail": "NVIDIA GeForce RTX 4060 (NVMTL over NVIDIA GeForce RTX 4060 (NVK AD107-A))",
+    "mark": 24027
   },
   {
     "nameDetail": "AMD RADEON R9 M290X",
@@ -2813,7 +2841,7 @@
   },
   {
     "nameDetail": "Apple M2",
-    "mark": 23864
+    "mark": 23862
   },
   {
     "nameDetail": "AMD Radeon R9 M295X Compute Engine",
@@ -2836,10 +2864,6 @@
     "mark": 23637
   },
   {
-    "nameDetail": "NVIDIA GeForce RTX 5070 Laptop GPU (NVMTL over NVIDIA GeForce RTX 5070 Laptop GPU (NVK GB206-B))",
-    "mark": 23549
-  },
-  {
     "nameDetail": "ATI Radeon Pro 5300M Compute Engine",
     "mark": 23509
   },
@@ -2850,10 +2874,6 @@
   {
     "nameDetail": "Quadro K6000",
     "mark": 23456
-  },
-  {
-    "nameDetail": "NVIDIA GeForce RTX 4060 (NVMTL over NVIDIA GeForce RTX 4060 (NVK AD107-A))",
-    "mark": 23364
   },
   {
     "nameDetail": "ATI Radeon Polaris Compute Engine",
@@ -2876,10 +2896,6 @@
     "mark": 23268
   },
   {
-    "nameDetail": "NVIDIA GeForce RTX 5060 (NVMTL over NVIDIA GeForce RTX 5060 (NVK GB206-A))",
-    "mark": 23254
-  },
-  {
     "nameDetail": "Radeon RX Vega M GH Graphics",
     "mark": 23230
   },
@@ -2893,7 +2909,7 @@
   },
   {
     "nameDetail": "AMD Radeon Pro 5300M Compute Engine",
-    "mark": 23028
+    "mark": 23035
   },
   {
     "nameDetail": "NVIDIA GeForce RTX 5070 (NVMTL over NVIDIA GeForce RTX 5070 (NVK GB205-A))",
@@ -2928,12 +2944,12 @@
     "mark": 22704
   },
   {
-    "nameDetail": "Intel(R) Arc(TM) 130V GPU (8GB)",
-    "mark": 22661
-  },
-  {
     "nameDetail": "AMD Radeon RX 6300",
     "mark": 22648
+  },
+  {
+    "nameDetail": "Intel(R) Arc(TM) 130V GPU (8GB)",
+    "mark": 22638
   },
   {
     "nameDetail": "ATI Radeon R9 M290X Compute Engine",
@@ -3020,8 +3036,12 @@
     "mark": 20987
   },
   {
+    "nameDetail": "NVIDIA GeForce RTX 4060 Laptop GPU (NVMTL over NVIDIA GeForce RTX 4060 Laptop GPU (NVK AD107-A))",
+    "mark": 20939
+  },
+  {
     "nameDetail": "Quadro P2000",
-    "mark": 20894
+    "mark": 20869
   },
   {
     "nameDetail": "Radeon(TM) Pro WX 4170 Graphics",
@@ -3064,12 +3084,12 @@
     "mark": 20539
   },
   {
-    "nameDetail": "AMD Radeon (TM) RX 560X",
-    "mark": 20500
+    "nameDetail": "QUALCOMM Adreno(TM) 845",
+    "mark": 20510
   },
   {
-    "nameDetail": "QUALCOMM Adreno(TM) 845",
-    "mark": 20458
+    "nameDetail": "AMD Radeon (TM) RX 560X",
+    "mark": 20500
   },
   {
     "nameDetail": "ATI Radeon HD - FirePro D500 Compute Engine",
@@ -3077,7 +3097,7 @@
   },
   {
     "nameDetail": "AMD Radeon(TM) 860M Graphics",
-    "mark": 20302
+    "mark": 20311
   },
   {
     "nameDetail": "Quadro M4000M",
@@ -3086,10 +3106,6 @@
   {
     "nameDetail": "AMD Radeon HD - FirePro D500 Compute Engine",
     "mark": 20193
-  },
-  {
-    "nameDetail": "NVIDIA GeForce RTX 4060 Laptop GPU (NVMTL over NVIDIA GeForce RTX 4060 Laptop GPU (NVK AD107-A))",
-    "mark": 20100
   },
   {
     "nameDetail": "AMD Radeon(TM) 760M Graphics",
@@ -3112,12 +3128,12 @@
     "mark": 19885
   },
   {
-    "nameDetail": "AMD Radeon 760M Graphics",
-    "mark": 19753
-  },
-  {
     "nameDetail": "AMD Radeon HD Wimbledon PRO Prototype Compute Engine",
     "mark": 19737
+  },
+  {
+    "nameDetail": "AMD Radeon 760M Graphics",
+    "mark": 19732
   },
   {
     "nameDetail": "NVIDIA T500",
@@ -3168,6 +3184,10 @@
     "mark": 19327
   },
   {
+    "nameDetail": "NVIDIA GeForce RTX 2060 (NVMTL over NVIDIA GeForce RTX 2060 (NVK TU106-A))",
+    "mark": 19235
+  },
+  {
     "nameDetail": "AMD Radeon(TM) 760M",
     "mark": 19194
   },
@@ -3177,7 +3197,7 @@
   },
   {
     "nameDetail": "Mali-G2-Ultra-NX r0p2",
-    "mark": 19112
+    "mark": 19118
   },
   {
     "nameDetail": "Quadro K5200",
@@ -3197,7 +3217,11 @@
   },
   {
     "nameDetail": "Samsung Xclipse 960",
-    "mark": 18878
+    "mark": 18874
+  },
+  {
+    "nameDetail": "NVIDIA GeForce GTX 1660 SUPER (NVMTL over NVIDIA GeForce GTX 1660 SUPER (NVK TU116-B))",
+    "mark": 18872
   },
   {
     "nameDetail": "NVIDIA GeForce RTX 4070 SUPER (NVMTL over NVIDIA GeForce RTX 4070 SUPER (NVK AD104-A))",
@@ -3233,11 +3257,7 @@
   },
   {
     "nameDetail": "Apple A18 Pro",
-    "mark": 18494
-  },
-  {
-    "nameDetail": "NVIDIA GeForce RTX 2060 (NVMTL over NVIDIA GeForce RTX 2060 (NVK TU106-A))",
-    "mark": 18486
+    "mark": 18493
   },
   {
     "nameDetail": "Intel(R) Arc(tm) B580 Graphics (BMG G21) (NVMTL over Intel(R) Arc(tm) B580 Graphics (BMG G21))",
@@ -3280,8 +3300,12 @@
     "mark": 17944
   },
   {
+    "nameDetail": "NVIDIA GeForce RTX 3060 Laptop GPU (NVMTL over NVIDIA GeForce RTX 3060 Laptop GPU (NVK GA106-A))",
+    "mark": 17886
+  },
+  {
     "nameDetail": "Radeon RX 560 Series",
-    "mark": 17888
+    "mark": 17866
   },
   {
     "nameDetail": "GeForce GTX 1050 Ti",
@@ -3292,12 +3316,8 @@
     "mark": 17808
   },
   {
-    "nameDetail": "NVIDIA GeForce GTX 1660 SUPER (NVMTL over NVIDIA GeForce GTX 1660 SUPER (NVK TU116-B))",
-    "mark": 17800
-  },
-  {
     "nameDetail": "Mali-G2-Ultra-NX r0p1",
-    "mark": 17637
+    "mark": 17640
   },
   {
     "nameDetail": "AMD Radeon(TM) RX460",
@@ -3312,16 +3332,16 @@
     "mark": 17468
   },
   {
-    "nameDetail": "GeForce GTX 690",
-    "mark": 17399
+    "nameDetail": "NVIDIA GeForce GTX 1050 Ti with Max-Q Design",
+    "mark": 17420
   },
   {
     "nameDetail": "NVIDIA GeForce MX450",
-    "mark": 17397
+    "mark": 17415
   },
   {
-    "nameDetail": "NVIDIA GeForce GTX 1050 Ti with Max-Q Design",
-    "mark": 17355
+    "nameDetail": "GeForce GTX 690",
+    "mark": 17399
   },
   {
     "nameDetail": "Tesla K20Xm",
@@ -3337,11 +3357,11 @@
   },
   {
     "nameDetail": "Apple M1",
-    "mark": 17129
+    "mark": 17125
   },
   {
     "nameDetail": "QUALCOMM Adreno(TM) 840",
-    "mark": 17121
+    "mark": 17122
   },
   {
     "nameDetail": "Quadro M3000M",
@@ -3401,7 +3421,7 @@
   },
   {
     "nameDetail": "AMD Radeon Pro Vega 16 Compute Engine",
-    "mark": 16434
+    "mark": 16441
   },
   {
     "nameDetail": "NVIDIA Quadro M2200",
@@ -3413,15 +3433,11 @@
   },
   {
     "nameDetail": "AMD Radeon Pro 560X Compute Engine",
-    "mark": 16337
+    "mark": 16325
   },
   {
     "nameDetail": "Tesla K20m",
     "mark": 16241
-  },
-  {
-    "nameDetail": "NVIDIA GeForce RTX 3060 Laptop GPU (NVMTL over NVIDIA GeForce RTX 3060 Laptop GPU (NVK GA106-A))",
-    "mark": 16217
   },
   {
     "nameDetail": "AMD Radeon(TM) R7 360 Series",
@@ -3441,11 +3457,11 @@
   },
   {
     "nameDetail": "NVIDIA GeForce GTX 1050",
-    "mark": 16027
+    "mark": 16035
   },
   {
     "nameDetail": "Intel(R) Graphics",
-    "mark": 15977
+    "mark": 15974
   },
   {
     "nameDetail": "Intel(R) Gen12 Desktop Graphics Controller",
@@ -3468,16 +3484,16 @@
     "mark": 15799
   },
   {
-    "nameDetail": "Radeon RX 560X",
-    "mark": 15773
-  },
-  {
     "nameDetail": "Mali-TKRX r0p1",
     "mark": 15555
   },
   {
     "nameDetail": "AMD Custom GPU 0405",
     "mark": 15554
+  },
+  {
+    "nameDetail": "Radeon RX 560X",
+    "mark": 15441
   },
   {
     "nameDetail": "Mali-G1-Ultra MC11 r0p1",
@@ -3565,7 +3581,7 @@
   },
   {
     "nameDetail": "QUALCOMM Adreno(TM) 850",
-    "mark": 14414
+    "mark": 14404
   },
   {
     "nameDetail": "Radeon (TM) Pro WX 4100",
@@ -3585,7 +3601,7 @@
   },
   {
     "nameDetail": "QUALCOMM Adreno(TM) 830",
-    "mark": 14179
+    "mark": 14181
   },
   {
     "nameDetail": "AMD Radeon HD Baffin Unknown Prototype Compute Engine",
@@ -3601,7 +3617,7 @@
   },
   {
     "nameDetail": "Mali-G1-Ultra MC12 r0p1",
-    "mark": 14076
+    "mark": 14077
   },
   {
     "nameDetail": "AMD RadeonT 660M",
@@ -3636,16 +3652,16 @@
     "mark": 13580
   },
   {
-    "nameDetail": "Qualcomm(R) Adreno(TM) X2-45 GPU",
-    "mark": 13553
-  },
-  {
     "nameDetail": "AMD Custom GPU 0932",
     "mark": 13552
   },
   {
     "nameDetail": "ATI Radeon HD Verde XT Prototype Compute Engine",
     "mark": 13536
+  },
+  {
+    "nameDetail": "Qualcomm(R) Adreno(TM) X2-45 GPU",
+    "mark": 13524
   },
   {
     "nameDetail": "Quadro M2000",
@@ -3704,6 +3720,10 @@
     "mark": 12909
   },
   {
+    "nameDetail": "NVIDIA GeForce GTX 1650 (NVMTL over NVIDIA GeForce GTX 1650 (NVK TU117-A))",
+    "mark": 12898
+  },
+  {
     "nameDetail": "AMD Radeon Pro 555 Compute Engine",
     "mark": 12895
   },
@@ -3741,7 +3761,7 @@
   },
   {
     "nameDetail": "QUALCOMM Adreno(TM) 829",
-    "mark": 12497
+    "mark": 12506
   },
   {
     "nameDetail": "Samsung Xclipse 930A",
@@ -3749,7 +3769,7 @@
   },
   {
     "nameDetail": "AMD Radeon(TM) 740M Graphics",
-    "mark": 12466
+    "mark": 12469
   },
   {
     "nameDetail": "AMD Radeon Pro 555X Compute Engine",
@@ -3769,31 +3789,23 @@
   },
   {
     "nameDetail": "AMD Radeon(TM) 840M Graphics",
-    "mark": 12227
+    "mark": 12221
   },
   {
     "nameDetail": "Intel(R) Iris(R) Xe Graphics",
-    "mark": 12222
+    "mark": 12218
   },
   {
     "nameDetail": "AMD Radeon HD Verde XT Prototype Compute Engine",
     "mark": 12114
   },
   {
-    "nameDetail": "AMD Radeon 740M Graphics",
-    "mark": 12067
-  },
-  {
-    "nameDetail": "Mali-G925-Immortalis MC12 r0p1",
-    "mark": 12062
-  },
-  {
     "nameDetail": "ATI Radeon Pro 555 Compute Engine",
     "mark": 12044
   },
   {
-    "nameDetail": "Ryzen 5",
-    "mark": 12036
+    "nameDetail": "AMD Radeon 740M Graphics",
+    "mark": 12038
   },
   {
     "nameDetail": "AMD Radeon Graphics Compute Engine",
@@ -3808,8 +3820,8 @@
     "mark": 11998
   },
   {
-    "nameDetail": "NVIDIA GeForce GTX 1650 (NVMTL over NVIDIA GeForce GTX 1650 (NVK TU117-A))",
-    "mark": 11962
+    "nameDetail": "Mali-G925-Immortalis MC12 r0p1",
+    "mark": 11980
   },
   {
     "nameDetail": "GeForce GTX 480",
@@ -3818,6 +3830,10 @@
   {
     "nameDetail": "ATI Radeon Pro 455 Compute Engine",
     "mark": 11888
+  },
+  {
+    "nameDetail": "Ryzen 5",
+    "mark": 11849
   },
   {
     "nameDetail": "AMD Radeon Pro WX 3200 Series",
@@ -3840,11 +3856,11 @@
     "mark": 11698
   },
   {
-    "nameDetail": "AMD 15D8:DB",
-    "mark": 11498
+    "nameDetail": "AMD Radeon(TM) 660M",
+    "mark": 11609
   },
   {
-    "nameDetail": "AMD Radeon(TM) 660M",
+    "nameDetail": "AMD 15D8:DB",
     "mark": 11498
   },
   {
@@ -3909,15 +3925,15 @@
   },
   {
     "nameDetail": "AMD Radeon(TM) Graphics",
-    "mark": 10804
+    "mark": 10796
+  },
+  {
+    "nameDetail": "Radeon Pro 555X",
+    "mark": 10792
   },
   {
     "nameDetail": "Quadro P620",
     "mark": 10771
-  },
-  {
-    "nameDetail": "Radeon Pro 555X",
-    "mark": 10767
   },
   {
     "nameDetail": "GRID K2",
@@ -3938,6 +3954,10 @@
   {
     "nameDetail": "AMD 15D8:C8",
     "mark": 10482
+  },
+  {
+    "nameDetail": "NVIDIA GeForce MX350",
+    "mark": 10473
   },
   {
     "nameDetail": "Mali-G925-Immortalis MC11 r0p1",
@@ -3966,10 +3986,6 @@
   {
     "nameDetail": "AMD Radeon(TM) 540",
     "mark": 10366
-  },
-  {
-    "nameDetail": "NVIDIA GeForce MX350",
-    "mark": 10347
   },
   {
     "nameDetail": "Quadro M2000M",
@@ -4001,23 +4017,23 @@
   },
   {
     "nameDetail": "Mali-G720-Immortalis MC12 r0p0",
-    "mark": 10022
+    "mark": 10028
   },
   {
     "nameDetail": "QUALCOMM Adreno(TM) 825",
-    "mark": 10001
+    "mark": 10004
   },
   {
     "nameDetail": "Apple A12Z",
     "mark": 9955
   },
   {
-    "nameDetail": "AMD Radeon (TM) R9 350",
-    "mark": 9874
+    "nameDetail": "AMD Radeon (TM) Graphics",
+    "mark": 9889
   },
   {
-    "nameDetail": "AMD Radeon (TM) Graphics",
-    "mark": 9873
+    "nameDetail": "AMD Radeon (TM) R9 350",
+    "mark": 9874
   },
   {
     "nameDetail": "NVIDIA GeForce RTX 3050 Laptop GPU (NVMTL over NVIDIA GeForce RTX 3050 Laptop GPU (NVK GA107-A))",
@@ -4189,7 +4205,7 @@
   },
   {
     "nameDetail": "NVIDIA GeForce GT 1030",
-    "mark": 8794
+    "mark": 8827
   },
   {
     "nameDetail": "NVIDIA GeForce GTX 950M",
@@ -4201,11 +4217,11 @@
   },
   {
     "nameDetail": "Qualcomm(R) Adreno(TM) X1-45 GPU",
-    "mark": 8691
+    "mark": 8692
   },
   {
     "nameDetail": "NVIDIA GeForce MX150",
-    "mark": 8647
+    "mark": 8648
   },
   {
     "nameDetail": "Quadro M1000M",
@@ -4293,23 +4309,19 @@
   },
   {
     "nameDetail": "TGL Graphics",
-    "mark": 8024
+    "mark": 8028
   },
   {
     "nameDetail": "NVIDIA GeForce MX250",
-    "mark": 7953
+    "mark": 7964
   },
   {
     "nameDetail": "AMD Radeon(TM) R7 350X",
     "mark": 7913
   },
   {
-    "nameDetail": "NVIDIA GeForce MX330",
-    "mark": 7903
-  },
-  {
     "nameDetail": "Intel(R) UHD Graphics 770",
-    "mark": 7903
+    "mark": 7898
   },
   {
     "nameDetail": "AMD Radeon(TM) RX Vega 8 Graphics",
@@ -4326,6 +4338,10 @@
   {
     "nameDetail": "AMD Radeon Vega 8 Compute Engine",
     "mark": 7739
+  },
+  {
+    "nameDetail": "NVIDIA GeForce MX330",
+    "mark": 7715
   },
   {
     "nameDetail": "AMD Radeon (TM) R9 M360",
@@ -4360,23 +4376,23 @@
     "mark": 7453
   },
   {
-    "nameDetail": "NVIDIA GeForce RTX 2050 (NVMTL over NVIDIA GeForce RTX 2050 (NVK GA107-A))",
-    "mark": 7446
+    "nameDetail": "Mali-G720 MC8 r0p1",
+    "mark": 7449
   },
   {
-    "nameDetail": "Mali-G720 MC8 r0p1",
-    "mark": 7437
+    "nameDetail": "NVIDIA GeForce RTX 2050 (NVMTL over NVIDIA GeForce RTX 2050 (NVK GA107-A))",
+    "mark": 7446
   },
   {
     "nameDetail": "AMD Radeon HD Venus LE Prototype Compute Engine",
     "mark": 7427
   },
   {
-    "nameDetail": "Quadro 5000",
-    "mark": 7289
+    "nameDetail": "Mali-G715 r0p0",
+    "mark": 7290
   },
   {
-    "nameDetail": "Mali-G715 r0p0",
+    "nameDetail": "Quadro 5000",
     "mark": 7289
   },
   {
@@ -4413,7 +4429,7 @@
   },
   {
     "nameDetail": "Intel(R) UHD Graphics",
-    "mark": 6989
+    "mark": 6984
   },
   {
     "nameDetail": "AMD Radeon R5 M240",
@@ -4425,7 +4441,7 @@
   },
   {
     "nameDetail": "Mali-G720 MC7 r0p1",
-    "mark": 6880
+    "mark": 6874
   },
   {
     "nameDetail": "Samsung Xclipse 950",
@@ -4436,12 +4452,12 @@
     "mark": 6816
   },
   {
-    "nameDetail": "AMD Radeon(TM) Vega 8 Graphics",
+    "nameDetail": "NVIDIA GeForce GT 1010",
     "mark": 6698
   },
   {
-    "nameDetail": "NVIDIA GeForce GT 1010",
-    "mark": 6698
+    "nameDetail": "AMD Radeon(TM) Vega 8 Graphics",
+    "mark": 6693
   },
   {
     "nameDetail": "Renoir",
@@ -4505,7 +4521,7 @@
   },
   {
     "nameDetail": "Intel(R) Iris(R) Plus Graphics",
-    "mark": 6380
+    "mark": 6386
   },
   {
     "nameDetail": "Intel(R) AlderLake-S Mobile Graphics Controller",
@@ -4516,12 +4532,12 @@
     "mark": 6373
   },
   {
-    "nameDetail": "Intel(R) UHD Graphics 750",
-    "mark": 6260
+    "nameDetail": "NVIDIA GeForce MX130",
+    "mark": 6278
   },
   {
-    "nameDetail": "NVIDIA GeForce MX130",
-    "mark": 6258
+    "nameDetail": "Intel(R) UHD Graphics 750",
+    "mark": 6260
   },
   {
     "nameDetail": "AMD Radeon (TM) R7 M370",
@@ -4577,7 +4593,7 @@
   },
   {
     "nameDetail": "Mali-G615 MC6 r1p3",
-    "mark": 6094
+    "mark": 6093
   },
   {
     "nameDetail": "QUALCOMM Adreno(TM) 752",
@@ -4597,15 +4613,19 @@
   },
   {
     "nameDetail": "QUALCOMM Adreno(TM) 732",
-    "mark": 6026
+    "mark": 6027
   },
   {
     "nameDetail": "QUALCOMM Adreno(TM) 735",
-    "mark": 6024
+    "mark": 6023
   },
   {
     "nameDetail": "Intel(R) Iris(R) Plus Graphics 655",
-    "mark": 6003
+    "mark": 6015
+  },
+  {
+    "nameDetail": "Intel(R) UHD Graphics 730",
+    "mark": 5971
   },
   {
     "nameDetail": "AMD Radeon HD 8750M",
@@ -4613,10 +4633,6 @@
   },
   {
     "nameDetail": "Quadro M600M",
-    "mark": 5970
-  },
-  {
-    "nameDetail": "Intel(R) UHD Graphics 730",
     "mark": 5970
   },
   {
@@ -4628,12 +4644,12 @@
     "mark": 5943
   },
   {
-    "nameDetail": "AMD Radeon R7 M365X",
-    "mark": 5939
+    "nameDetail": "Mali-G615 MC5 r1p3",
+    "mark": 5941
   },
   {
-    "nameDetail": "Mali-G615 MC5 r1p3",
-    "mark": 5937
+    "nameDetail": "AMD Radeon R7 M365X",
+    "mark": 5939
   },
   {
     "nameDetail": "Maleoon 935",
@@ -4644,12 +4660,12 @@
     "mark": 5865
   },
   {
-    "nameDetail": "Radeon(TM) R7 M465",
-    "mark": 5841
+    "nameDetail": "Intel(R) Iris(TM) Plus Graphics 655",
+    "mark": 5843
   },
   {
-    "nameDetail": "Intel(R) Iris(TM) Plus Graphics 655",
-    "mark": 5839
+    "nameDetail": "Radeon(TM) R7 M465",
+    "mark": 5841
   },
   {
     "nameDetail": "GeForce GTX 780M",
@@ -4673,7 +4689,7 @@
   },
   {
     "nameDetail": "Mali-G78 r0p0",
-    "mark": 5672
+    "mark": 5673
   },
   {
     "nameDetail": "GeForce MX130",
@@ -4701,7 +4717,7 @@
   },
   {
     "nameDetail": "Mali-G710 MC10 r0p0",
-    "mark": 5584
+    "mark": 5576
   },
   {
     "nameDetail": "Radeon (TM) 530",
@@ -4736,16 +4752,16 @@
     "mark": 5368
   },
   {
+    "nameDetail": "QUALCOMM Adreno(TM) 725",
+    "mark": 5366
+  },
+  {
     "nameDetail": "Radeon (TM) R7 M445",
     "mark": 5358
   },
   {
-    "nameDetail": "QUALCOMM Adreno(TM) 725",
-    "mark": 5358
-  },
-  {
     "nameDetail": "AMD Radeon(TM) 610M",
-    "mark": 5357
+    "mark": 5356
   },
   {
     "nameDetail": "AMD FirePro W4100 (FireGL V) Graphics Adapter",
@@ -4768,6 +4784,10 @@
     "mark": 5289
   },
   {
+    "nameDetail": "NVIDIA GeForce GTX 745",
+    "mark": 5272
+  },
+  {
     "nameDetail": "Intel(R) Iris(TM) Graphics 540",
     "mark": 5252
   },
@@ -4784,16 +4804,12 @@
     "mark": 5213
   },
   {
-    "nameDetail": "NVIDIA GeForce GTX 745",
-    "mark": 5207
-  },
-  {
     "nameDetail": "NVIDIA GeForce GTX 645",
     "mark": 5201
   },
   {
     "nameDetail": "Mali-G78 r0p1",
-    "mark": 5191
+    "mark": 5195
   },
   {
     "nameDetail": "AMD Radeon (TM) R5 M430",
@@ -4828,6 +4844,10 @@
     "mark": 5067
   },
   {
+    "nameDetail": "Intel(R) Iris(TM) Plus Graphics 640",
+    "mark": 5064
+  },
+  {
     "nameDetail": "AMD Radeon R5 M230 Series",
     "mark": 5058
   },
@@ -4836,20 +4856,16 @@
     "mark": 5056
   },
   {
-    "nameDetail": "Intel(R) Iris(TM) Plus Graphics 640",
-    "mark": 5055
-  },
-  {
     "nameDetail": "Intel(R) UHD Graphics 620 [0x5917]",
     "mark": 5030
   },
   {
     "nameDetail": "Samsung Xclipse 940",
-    "mark": 5005
+    "mark": 5004
   },
   {
     "nameDetail": "Mali-G710 r0p0",
-    "mark": 4996
+    "mark": 4997
   },
   {
     "nameDetail": "Radeon (TM) 520",
@@ -4988,12 +5004,12 @@
     "mark": 4181
   },
   {
-    "nameDetail": "AMD 15D8:CC",
-    "mark": 4161
+    "nameDetail": "Iris Pro",
+    "mark": 4162
   },
   {
-    "nameDetail": "Iris Pro",
-    "mark": 4156
+    "nameDetail": "AMD 15D8:CC",
+    "mark": 4161
   },
   {
     "nameDetail": "Mali-G77 MC9 r0p1",
@@ -5025,7 +5041,7 @@
   },
   {
     "nameDetail": "Mali-G77 r0p1",
-    "mark": 4005
+    "mark": 4003
   },
   {
     "nameDetail": "GeForce MX110",
@@ -5053,19 +5069,19 @@
   },
   {
     "nameDetail": "PowerVR C-Series CXTP-48-1536",
-    "mark": 3917
+    "mark": 3928
   },
   {
     "nameDetail": "NVIDIA GeForce 840M",
     "mark": 3916
   },
   {
-    "nameDetail": "AMD Radeon (TM) R5 M330",
-    "mark": 3912
-  },
-  {
     "nameDetail": "AMD Radeon RX Vega 3 Compute Engine",
     "mark": 3910
+  },
+  {
+    "nameDetail": "AMD Radeon (TM) R5 M330",
+    "mark": 3904
   },
   {
     "nameDetail": "Mali-G610 MC6 r0p0",
@@ -5097,7 +5113,7 @@
   },
   {
     "nameDetail": "Intel(R) UHD Graphics 620",
-    "mark": 3736
+    "mark": 3739
   },
   {
     "nameDetail": "Intel(R) UHD Graphics 710",
@@ -5125,7 +5141,7 @@
   },
   {
     "nameDetail": "Intel(R) HD Graphics 530",
-    "mark": 3680
+    "mark": 3665
   },
   {
     "nameDetail": "AMD Radeon HD 6770",
@@ -5145,7 +5161,7 @@
   },
   {
     "nameDetail": "QUALCOMM Adreno(TM)",
-    "mark": 3608
+    "mark": 3610
   },
   {
     "nameDetail": "GeForce GT 545",
@@ -5181,7 +5197,7 @@
   },
   {
     "nameDetail": "Intel(R) HD Graphics 620",
-    "mark": 3481
+    "mark": 3484
   },
   {
     "nameDetail": "Maleoon 935F",
@@ -5197,7 +5213,7 @@
   },
   {
     "nameDetail": "Intel(R) HD Graphics 520",
-    "mark": 3340
+    "mark": 3332
   },
   {
     "nameDetail": "Intel(R) HD Graphics P530",
@@ -5237,7 +5253,7 @@
   },
   {
     "nameDetail": "Intel(R) UHD Graphics 617",
-    "mark": 3225
+    "mark": 3223
   },
   {
     "nameDetail": "AMD Radeon HD 5800 Series",
@@ -5253,7 +5269,7 @@
   },
   {
     "nameDetail": "AMD Radeon(TM) Vega 3 Graphics",
-    "mark": 3169
+    "mark": 3168
   },
   {
     "nameDetail": "GeForce GT 740",
@@ -5293,7 +5309,7 @@
   },
   {
     "nameDetail": "Mali-G76 r0p0",
-    "mark": 2960
+    "mark": 2952
   },
   {
     "nameDetail": "Intel(R) Gen9 HD Graphics NEO",
@@ -5309,15 +5325,15 @@
   },
   {
     "nameDetail": "HD Graphics 5000",
-    "mark": 2815
+    "mark": 2814
+  },
+  {
+    "nameDetail": "Mali-G610 r0p0",
+    "mark": 2798
   },
   {
     "nameDetail": "Intel(R) Iris(TM) Graphics 6100",
     "mark": 2795
-  },
-  {
-    "nameDetail": "Mali-G610 r0p0",
-    "mark": 2794
   },
   {
     "nameDetail": "Quadro K2000",
@@ -5325,7 +5341,7 @@
   },
   {
     "nameDetail": "QUALCOMM Adreno(TM) 810",
-    "mark": 2683
+    "mark": 2684
   },
   {
     "nameDetail": "GeForce GT 645M",
@@ -5349,7 +5365,7 @@
   },
   {
     "nameDetail": "Samsung Xclipse 540",
-    "mark": 2534
+    "mark": 2533
   },
   {
     "nameDetail": "Mali-G615 MC2 r1p3",
@@ -5361,7 +5377,7 @@
   },
   {
     "nameDetail": "Samsung Xclipse 550",
-    "mark": 2471
+    "mark": 2470
   },
   {
     "nameDetail": "GeForce GT 740M",
@@ -5393,11 +5409,11 @@
   },
   {
     "nameDetail": "PowerVR D-Series DXT-48-1536",
-    "mark": 2312
+    "mark": 2317
   },
   {
     "nameDetail": "Mali-G68 MC4 r1p1",
-    "mark": 2284
+    "mark": 2285
   },
   {
     "nameDetail": "Quadro K1100M",
@@ -5408,12 +5424,16 @@
     "mark": 2237
   },
   {
+    "nameDetail": "GeForce GT 730M",
+    "mark": 2220
+  },
+  {
     "nameDetail": "QUALCOMM Adreno(TM) A21",
     "mark": 2195
   },
   {
     "nameDetail": "Intel(R) HD Graphics 610",
-    "mark": 2178
+    "mark": 2192
   },
   {
     "nameDetail": "Intel(R) Iris(TM) Pro Graphics 5200",
@@ -5461,7 +5481,7 @@
   },
   {
     "nameDetail": "Mali-G610 MC2 r0p0",
-    "mark": 1995
+    "mark": 1996
   },
   {
     "nameDetail": "GRID K1",
@@ -5482,10 +5502,6 @@
   {
     "nameDetail": "GeForce GT 730",
     "mark": 1923
-  },
-  {
-    "nameDetail": "GeForce GT 630",
-    "mark": 1903
   },
   {
     "nameDetail": "AMD Radeon HD 6670",
@@ -5513,11 +5529,15 @@
   },
   {
     "nameDetail": "Intel(R) HD Graphics Gen11",
-    "mark": 1819
+    "mark": 1817
+  },
+  {
+    "nameDetail": "GeForce GT 630",
+    "mark": 1791
   },
   {
     "nameDetail": "NVIDIA GeForce GT 710",
-    "mark": 1776
+    "mark": 1775
   },
   {
     "nameDetail": "GeForce GT 640M LE",
@@ -5549,7 +5569,7 @@
   },
   {
     "nameDetail": "QUALCOMM Adreno(TM) 722",
-    "mark": 1676
+    "mark": 1675
   },
   {
     "nameDetail": "ATI FirePro V4800 (FireGL) Graphics Adapter",
@@ -5592,16 +5612,16 @@
     "mark": 1561
   },
   {
+    "nameDetail": "Mali-G76 MC4 r0p0",
+    "mark": 1560
+  },
+  {
     "nameDetail": "AMD Radeon HD 6570",
     "mark": 1558
   },
   {
     "nameDetail": "Quadro K1000M",
     "mark": 1556
-  },
-  {
-    "nameDetail": "Mali-G76 MC4 r0p0",
-    "mark": 1554
   },
   {
     "nameDetail": "AMD Radeon HD 7500 Series",
@@ -5641,7 +5661,7 @@
   },
   {
     "nameDetail": "GeForce GT 710",
-    "mark": 1458
+    "mark": 1465
   },
   {
     "nameDetail": "Quadro K420",
@@ -5737,11 +5757,11 @@
   },
   {
     "nameDetail": "Intel(R) HD Graphics 4600",
-    "mark": 1262
+    "mark": 1261
   },
   {
     "nameDetail": "Mali-G57 MC2 r0p1",
-    "mark": 1248
+    "mark": 1249
   },
   {
     "nameDetail": "AMD Radeon HD 8550G",
@@ -5780,12 +5800,12 @@
     "mark": 1186
   },
   {
-    "nameDetail": "AMD Radeon HD 7500M/7600M Series",
-    "mark": 1178
+    "nameDetail": "Intel(R) UHD Graphics 605",
+    "mark": 1184
   },
   {
-    "nameDetail": "Intel(R) UHD Graphics 605",
-    "mark": 1170
+    "nameDetail": "AMD Radeon HD 7500M/7600M Series",
+    "mark": 1178
   },
   {
     "nameDetail": "AMD FirePro M2000",
@@ -5832,12 +5852,12 @@
     "mark": 1046
   },
   {
-    "nameDetail": "Intel(R) HD Graphics 4400",
+    "nameDetail": "Mali-G57 MC2 r0p0",
     "mark": 1027
   },
   {
-    "nameDetail": "Mali-G57 MC2 r0p0",
-    "mark": 1027
+    "nameDetail": "Intel(R) HD Graphics 4400",
+    "mark": 1026
   },
   {
     "nameDetail": "Quadro K600",
@@ -5852,12 +5872,12 @@
     "mark": 1007
   },
   {
-    "nameDetail": "Mali-G57 r0p1",
-    "mark": 998
-  },
-  {
     "nameDetail": "ATI Radeon HD 5750",
     "mark": 997
+  },
+  {
+    "nameDetail": "Mali-G57 r0p1",
+    "mark": 994
   },
   {
     "nameDetail": "Mali-G72 MP3 r0p3",
@@ -5876,16 +5896,16 @@
     "mark": 965
   },
   {
+    "nameDetail": "Intel(R) Iris(TM) Graphics 5100",
+    "mark": 961
+  },
+  {
     "nameDetail": "GeForce GT 755M",
     "mark": 960
   },
   {
     "nameDetail": "GeForce 605",
     "mark": 950
-  },
-  {
-    "nameDetail": "Intel(R) Iris(TM) Graphics 5100",
-    "mark": 948
   },
   {
     "nameDetail": "AMD Radeon HD 7520G",
@@ -5908,12 +5928,12 @@
     "mark": 900
   },
   {
-    "nameDetail": "NVS 315",
-    "mark": 889
+    "nameDetail": "Mali-G52 r1p0",
+    "mark": 890
   },
   {
-    "nameDetail": "Mali-G52 r1p0",
-    "mark": 888
+    "nameDetail": "NVS 315",
+    "mark": 889
   },
   {
     "nameDetail": "AMD Radeon HD 8490",
@@ -6009,7 +6029,7 @@
   },
   {
     "nameDetail": "Mali-G52 MC2 r1p0",
-    "mark": 690
+    "mark": 692
   },
   {
     "nameDetail": "AMD Radeon HD 7650M",
@@ -6117,7 +6137,7 @@
   },
   {
     "nameDetail": "PowerVR B-Series BXM-8-256",
-    "mark": 443
+    "mark": 444
   },
   {
     "nameDetail": "Mali-G52 MC2",
