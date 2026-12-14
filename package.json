@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
+    "deploy": "pnpm build && node scripts/run-cf.mjs deploy ./dist",
     "lint": "oxlint --fix src",
     "format": "oxfmt",
     "clear": "rimraf node_modules&&pnpm i",
@@ -39,5 +40,6 @@
     "unplugin-auto-import": "^21.1.0",
     "unplugin-vue-components": "^32.1.0",
     "vite": "^8.3.7"
-  }
+  },
+  "packageManager": "pnpm@12.29.0"
 }
