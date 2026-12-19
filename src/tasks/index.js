@@ -163,8 +163,18 @@ async function fetchData(browser, site) {
         await page.setContent(await firecrawl(url), { waitUntil: 'domcontentloaded' })
       } else {
         // 数据都在 HTML 里，DOM 解析完即可读取，不等广告和统计脚本加载
-        await page.goto(url, { waitUntil: 'domcontentloaded', timeout: TIMEOUT })
-        await page.waitForSelector(site.waitFor, { timeout: TIMEOUT })
+        const response = await page.goto(url, {
+          waitUntil: 'domcontentloaded',
+          timeout: TIMEOUT,
+        })
+        // 等不到数据时记下网站实际返回的状态码和页面标题，用来区分请求被拦截和页面结构变化
+        await page
+          .waitForSelector(site.waitFor, { timeout: TIMEOUT })
+          .catch(async error => {
+            throw new Error(
+              `${error.message}，HTTP ${response.status()}，页面标题「${await page.title()}」`
+            )
+          })
       }
       const pageRows = await page.evaluate(site.code, site.tab)
       // 由多个页面合并的数据，任一页面解析不到数据都不更新，避免缺掉一部分
