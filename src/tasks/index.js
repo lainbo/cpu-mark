@@ -121,6 +121,8 @@ const sites = [
         writeSpeed: tr.children[4]?.textContent.replace('MB/s', ''),
         mark: tr.children[5]?.textContent,
       })),
+    // 网站时常只返回一部分 SSD（曾从 571 条降到 324 条），条数低于现有数据的这个比例时不更新
+    minCountRatio: 0.95,
     fileName: 'ssdData',
   },
 ]
@@ -223,10 +225,17 @@ function save(site, data) {
   const uniqueResult = uniqBy(keptResult, 'nameDetail')
   const sortedResult = orderBy(uniqueResult, ['mark'], ['desc'])
 
-  fs.writeFileSync(
-    `${OUTPUT_PATH}/${site.fileName}.json`,
-    JSON.stringify(sortedResult, null, 2)
-  )
+  const filePath = `${OUTPUT_PATH}/${site.fileName}.json`
+  if (site.minCountRatio && fs.existsSync(filePath)) {
+    const oldCount = JSON.parse(fs.readFileSync(filePath, 'utf8')).length
+    if (sortedResult.length < oldCount * site.minCountRatio) {
+      throw new Error(
+        `只解析到 ${sortedResult.length} 条，现有 ${oldCount} 条，数据可能不完整；如果网站确实减少了条目，请删除旧文件后重新抓取`
+      )
+    }
+  }
+
+  fs.writeFileSync(filePath, JSON.stringify(sortedResult, null, 2))
   return { count: sortedResult.length, excluded: result.length - keptResult.length }
 }
 
