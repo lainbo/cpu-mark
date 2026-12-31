@@ -190,7 +190,8 @@ async function fetchData(browser, site) {
 }
 
 function toNumber(text) {
-  return Number(text.replace(/,/g, '').trim())
+  // Number('') 是 0，取不到分数时转成 NaN，让 save 过滤掉这一行
+  return Number(text.replace(/,/g, '').trim() || NaN)
 }
 
 function save(site, data) {
