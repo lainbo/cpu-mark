@@ -5,6 +5,8 @@ import chalk from 'chalk'
 
 const OUTPUT_PATH = './src/assets/staticData'
 const TIMEOUT = 30000
+// 新数据的条数低于现有数据的这个比例时，视为网站返回了残缺数据
+const MIN_COUNT_RATIO = 0.95
 
 // topcpu 的各个排行页结构相同：每行一个 CPU 链接，同一行里的加粗 span 是分数
 const topCpu = {
@@ -222,10 +224,18 @@ function save(site, data) {
   const uniqueResult = uniqBy(keptResult, 'nameDetail')
   const sortedResult = orderBy(uniqueResult, ['mark'], ['desc'])
 
-  fs.writeFileSync(
-    `${OUTPUT_PATH}/${site.fileName}.json`,
-    JSON.stringify(sortedResult, null, 2)
-  )
+  // 网站有时只返回一部分条目（ssd-tester 曾从 571 条掉到 324 条），此时保留旧文件
+  const filePath = `${OUTPUT_PATH}/${site.fileName}.json`
+  if (fs.existsSync(filePath)) {
+    const oldCount = JSON.parse(fs.readFileSync(filePath, 'utf8')).length
+    if (sortedResult.length < oldCount * MIN_COUNT_RATIO) {
+      throw new Error(
+        `只解析到 ${sortedResult.length} 条，现有 ${oldCount} 条，数据可能不完整；如果确实减少了，请删除旧文件后重新抓取`
+      )
+    }
+  }
+
+  fs.writeFileSync(filePath, JSON.stringify(sortedResult, null, 2))
   return { count: sortedResult.length, excluded: result.length - keptResult.length }
 }
 
